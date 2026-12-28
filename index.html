@@ -95,7 +95,9 @@
       <button class="bhuong" id="btDieuHuong">Điều hướng</button>
       <button class="bgui" id="btGui">Gửi</button>
     </div>
-    <button class="bultra" id="btUltra">Vào Ultra máy khách</button>
+    <button class="bultra" id="btChiDinh" style="color:#1d7a4d;border-color:#b7e0c6!important">✓ Cho phép khách này chạy thật</button>
+    <button class="bultra" id="btUltra">Khám máy khách (chỉ đọc)</button>
+    <button class="bultra" id="btSua" style="color:#b23b2e">Sửa thật (sau khi đã khám)</button>
   </div>
 </div>
 
@@ -179,7 +181,9 @@ $('#btLamMoi').onclick=()=>{pub({t:'refresh'});bao('Đang làm mới…');};
 $('#btBack').onclick=()=>{$('#hoithoai').classList.remove('open');convoId=null;};
 $('#btGui').onclick=()=>{const tx=$('#htText').value.trim();if(!tx){bao('Chưa có nội dung');return;}if(!confirm('Gửi câu này cho khách?'))return;pub({t:'send',id:convoId,text:tx,huong:lastHuong});bao('Đang gửi…');};
 $('#btDieuHuong').onclick=()=>{const tx=$('#htText').value.trim();if(!tx){bao('Gõ đại ý lỗi vào ô (vd: không mở được game), hoặc chọn câu mẫu');return;}lastHuong='bạn gõ';pub({t:'soan',id:convoId,noidung:tx});bao('AI đang tìm câu mẫu khớp…');};
-$('#btUltra').onclick=()=>{if(!convoId)return;if(!confirm('Cho tool VÀO ULTRA máy khách này để xử lý?\n(Chỉ chạy khi đã tắt bản test và khách đã gửi ID/Pass)'))return;const tx=$('#htText').value.trim();pub({t:'ultra',id:convoId,noidung:tx});bao('Đang yêu cầu vào Ultra…');};
+$('#btChiDinh').onclick=()=>{if(!convoId)return;if(!confirm('Cho phép khách NÀY chạy thật (vào Ultra)?\nChỉ nên bật cho khách bạn đang trực tiếp xử lý.'))return;pub({t:'chidinh',id:convoId});bao('Đang cho phép khách này…');};
+$('#btUltra').onclick=()=>{if(!convoId)return;if(!confirm('KHÁM máy khách (chỉ đọc, KHÔNG sửa gì)?\nCần: đã "Cho phép khách này" + khách đã gửi ID/Pass Ultra.'))return;const tx=$('#htText').value.trim();pub({t:'ultra',id:convoId,noidung:tx});bao('Đang vào Ultra để khám…');};
+$('#btSua').onclick=()=>{if(!convoId)return;if(!confirm('SỬA THẬT trên máy khách theo kết quả khám?\nChỉ bấm sau khi đã xem kết quả khám.'))return;const tx=$('#htText').value.trim();pub({t:'sua',id:convoId,noidung:tx});bao('Đang vào Ultra để sửa…');};
 $('#btXong').onclick=()=>{if(convoId){pub({t:'done',id:convoId});$('#hoithoai').classList.remove('open');}};
 // cài đặt
 function moCai(){$('#cfServer').value=cfg().server;$('#cfBase').value=cfg().base;$('#cfTok').value=cfg().tok;$('#caidat').classList.add('open');}
