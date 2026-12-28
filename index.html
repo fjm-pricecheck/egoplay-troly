@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2d1439">
+<link rel="manifest" href="manifest.json">
+<title>EGOPLAY Trợ lý</title>
+<style>
+  :root{--dam:#2d1439;--dam2:#3f2a57;--xanh:#86e935;--kh:#eceff3;--ai:#fae4e4;--aitx:#6c1c1c;--ng:#e0eefb;--ngtx:#144678;--vien:#e3e3ea;--xam:#8a8a97}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f5f4f7;color:#1b212d;font-size:15px}
+  header{background:var(--dam);color:#fff;padding:12px 14px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:5;padding-top:calc(12px + env(safe-area-inset-top))}
+  header .logo{color:var(--xanh);font-weight:700;font-size:17px;flex:1}
+  header button{background:var(--dam2);color:#fff;border:0;border-radius:8px;padding:8px 12px;font-size:14px}
+  .tabs{display:flex;gap:8px;padding:10px 12px;background:#fff;border-bottom:1px solid var(--vien);position:sticky;top:52px;z-index:4}
+  .tabs button{flex:1;border:1px solid var(--vien);background:#fff;border-radius:8px;padding:9px;font-size:14px}
+  .tabs button.on{background:var(--dam);color:#fff;border-color:var(--dam)}
+  .list{padding:8px 10px}
+  .kh{background:#fff;border:1px solid var(--vien);border-radius:10px;padding:11px 13px;margin-bottom:8px}
+  .kh .ten{font-weight:600;display:flex;justify-content:space-between}
+  .kh .ten small{color:var(--xam);font-weight:400}
+  .kh .tom{color:#555;font-size:13.5px;margin-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .kh .tt{font-size:12.5px;margin-top:4px}
+  .tt.nguoi{color:#c0392b}.tt.cho{color:#b8860b}.tt.xong{color:#2e7d32}
+  .trong{color:var(--xam);text-align:center;padding:40px 20px}
+  /* hội thoại */
+  #hoithoai{display:none;flex-direction:column;height:100dvh;position:fixed;inset:0;background:#f5f4f7;z-index:10}
+  #hoithoai.open{display:flex}
+  .htbar{background:var(--dam);color:#fff;display:flex;align-items:center;gap:10px;padding:12px 12px;padding-top:calc(12px + env(safe-area-inset-top))}
+  .htbar .ten{flex:1;font-weight:600}
+  .khung{flex:1;overflow-y:auto;padding:12px}
+  .b{max-width:82%;padding:8px 12px;border-radius:13px;margin-bottom:10px;font-size:14.5px;line-height:1.45;white-space:pre-wrap;word-wrap:break-word}
+  .b .dau{font-size:11px;color:var(--xam);margin:-2px 0 3px}
+  .b.kh{background:var(--kh);align-self:flex-start;border-top-left-radius:4px}
+  .b.ai{background:var(--ai);color:var(--aitx);align-self:flex-end;border-top-right-radius:4px}
+  .b.ai .dau{color:#a33}
+  .b.ng{background:var(--ng);color:var(--ngtx);align-self:flex-end;border-top-right-radius:4px}
+  .b.ng .dau{color:#1a5ea8;text-align:right}
+  .b.ai .dau{text-align:right}
+  .b img{max-width:100%;border-radius:8px;display:block}
+  .soan{border-top:1px solid var(--vien);background:#fff;padding:10px;padding-bottom:calc(10px + env(safe-area-inset-bottom))}
+  .soan textarea{width:100%;border:1px solid var(--vien);border-radius:10px;padding:10px;font-size:14.5px;font-family:inherit;resize:vertical;min-height:70px}
+  .soan .hang{display:flex;gap:8px;margin-top:8px}
+  .soan .hang button{flex:1;border:0;border-radius:9px;padding:11px;font-size:15px;font-weight:600}
+  .bgui{background:var(--xanh);color:#143}
+  .bxong{background:#fff;border:1px solid var(--vien)!important;color:#333}
+  /* cài đặt */
+  #caidat{display:none;position:fixed;inset:0;background:#fff;z-index:20;overflow-y:auto}
+  #caidat.open{display:block}
+  #caidat .in{padding:16px;padding-top:calc(16px + env(safe-area-inset-top))}
+  #caidat h2{margin:4px 0 14px}
+  label{display:block;font-size:13.5px;color:#555;margin:12px 0 5px}
+  input{width:100%;border:1px solid var(--vien);border-radius:9px;padding:11px;font-size:15px}
+  .luu{width:100%;background:var(--dam);color:#fff;border:0;border-radius:10px;padding:13px;font-size:16px;margin-top:20px;font-weight:600}
+  .ghi{font-size:12.5px;color:var(--xam);margin-top:8px;line-height:1.5}
+  #bao{position:fixed;left:10px;right:10px;bottom:14px;background:var(--dam);color:#fff;padding:12px 14px;border-radius:10px;z-index:30;display:none;box-shadow:0 4px 16px rgba(0,0,0,.25);font-size:14px}
+  #bao.on{display:block}
+  .cham{display:inline-block;width:8px;height:8px;border-radius:50%;background:#c0392b;margin-right:6px;vertical-align:1px}
+  .cham.ok{background:var(--xanh)}
+  .huongs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+  .huongs .chip{border:1px solid var(--vien);background:#f3eff8;border-radius:14px;padding:6px 11px;font-size:12.5px;color:#4a2d66}
+  .huongs .chip:active{background:#e6dcf2}
+  .bhuong{background:#7a52b5;color:#fff}
+  .bultra{width:100%;margin-top:8px;border:0;border-radius:9px;padding:11px;font-size:14.5px;font-weight:600;background:#fff;color:#b23b2e;border:1px solid #e6b0a8!important}
+  .bultra:active{background:#fbecea}
+</style>
+</head>
+<body>
+<header>
+  <span class="logo">EGOPLAY Trợ lý</span>
+  <span id="trangthai" title="kết nối"><span class="cham" id="cham"></span></span>
+  <button id="btLamMoi">Làm mới</button>
+  <button id="btCai">⚙</button>
+</header>
+
+<div class="tabs">
+  <button id="tabCho" class="on">Chưa xử lý</button>
+  <button id="tabXong">Đã xử lý</button>
+</div>
+<div class="list" id="list"><div class="trong">Bấm "Làm mới" để tải hộp thư…</div></div>
+
+<!-- Hội thoại -->
+<div id="hoithoai">
+  <div class="htbar"><button id="btBack">‹ Lại</button><span class="ten" id="htTen"></span></div>
+  <div class="khung" id="htKhung"></div>
+  <div class="soan">
+    <div id="goiyNhan" style="font-size:12.5px;color:#a33;margin-bottom:6px;display:none"></div>
+    <div class="huongs" id="huongs"></div>
+    <textarea id="htText" placeholder="Nhập câu trả lời, hoặc gõ hướng cho AI…"></textarea>
+    <div class="hang">
+      <button class="bxong" id="btXong">Xong</button>
+      <button class="bhuong" id="btDieuHuong">Điều hướng</button>
+      <button class="bgui" id="btGui">Gửi</button>
+    </div>
+    <button class="bultra" id="btUltra">Vào Ultra máy khách</button>
+  </div>
+</div>
+
+<!-- Cài đặt -->
+<div id="caidat">
+  <div class="in">
+    <h2>Cài đặt kết nối</h2>
+    <label>Máy chủ ntfy</label>
+    <input id="cfServer" placeholder="https://ntfy.sh" value="https://ntfy.sh">
+    <label>Mã kênh (topic base)</label>
+    <input id="cfBase" placeholder="vd: ego520ae47949">
+    <label>Mã bí mật (token)</label>
+    <input id="cfTok" placeholder="dán token">
+    <button class="luu" id="btLuu">Lưu & kết nối</button>
+    <div class="ghi">Dán đúng Mã kênh và Mã bí mật mà bạn đã đặt trong tool (Cài đặt → Điều khiển xa). Chỉ ai có 2 mã này mới điều khiển được tool của bạn, nên giữ kín.</div>
+  </div>
+</div>
+
+<div id="bao"></div>
+
+<script>
+const $=s=>document.querySelector(s);
+const cfg=()=>({server:(localStorage.sv||'https://ntfy.sh').replace(/\/$/,''),base:localStorage.base||'',tok:localStorage.tok||''});
+let loc='cho', es=null, convoId=null, lastInbox={cho:[],xong:[]}, huongList=[];
+
+function bao(t){const b=$('#bao');b.textContent=t;b.classList.add('on');clearTimeout(b._t);b._t=setTimeout(()=>b.classList.remove('on'),3500);}
+function setCham(ok){$('#cham').className='cham'+(ok?' ok':'');}
+
+function pub(obj){const c=cfg();if(!c.base){moCai();return Promise.reject();}obj.tok=c.tok;
+  return fetch(c.server+'/'+c.base+'-cmd',{method:'POST',body:JSON.stringify(obj)}).catch(()=>bao('Lỗi mạng khi gửi lệnh'));}
+
+function sub(){const c=cfg();if(!c.base)return;if(es)es.close();
+  es=new EventSource(c.server+'/'+c.base+'-rsp/sse');
+  es.onopen=()=>{setCham(true);pub({t:'huongs'});};
+  es.onerror=()=>{setCham(false);};
+  es.onmessage=e=>{let d;try{d=JSON.parse(e.data)}catch{return;}
+    if(d.event&&d.event!=='message')return; let m;try{m=JSON.parse(d.message)}catch{return;}
+    if(c.tok&&m.tok&&m.tok!==c.tok)return; xuLy(m);};
+}
+function xuLy(m){
+  if(m.t==='inbox'){lastInbox.cho=m.cho||[];lastInbox.xong=m.xong||[];veList();}
+  else if(m.t==='convo'){if(convoId===m.id)veConvo(m);}
+  else if(m.t==='new'){bao('🔔 Tin mới từ '+(m.ten||'khách'));notify('Tin mới: '+(m.ten||'khách'),m.tom||'');pub({t:'refresh'});}
+  else if(m.t==='ack'){bao(m.ok?'✓ '+(m.msg||'Đã gửi'):'✗ '+(m.msg||'Lỗi'));if(m.ok){pub({t:'refresh'});$('#hoithoai').classList.remove('open');convoId=null;}}
+  else if(m.t==='huongs'){huongList=m.ds||[];veHuongs();}
+}
+function veHuongs(){const el=$('#huongs');el.innerHTML=huongList.map((h,i)=>`<button class="chip" data-i="${i}">${esc(h.ten)}</button>`).join('');
+  el.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{const hu=huongList[b.dataset.i];if(hu&&convoId){pub({t:'huong',id:convoId,noidung:hu.noidung});bao('Đang xử theo hướng: '+hu.ten);}});}
+function veList(){
+  const ds=lastInbox[loc]||[];const el=$('#list');
+  if(!ds.length){el.innerHTML='<div class="trong">Không có khách nào.</div>';return;}
+  el.innerHTML=ds.map(k=>`<div class="kh" data-id="${esc(k.id)}">
+    <div class="ten">${esc(k.ten)}<small>${esc(k.gio||'')}</small></div>
+    <div class="tom">${esc(k.tom||'')}</div>
+    <div class="tt ${k.cls||''}">${esc(k.tt||'')}</div></div>`).join('');
+  el.querySelectorAll('.kh').forEach(e=>e.onclick=()=>moConvo(e.dataset.id));
+}
+function moConvo(id){convoId=id;$('#hoithoai').classList.add('open');$('#htKhung').innerHTML='<div class="trong">Đang tải…</div>';$('#htText').value='';$('#goiyNhan').style.display='none';pub({t:'open',id});}
+function veConvo(m){
+  $('#htTen').textContent=m.ten||'';
+  $('#htKhung').innerHTML=(m.tin||[]).map(t=>{
+    const cls=t.tu==='Khách'?'kh':t.tu==='NguoiTruc'?'ng':'ai';
+    const dau=t.tu==='Khách'?'Khách':t.tu==='NguoiTruc'?'Người trực':'AI';
+    const img=t.anh?`<img src="${esc(t.anh)}" loading="lazy">`:'';
+    return `<div class="b ${cls}"><div class="dau">${dau} · ${esc(t.gio||'')}</div>${img}${esc(t.chu||'')}</div>`;
+  }).join('');
+  const k=$('#htKhung');k.scrollTop=k.scrollHeight;
+  if(m.goiy){$('#goiyNhan').textContent='Gợi ý của bot (sửa được):';$('#goiyNhan').style.display='block';if(!$('#htText').value)$('#htText').value=m.goiy;}
+}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function notify(t,b){if(!('Notification'in window))return;if(Notification.permission==='granted'&&document.hidden)new Notification(t,{body:b});}
+
+// nav
+$('#tabCho').onclick=()=>{loc='cho';$('#tabCho').classList.add('on');$('#tabXong').classList.remove('on');veList();};
+$('#tabXong').onclick=()=>{loc='xong';$('#tabXong').classList.add('on');$('#tabCho').classList.remove('on');veList();};
+$('#btLamMoi').onclick=()=>{pub({t:'refresh'});bao('Đang làm mới…');};
+$('#btBack').onclick=()=>{$('#hoithoai').classList.remove('open');convoId=null;};
+$('#btGui').onclick=()=>{const tx=$('#htText').value.trim();if(!tx){bao('Chưa có nội dung');return;}pub({t:'send',id:convoId,text:tx});bao('Đang gửi…');};
+$('#btDieuHuong').onclick=()=>{const tx=$('#htText').value.trim();if(!tx){bao('Gõ hướng xử lý vào ô trước, hoặc bấm 1 hướng có sẵn');return;}pub({t:'huong',id:convoId,noidung:tx});bao('Đang xử theo hướng bạn gõ…');};
+$('#btUltra').onclick=()=>{if(!convoId)return;if(!confirm('Cho tool VÀO ULTRA máy khách này để xử lý?\n(Chỉ chạy khi đã tắt bản test và khách đã gửi ID/Pass)'))return;const tx=$('#htText').value.trim();pub({t:'ultra',id:convoId,noidung:tx});bao('Đang yêu cầu vào Ultra…');};
+$('#btXong').onclick=()=>{if(convoId){pub({t:'done',id:convoId});$('#hoithoai').classList.remove('open');}};
+// cài đặt
+function moCai(){$('#cfServer').value=cfg().server;$('#cfBase').value=cfg().base;$('#cfTok').value=cfg().tok;$('#caidat').classList.add('open');}
+$('#btCai').onclick=moCai;
+$('#btLuu').onclick=()=>{localStorage.sv=$('#cfServer').value.trim();localStorage.base=$('#cfBase').value.trim();localStorage.tok=$('#cfTok').value.trim();
+  $('#caidat').classList.remove('open');if('Notification'in window&&Notification.permission==='default')Notification.requestPermission();sub();pub({t:'refresh'});bao('Đã lưu, đang kết nối…');};
+
+// khởi động
+if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+if(!cfg().base){moCai();}else{sub();pub({t:'refresh'});}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&cfg().base){if(!es||es.readyState===2)sub();pub({t:'refresh'});}});
+</script>
+</body>
+</html>
