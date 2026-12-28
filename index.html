@@ -132,13 +132,22 @@ function pub(obj){const c=cfg();if(!c.base){moCai();return Promise.reject();}obj
   const fields={};for(const k in obj){fields[k]={stringValue:String(obj[k]==null?'':obj[k])};}
   return fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({fields})}).then(r=>{if(!r.ok)throw new Error('http');}).catch(()=>bao('Lỗi gửi lệnh (Firebase)'));}
 
-function sub(){const c=cfg();if(!c.base)return;if(es)es.close();
-  es=new EventSource(c.server+'/'+c.base+'-rsp/sse');
-  es.onopen=()=>{setCham(true);pub({t:'huongs'});};
-  es.onerror=()=>{setCham(false);};
-  es.onmessage=e=>{let d;try{d=JSON.parse(e.data)}catch{return;}
-    if(d.event&&d.event!=='message')return; let m;try{m=JSON.parse(d.message)}catch{return;}
-    if(c.tok&&m.tok&&m.tok!==c.tok)return; xuLy(m);};
+let seenR={}, pollT=null;
+function fsBase(p){return 'https://firestore.googleapis.com/v1/projects/'+FB.pid+'/databases/(default)/documents/'+p+'?key='+FB.key;}
+function pollRsp(){const c=cfg();if(!c.base)return;
+  fetch(fsBase('rsp-'+c.base)).then(r=>r.ok?r.json():null).then(j=>{setCham(true);
+    if(!j||!j.documents)return;
+    j.documents.forEach(doc=>{const id=doc.name.split('/').pop();if(seenR[id])return;seenR[id]=1;
+      fetch('https://firestore.googleapis.com/v1/projects/'+FB.pid+'/databases/(default)/documents/rsp-'+c.base+'/'+id+'?key='+FB.key,{method:'DELETE'}).catch(()=>{});
+      const f=doc.fields||{};const tk=f.tok&&f.tok.stringValue;const raw=f.m&&f.m.stringValue;
+      if(c.tok&&tk&&tk!==c.tok)return;let m;try{m=JSON.parse(raw)}catch{return;}xuLy(m);});
+    if(Object.keys(seenR).length>400)seenR={};
+  }).catch(()=>setCham(false));
+}
+function sub(){const c=cfg();if(!c.base)return;
+  if(pollT)clearInterval(pollT);
+  pub({t:'huongs'});pollRsp();
+  pollT=setInterval(pollRsp,2500);
 }
 function xuLy(m){
   if(m.t==='inbox'){lastInbox.cho=m.cho||[];lastInbox.xong=m.xong||[];veList();}
@@ -196,7 +205,7 @@ if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch((
 if(!cfg().base){moCai();}else{sub();pub({t:'refresh'});}
 // nhịp tim: khi app đang mở, báo tool "còn thức" để tool ngó nhanh (1.5s). Đóng app thì thôi.
 setInterval(()=>{if(!document.hidden&&cfg().base)pub({t:'ping'});},15000);
-document.addEventListener('visibilitychange',()=>{if(!document.hidden&&cfg().base){if(!es||es.readyState===2)sub();pub({t:'refresh'});}});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&cfg().base){sub();pub({t:'refresh'});}});
 </script>
 </body>
 </html>
