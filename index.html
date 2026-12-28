@@ -117,7 +117,7 @@
 <script>
 const $=s=>document.querySelector(s);
 const cfg=()=>({server:(localStorage.sv||'https://ntfy.sh').replace(/\/$/,''),base:localStorage.base||'',tok:localStorage.tok||''});
-let loc='cho', es=null, convoId=null, lastInbox={cho:[],xong:[]}, huongList=[];
+let loc='cho', es=null, convoId=null, lastInbox={cho:[],xong:[]}, huongList=[], lastHuong='';
 
 function bao(t){const b=$('#bao');b.textContent=t;b.classList.add('on');clearTimeout(b._t);b._t=setTimeout(()=>b.classList.remove('on'),3500);}
 function setCham(ok){$('#cham').className='cham'+(ok?' ok':'');}
@@ -140,11 +140,12 @@ function xuLy(m){
   if(m.t==='inbox'){lastInbox.cho=m.cho||[];lastInbox.xong=m.xong||[];veList();}
   else if(m.t==='convo'){if(convoId===m.id)veConvo(m);}
   else if(m.t==='new'){bao('🔔 Tin mới từ '+(m.ten||'khách'));notify('Tin mới: '+(m.ten||'khách'),m.tom||'');pub({t:'refresh'});}
-  else if(m.t==='ack'){bao(m.ok?'✓ '+(m.msg||'Đã gửi'):'✗ '+(m.msg||'Lỗi'));if(m.ok){pub({t:'refresh'});$('#hoithoai').classList.remove('open');convoId=null;}}
+  else if(m.t==='ack'){bao(m.ok?'✓ '+(m.msg||'Đã gửi'):'✗ '+(m.msg||'Lỗi'));if(m.ok){lastHuong='';pub({t:'refresh'});$('#hoithoai').classList.remove('open');convoId=null;}}
   else if(m.t==='huongs'){huongList=m.ds||[];veHuongs();}
+  else if(m.t==='draft'){if(convoId===m.id){$('#htText').value=m.text||'';$('#goiyNhan').textContent='AI soạn nháp — xem/sửa rồi bấm Gửi:';$('#goiyNhan').style.display='block';bao(m.ok?'✎ AI soạn xong. Xem lại rồi bấm Gửi.':'✗ '+(m.msg||'Lỗi soạn'));}}
 }
 function veHuongs(){const el=$('#huongs');el.innerHTML=huongList.map((h,i)=>`<button class="chip" data-i="${i}">${esc(h.ten)}</button>`).join('');
-  el.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{const hu=huongList[b.dataset.i];if(hu&&convoId){pub({t:'huong',id:convoId,noidung:hu.noidung});bao('Đang xử theo hướng: '+hu.ten);}});}
+  el.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{const hu=huongList[b.dataset.i];if(hu&&convoId){lastHuong=hu.ten;pub({t:'soan',id:convoId,noidung:hu.noidung});bao('AI đang soạn theo hướng: '+hu.ten+'…');}});}
 function veList(){
   const ds=lastInbox[loc]||[];const el=$('#list');
   if(!ds.length){el.innerHTML='<div class="trong">Không có khách nào.</div>';return;}
@@ -174,8 +175,8 @@ $('#tabCho').onclick=()=>{loc='cho';$('#tabCho').classList.add('on');$('#tabXong
 $('#tabXong').onclick=()=>{loc='xong';$('#tabXong').classList.add('on');$('#tabCho').classList.remove('on');veList();};
 $('#btLamMoi').onclick=()=>{pub({t:'refresh'});bao('Đang làm mới…');};
 $('#btBack').onclick=()=>{$('#hoithoai').classList.remove('open');convoId=null;};
-$('#btGui').onclick=()=>{const tx=$('#htText').value.trim();if(!tx){bao('Chưa có nội dung');return;}pub({t:'send',id:convoId,text:tx});bao('Đang gửi…');};
-$('#btDieuHuong').onclick=()=>{const tx=$('#htText').value.trim();if(!tx){bao('Gõ hướng xử lý vào ô trước, hoặc bấm 1 hướng có sẵn');return;}pub({t:'huong',id:convoId,noidung:tx});bao('Đang xử theo hướng bạn gõ…');};
+$('#btGui').onclick=()=>{const tx=$('#htText').value.trim();if(!tx){bao('Chưa có nội dung');return;}if(!confirm('Gửi câu này cho khách?'))return;pub({t:'send',id:convoId,text:tx,huong:lastHuong});bao('Đang gửi…');};
+$('#btDieuHuong').onclick=()=>{const tx=$('#htText').value.trim();if(!tx){bao('Gõ hướng xử lý vào ô trước, hoặc bấm 1 hướng có sẵn');return;}lastHuong='bạn gõ';pub({t:'soan',id:convoId,noidung:tx});bao('AI đang soạn theo hướng bạn gõ…');};
 $('#btUltra').onclick=()=>{if(!convoId)return;if(!confirm('Cho tool VÀO ULTRA máy khách này để xử lý?\n(Chỉ chạy khi đã tắt bản test và khách đã gửi ID/Pass)'))return;const tx=$('#htText').value.trim();pub({t:'ultra',id:convoId,noidung:tx});bao('Đang yêu cầu vào Ultra…');};
 $('#btXong').onclick=()=>{if(convoId){pub({t:'done',id:convoId});$('#hoithoai').classList.remove('open');}};
 // cài đặt
