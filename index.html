@@ -61,6 +61,7 @@
   .huongs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
   .huongs .chip{border:1px solid var(--vien);background:#f3eff8;border-radius:14px;padding:6px 11px;font-size:12.5px;color:#4a2d66}
   .huongs .chip:active{background:#e6dcf2}
+  .selMau{width:100%;margin-bottom:8px;border:1px solid #e0d4f0;border-radius:10px;padding:11px 9px;font-size:13.5px;color:#7a52b5;background:#f7f4fb;font-weight:600}
   .bhuong{background:#7a52b5;color:#fff}
   .bultra{width:100%;margin-top:8px;border:0;border-radius:9px;padding:11px;font-size:14.5px;font-weight:600;background:#fff;color:#b23b2e;border:1px solid #e6b0a8!important}
   .bultra:active{background:#fbecea}
@@ -86,8 +87,8 @@
   <div class="khung" id="htKhung"></div>
   <div class="soan">
     <div id="goiyNhan" style="font-size:12.5px;color:#a33;margin-bottom:6px;display:none"></div>
-    <div class="huongs" id="huongs"></div>
-    <textarea id="htText" placeholder="Nhập câu trả lời, hoặc gõ hướng cho AI…"></textarea>
+    <textarea id="htText" placeholder="Gõ câu trả lời… hoặc chọn câu mẫu / gõ hướng cho AI bên dưới"></textarea>
+    <select class="selMau" id="selMau"><option value="">✦ Chọn câu mẫu EGOPLAY…</option></select>
     <div class="hang">
       <button class="bxong" id="btXong">Xong</button>
       <button class="bhuong" id="btDieuHuong">Điều hướng</button>
@@ -144,8 +145,8 @@ function xuLy(m){
   else if(m.t==='huongs'){huongList=m.ds||[];veHuongs();}
   else if(m.t==='draft'){if(convoId===m.id){$('#htText').value=m.text||'';$('#goiyNhan').textContent='AI soạn nháp — xem/sửa rồi bấm Gửi:';$('#goiyNhan').style.display='block';bao(m.ok?'✎ AI soạn xong. Xem lại rồi bấm Gửi.':'✗ '+(m.msg||'Lỗi soạn'));}}
 }
-function veHuongs(){const el=$('#huongs');el.innerHTML=huongList.map((h,i)=>`<button class="chip" data-i="${i}">${esc(h.ten)}</button>`).join('');
-  el.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{const hu=huongList[b.dataset.i];if(hu&&convoId){lastHuong=hu.ten;pub({t:'soan',id:convoId,noidung:hu.noidung});bao('AI đang soạn theo hướng: '+hu.ten+'…');}});}
+function veHuongs(){const el=$('#selMau');el.innerHTML='<option value="">✦ Chọn câu mẫu EGOPLAY…</option>'+huongList.map((h,i)=>`<option value="${i}">${esc(h.ten)}</option>`).join('');}
+$('#selMau').onchange=()=>{const i=$('#selMau').value;if(i===''||!convoId){return;}const hu=huongList[i];if(hu){lastHuong=hu.ten;$('#htText').value=hu.noidung||'';$('#goiyNhan').textContent='Câu mẫu — xem/sửa rồi bấm Gửi:';$('#goiyNhan').style.display='block';bao('✓ Đã thả câu mẫu: '+hu.ten);}$('#selMau').value='';};
 function veList(){
   const ds=lastInbox[loc]||[];const el=$('#list');
   if(!ds.length){el.innerHTML='<div class="trong">Không có khách nào.</div>';return;}
@@ -176,7 +177,7 @@ $('#tabXong').onclick=()=>{loc='xong';$('#tabXong').classList.add('on');$('#tabC
 $('#btLamMoi').onclick=()=>{pub({t:'refresh'});bao('Đang làm mới…');};
 $('#btBack').onclick=()=>{$('#hoithoai').classList.remove('open');convoId=null;};
 $('#btGui').onclick=()=>{const tx=$('#htText').value.trim();if(!tx){bao('Chưa có nội dung');return;}if(!confirm('Gửi câu này cho khách?'))return;pub({t:'send',id:convoId,text:tx,huong:lastHuong});bao('Đang gửi…');};
-$('#btDieuHuong').onclick=()=>{const tx=$('#htText').value.trim();if(!tx){bao('Gõ hướng xử lý vào ô trước, hoặc bấm 1 hướng có sẵn');return;}lastHuong='bạn gõ';pub({t:'soan',id:convoId,noidung:tx});bao('AI đang soạn theo hướng bạn gõ…');};
+$('#btDieuHuong').onclick=()=>{const tx=$('#htText').value.trim();if(!tx){bao('Gõ đại ý lỗi vào ô (vd: không mở được game), hoặc chọn câu mẫu');return;}lastHuong='bạn gõ';pub({t:'soan',id:convoId,noidung:tx});bao('AI đang tìm câu mẫu khớp…');};
 $('#btUltra').onclick=()=>{if(!convoId)return;if(!confirm('Cho tool VÀO ULTRA máy khách này để xử lý?\n(Chỉ chạy khi đã tắt bản test và khách đã gửi ID/Pass)'))return;const tx=$('#htText').value.trim();pub({t:'ultra',id:convoId,noidung:tx});bao('Đang yêu cầu vào Ultra…');};
 $('#btXong').onclick=()=>{if(convoId){pub({t:'done',id:convoId});$('#hoithoai').classList.remove('open');}};
 // cài đặt
@@ -188,6 +189,8 @@ $('#btLuu').onclick=()=>{localStorage.sv=$('#cfServer').value.trim();localStorag
 // khởi động
 if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 if(!cfg().base){moCai();}else{sub();pub({t:'refresh'});}
+// nhịp tim: khi app đang mở, báo tool "còn thức" để tool ngó nhanh (1.5s). Đóng app thì thôi.
+setInterval(()=>{if(!document.hidden&&cfg().base)pub({t:'ping'});},15000);
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&cfg().base){if(!es||es.readyState===2)sub();pub({t:'refresh'});}});
 </script>
 </body>
