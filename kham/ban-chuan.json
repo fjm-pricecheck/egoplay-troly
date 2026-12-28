@@ -1,0 +1,5608 @@
+{
+ "tao_luc": "2026-12-28 18:31:12",
+ "nguon_may": {
+  "os": "Microsoft Windows 11 Pro",
+  "ver": "10.0.26100",
+  "build": "26100",
+  "arch": "64-bit"
+ },
+ "toi_thieu": {
+  "ram_gb": 15.6,
+  "cpu_nhan": 6
+ },
+ "mong_doi": {
+  "DirectPlay": "Enabled",
+  "SmartAppControl_chuan": "Off"
+ },
+ "thu_muc_game_goc": "C:\\Program Files (x86)\\EGO Media\\EGO Play\\Game",
+ "compat_game": {
+  "AOE1\\Empiresx.exe": "~ DWM8And16BitMitigation RUNASADMIN WIN7RTM",
+  "AOEFULL\\Empiresx.exe": "DWM8And16BitMitigation",
+  "AOEFULL\\Empiresxhdr.exe": "DWM8And16BitMitigation",
+  "AOE1R\\Empiresx.exe": "DWM8And16BitMitigation",
+  "AOEFULL\\Empiresxhd.exe": "DWM8And16BitMitigation",
+  "AOEFULL\\AOEFULL\\EmpiresxrM.exe": "DWM8And16BitMitigation"
+ },
+ "compat_launcher": {
+  "Bin\\EGOPlay.exe": "~ DPIUNAWARE"
+ },
+ "fix_files": [
+  "AOE1R\\AoEHlp.dll",
+  "AOE1R\\CD.exe",
+  "AOE1R\\D3dHook.dll",
+  "AOE1R\\Dplay60a.exe",
+  "AOE1R\\EGOPlay.ini",
+  "AOE1R\\ExWE.dll",
+  "AOE1R\\Service.dll",
+  "AOE1R\\Setupreg.exe",
+  "AOE1R\\TCF.CFG",
+  "AOE1R\\WEData\\9x\\dplayx.dll",
+  "AOE1R\\WEData\\TCF.CFG",
+  "AOE1R\\WEData\\nt\\dplayx.dll",
+  "AOE1R\\aelaunch.dll",
+  "AOE1R\\ddraw.dll",
+  "AOE1R\\dplayx.dll",
+  "AOE1R\\dpwsockx.dll",
+  "AOE1R\\ego_gpu.dll",
+  "AOE1R\\language.dll",
+  "AOE1R\\languagex.dll",
+  "AOE1\\AoEHlp.dll",
+  "AOE1\\CD.exe",
+  "AOE1\\D3dHook.dll",
+  "AOE1\\Dplay60a.exe",
+  "AOE1\\EGOPlay.ini",
+  "AOE1\\ExWE.dll",
+  "AOE1\\Service.dll",
+  "AOE1\\Setupreg.exe",
+  "AOE1\\TCF.CFG",
+  "AOE1\\WEData\\9x\\dplayx.dll",
+  "AOE1\\WEData\\TCF.CFG",
+  "AOE1\\WEData\\nt\\dplayx.dll",
+  "AOE1\\aelaunch.dll",
+  "AOE1\\ddraw.dll",
+  "AOE1\\dplayx.dll",
+  "AOE1\\dpwsockx.dll",
+  "AOE1\\ego_gpu.dll",
+  "AOE1\\language.dll",
+  "AOE1\\languagex.dll",
+  "AOEFULL\\CD.exe",
+  "AOEFULL\\Dplay60a.exe",
+  "AOEFULL\\EGOPlay.ini",
+  "AOEFULL\\Service.dll",
+  "AOEFULL\\Setupreg.exe",
+  "AOEFULL\\data\\dplay60a.exe",
+  "AOEFULL\\data\\dplayx.dll",
+  "AOEFULL\\data\\dsound.dll",
+  "AOEFULL\\data\\wndmode.dll",
+  "AOEFULL\\ddraw.dll",
+  "AOEFULL\\dplayx.dll",
+  "AOEFULL\\dpwsockx.dll",
+  "AOEFULL\\ego_gpu.dll",
+  "AOEFULL\\exwe.dll",
+  "AOEFULL\\language.dll",
+  "AOEFULL\\languagex.dll"
+ ],
+ "so_file": 1104,
+ "files": [
+  {
+   "path": "AOE1\\aelaunch.dll",
+   "sha": "30437F6A80A81FF6BD2314E2B245D024F78903223A077D181A142C15985B6432",
+   "size": 32768
+  },
+  {
+   "path": "AOE1\\AoEHlp.dll",
+   "sha": "641DF6566603344FA1BA727061205C49DE5880F5B0AA59A3C40D2608F00FB48B",
+   "size": 32768
+  },
+  {
+   "path": "AOE1\\CD.exe",
+   "sha": "4F13A966B913743E0153558D90AFEF41DE075A7EBCABC227CC744BC097A4FBA8",
+   "size": 32768
+  },
+  {
+   "path": "AOE1\\D3dHook.dll",
+   "sha": "05E2CEA0249666B722703B01874A58468386D201F31C0D01625BD9E5740E21A6",
+   "size": 787456
+  },
+  {
+   "path": "AOE1\\ddraw.dll",
+   "sha": "2DC6082DF65EF7034777918986725F6BD649AE1D844DBD63CDA94DF3E080056B",
+   "size": 143360
+  },
+  {
+   "path": "AOE1\\Dplay60a.exe",
+   "sha": "35C96410D4D985CB09563F4A1319877BFF8FB7EAA71C5D1C9ADAF428B73AEBCC",
+   "size": 255744
+  },
+  {
+   "path": "AOE1\\dplayx.dll",
+   "sha": "CDD78EBF85F11B7668587BE4B8CF47FFA78F83033E65273A0B6B95B65B69025E",
+   "size": 213504
+  },
+  {
+   "path": "AOE1\\dpwsockx.dll",
+   "sha": "E9C8CC9C2B4284836FBF611A17461064C8D88B7F8DA4D25D54EDCD182BBB0BB3",
+   "size": 168960
+  },
+  {
+   "path": "AOE1\\ego.bin",
+   "sha": "19043E8EB023B0B328498639A15A61021FA86EA8342C910A280C0D5C4A9B7FBF",
+   "size": 459172
+  },
+  {
+   "path": "AOE1\\EGOPlay.ini",
+   "sha": "A1F8FBA552B4F7479FBB6B51A7922A4F3EB3DC4DE44D12D13C51311309D3989A",
+   "size": 1797
+  },
+  {
+   "path": "AOE1\\egoplay.log",
+   "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "size": 0
+  },
+  {
+   "path": "AOE1\\egoplay_replay.dll",
+   "sha": "EFC4991B5A3CF6873F64122D81E4E4D16F470EB23D1A198257BE3EFAFB29B780",
+   "size": 1260584
+  },
+  {
+   "path": "AOE1\\egoplay_replay.exe",
+   "sha": "8E685E1790F5CC4A682AC6677CB81E23A3C83867B885254FBEB508A5FD72717B",
+   "size": 392232
+  },
+  {
+   "path": "AOE1\\ego_gpu.dll",
+   "sha": "467FFD91903225DE24B9D8A764E8C2455436292AA22BE4F3BB2C5AD5A0EC7672",
+   "size": 366592
+  },
+  {
+   "path": "AOE1\\Empiresx.exe",
+   "sha": "3CA7EB4B9812C81799FDBE51ED57BC201E69012A71EBC239D7B1D53ACFF8A769",
+   "size": 1592832
+  },
+  {
+   "path": "AOE1\\EmpiresxM.exe",
+   "sha": "374BAAFED6307C49A30C5E6E1FE8BD5288DA549C0FEE74E9CC39CB742473C0C6",
+   "size": 1592832
+  },
+  {
+   "path": "AOE1\\ExWE.dll",
+   "sha": "AEC544B1D91D522A561C31965101E3C8C9264195306D07DFA2C9C2624D74F2D4",
+   "size": 172032
+  },
+  {
+   "path": "AOE1\\game0.nfo",
+   "sha": "31E2AE4B67D2B78015F46BEBB44829F290F27324E0900A3B9798C04C5CD648E3",
+   "size": 12
+  },
+  {
+   "path": "AOE1\\game1.nfo",
+   "sha": "31E2AE4B67D2B78015F46BEBB44829F290F27324E0900A3B9798C04C5CD648E3",
+   "size": 12
+  },
+  {
+   "path": "AOE1\\gameport.dat",
+   "sha": "E0279793F7A107E925CAD65DEB6C23846C2FEC4AA5C6A2A83824DE240847C744",
+   "size": 31
+  },
+  {
+   "path": "AOE1\\language.dll",
+   "sha": "3FCA20F2F48DC029C0793F32A906A82C5E0FD99292A9F9843C4266D3ABA5D0F5",
+   "size": 174080
+  },
+  {
+   "path": "AOE1\\languagex.dll",
+   "sha": "4D574896A6B94A451FC5C20497E1D34C440F3B7D8A93219D4C82470516155A39",
+   "size": 160256
+  },
+  {
+   "path": "AOE1\\Service.dll",
+   "sha": "EC911BBC97CB437B9659AF0871E081493D5802C60FCE8FB6FCB1B9717A4D339E",
+   "size": 1739776
+  },
+  {
+   "path": "AOE1\\Setupreg.exe",
+   "sha": "9E87F06DB2B7A39E1CC230EED771CC090F3A299F8CFB770E3C1508829B0AB710",
+   "size": 31232
+  },
+  {
+   "path": "AOE1\\TCF.CFG",
+   "sha": "DBB49805A8432880D343FBDDC1622BE8849BDEEFC0F72000E573BDB29277BF7C",
+   "size": 47
+  },
+  {
+   "path": "AOE1\\campaign\\Ascent of Egypt Learning Campaign.cpn",
+   "sha": "AB4C342BFA2C0E54E5744E372A82393E8C44F12A1AAAE8F7C312FB3090408744",
+   "size": 1315091
+  },
+  {
+   "path": "AOE1\\campaign\\Expansion 1 rise of rome.cpx",
+   "sha": "A2D0570FE92DC6BDC6BA7801138BBB2C1D19D7FA62AF7CFB0602F2F8B35745C5",
+   "size": 1062706
+  },
+  {
+   "path": "AOE1\\campaign\\Expansion 2 ave caesar.cpx",
+   "sha": "2C1147AD97449CCA4B97BA8BE15C79559ED3E37B33F27EFEB21B2399FB2E9AB9",
+   "size": 604455
+  },
+  {
+   "path": "AOE1\\campaign\\Expansion 3 pax romana.cpx",
+   "sha": "22ED9CF6FD1432EE56A6E83F3CB1D08926DBAA64B5F8336E3662D09D2FA1848D",
+   "size": 733906
+  },
+  {
+   "path": "AOE1\\campaign\\Expansion enemies of rome.cpx",
+   "sha": "635954644672B5D8E37A65F96413E6BE8E7B165176E1C03F9D1F146C5E406821",
+   "size": 700246
+  },
+  {
+   "path": "AOE1\\campaign\\Glory of Greece.cpn",
+   "sha": "7D0E3BF7399C2E3938157DE19F9CC650D364E91DA1F816ED27E7013904590952",
+   "size": 987900
+  },
+  {
+   "path": "AOE1\\campaign\\Voices of Babylon.cpn",
+   "sha": "79452E1D6728E720AE3AF054E3E7C039396B056B73932AABF753181072ED7970",
+   "size": 895236
+  },
+  {
+   "path": "AOE1\\campaign\\Yamato Empire of the Rising Sun.cpn",
+   "sha": "33A68EABB23EDDDC9F55F9F22EC915C5170A9115A2AFCB5C4825569F54ED1999",
+   "size": 962575
+  },
+  {
+   "path": "AOE1\\data\\aggressive 3 attackers.per",
+   "sha": "C84C58F986CB9C8B57456C0C15DA3028707409B40FE4AFCC74BD8F6188CE3358",
+   "size": 2635
+  },
+  {
+   "path": "AOE1\\data\\aggressive no defend.per",
+   "sha": "E471908B3AA8836C9AD3133CC60ADB78F431F93EFBFF0422582990C7F732DD14",
+   "size": 3754
+  },
+  {
+   "path": "AOE1\\data\\aggressive.per",
+   "sha": "CD89D9840A96F40D71937F817223F7F7C41B1EAEFD928F82B9935C938690A361",
+   "size": 3754
+  },
+  {
+   "path": "AOE1\\data\\aoe.ply",
+   "sha": "8E6EA60F84477C29FDF6D440630B7C0B216B4FE40B94E4EDF0B304109CD234EC",
+   "size": 4189
+  },
+  {
+   "path": "AOE1\\data\\Archers Bronze.ai",
+   "sha": "96FF418A0925BB2118376B1AFEA40C1B2E5B74823D6E02FE5C2909F8AE23133A",
+   "size": 2885
+  },
+  {
+   "path": "AOE1\\data\\Archers Iron.ai",
+   "sha": "E9CCDF969B720495B005830FA4A39537D11E33E6301A4781F62DD40DB9A372F7",
+   "size": 3314
+  },
+  {
+   "path": "AOE1\\data\\Assyria Ballista.ai",
+   "sha": "EAA2DCB404DA60D9557D4F418D1EA2D55D80A87EAB6215A89A43D61CD1049666",
+   "size": 2902
+  },
+  {
+   "path": "AOE1\\data\\Assyria Bowmen.ai",
+   "sha": "08E5E86C359067AF059D8981E36B84FBAFAB4648B8F664251E6A45E41A172228",
+   "size": 3095
+  },
+  {
+   "path": "AOE1\\data\\Babylon Scouts.ai",
+   "sha": "BB8B2C1FE9A14EF71C291C1857981BF9D93FEAF1ED7E35CA838A0878C2C75F14",
+   "size": 3784
+  },
+  {
+   "path": "AOE1\\data\\Babylon Swordsmen.ai",
+   "sha": "CF775F51F858DADE306C1E618D8DB9630C9BC717A37ECC61DD0D3D1F8038C587",
+   "size": 3467
+  },
+  {
+   "path": "AOE1\\data\\Border.drs",
+   "sha": "79963D1385B9F15C8F84A830B818B3DC5DE94EF2576C625E2C1DD462549766E7",
+   "size": 269138
+  },
+  {
+   "path": "AOE1\\data\\Cav Archer Iron.ai",
+   "sha": "0D14EF7970607821E2E05E532E1204FFD8F47A4B63D216D85C2255A8BAEE8B4D",
+   "size": 2911
+  },
+  {
+   "path": "AOE1\\data\\Cavalry Bronze.ai",
+   "sha": "987C2355D729597D4A3A15F8AFFA42E6C21ADA24D8BD1230A9BC078B0032946F",
+   "size": 2960
+  },
+  {
+   "path": "AOE1\\data\\Cavalry Iron.ai",
+   "sha": "D82BB1F0FB109E05A9070226EA03734B800E96DA4FE6F3544158B9E962F03DA8",
+   "size": 2503
+  },
+  {
+   "path": "AOE1\\data\\Choson Axemen.ai",
+   "sha": "D4D3ABC2ECA63F0DC253B3AE490BE9452C27A5898CAED305CF0A423C5ACB5943",
+   "size": 3858
+  },
+  {
+   "path": "AOE1\\data\\Choson Swordsmen.ai",
+   "sha": "F1FDE0B33AFE9BD5BBF14CE56F8D6DAE050B2EF58CE3DA69B021074E1CF9C46D",
+   "size": 3550
+  },
+  {
+   "path": "AOE1\\data\\closedpw.exe1",
+   "sha": "590E854EDCC519E096C5B98A925F8FC28BD5F09028AC660043017E279EF0B63E",
+   "size": 29184
+  },
+  {
+   "path": "AOE1\\data\\Death Match Assyria.ai",
+   "sha": "13F21894203DF4551D4B725A6F75D9E1D0DAAA4626B700DC22824104BC0C8D5D",
+   "size": 3382
+  },
+  {
+   "path": "AOE1\\data\\Death Match Babylon.ai",
+   "sha": "0937246B0A3AA4BD6D08AD713C71A10BAF14592ECA608F106CB20400A79847EF",
+   "size": 3686
+  },
+  {
+   "path": "AOE1\\data\\Death Match Choson.ai",
+   "sha": "BC183FFA88B53807CDC2C1552E114C770D890A769AAB19E7BA05943B3D69CCB3",
+   "size": 3435
+  },
+  {
+   "path": "AOE1\\data\\Death Match Egypt.ai",
+   "sha": "267F3595CF46762289A3B02F1F88CE53B3C91901FADE7468090296DDB8C74005",
+   "size": 3758
+  },
+  {
+   "path": "AOE1\\data\\Death Match Greek.ai",
+   "sha": "3D7C0BD4B3C6D83A21B6214F8796206790C7AF68A92B5165A752831889E6C6D8",
+   "size": 3789
+  },
+  {
+   "path": "AOE1\\data\\Death Match Hittite.ai",
+   "sha": "9BFB0857A93F37D4BAFB64B5E0EB7F5EFAAB8885F915883E354275C2C25A81C7",
+   "size": 3118
+  },
+  {
+   "path": "AOE1\\data\\Death Match Minoa.ai",
+   "sha": "C9F185FF9314F7767B239E5DABA35ED7D5B3D63633331AF32ECC65BE95C50CA8",
+   "size": 3104
+  },
+  {
+   "path": "AOE1\\data\\Death Match Persia.ai",
+   "sha": "4A5456035C6ADECF9F2C7B625340B8098F4C40BEE9330E15288A26872F6B4811",
+   "size": 3984
+  },
+  {
+   "path": "AOE1\\data\\Death Match Phoenicia.ai",
+   "sha": "80B2DD0278F0F87CB9F7372E0D7DC6D68C4EF0881177F24215CE7BF86A5EC6AC",
+   "size": 4005
+  },
+  {
+   "path": "AOE1\\data\\Death Match Shang.ai",
+   "sha": "E4B280194725B8FA7200797822760FEF2930E03A195453A18142D285F1A7B63B",
+   "size": 3478
+  },
+  {
+   "path": "AOE1\\data\\Death Match Sumeria.ai",
+   "sha": "ED5B15971CD53656E5DBBAF6246005D2E0800441CD1696703F6F65D53A508E69",
+   "size": 3125
+  },
+  {
+   "path": "AOE1\\data\\Death Match Yamato.ai",
+   "sha": "BC84EC73D71AAC49F7E216FA80F4ED5B567F1102A69FA7A6F4409B3B2A682814",
+   "size": 3615
+  },
+  {
+   "path": "AOE1\\data\\Default.cty",
+   "sha": "B0443C9E31CEDD5CACB24DF7A31644AEB52B02928A2B59EAF9085F788B4EEDDF",
+   "size": 11000
+  },
+  {
+   "path": "AOE1\\data\\Default.per",
+   "sha": "B7B284E6F0D609D31361EE499D7D8265680A4FF27A6DC7CF6286B9683E154D5C",
+   "size": 58
+  },
+  {
+   "path": "AOE1\\data\\Defensive.per",
+   "sha": "851C7C036CE7A53F308613527D280A1A7761106DFD006FBB95AC8590D5C23500",
+   "size": 4257
+  },
+  {
+   "path": "AOE1\\data\\Egypt Chariots.ai",
+   "sha": "A3516B99A16E5022B7D4D05509820FD1D5CA9919FF0978C47BAB1FED7B985D11",
+   "size": 3243
+  },
+  {
+   "path": "AOE1\\data\\Egypt War Elephants.ai",
+   "sha": "25E73ECF261F7897BE6C4DE1AC331364277E67A1BF103057CBC2E3635D57EB11",
+   "size": 3116
+  },
+  {
+   "path": "AOE1\\data\\Elephant Archer Iron.ai",
+   "sha": "9600B02495AE9EE453683853C12F031A55BE842C764EA50EA1996ED0BD520900",
+   "size": 3165
+  },
+  {
+   "path": "AOE1\\data\\Empires.dat",
+   "sha": "8C28F83DF77BB23174F85B0BD5281D2F0A2F3539A0E47342A2ED757D6252502E",
+   "size": 181610
+  },
+  {
+   "path": "AOE1\\data\\graphics.drs",
+   "sha": "0CADCB04938BA5AB430747181AB65FC355271E8F8277D1FBD37A673A611FB8C8",
+   "size": 16871914
+  },
+  {
+   "path": "AOE1\\data\\Greek Phalanx.ai",
+   "sha": "20FD3F0F6EDB3D9D91FDDABE5858E56032DB3FDB3C05813DB3292F26EBCBF74D",
+   "size": 3115
+  },
+  {
+   "path": "AOE1\\data\\Hittite Bowmen.ai",
+   "sha": "4D00432C9E2F15076242CD57E60FEC9C1E8EB11B950FD911DACE9A311125AE5F",
+   "size": 3184
+  },
+  {
+   "path": "AOE1\\data\\Hittite Horse Archers.ai",
+   "sha": "95A0D357F2DE7C919444988F6B99C87BA24DAAA3D47160EA094E035C88851E43",
+   "size": 2991
+  },
+  {
+   "path": "AOE1\\data\\Immortal Assyria.ai",
+   "sha": "F0BE2FFB4FEE5B53B87F75049920342FC3A1CCD3140285DC96F2FA95ABF9C06C",
+   "size": 2796
+  },
+  {
+   "path": "AOE1\\data\\Immortal Egypt.ai",
+   "sha": "51C3EC637AC41A3B4EEB7221369C0DA642A29F451865019434A5F046696B0FE1",
+   "size": 3449
+  },
+  {
+   "path": "AOE1\\data\\Immortal Greek.ai",
+   "sha": "53C101B4CAB88E06368EFAC2443E2D98A9936DD0D1947DC2CFB1908089B69428",
+   "size": 3366
+  },
+  {
+   "path": "AOE1\\data\\Immortal Minoa.ai",
+   "sha": "1F8A56F8ED722294E69372864F31EDE49346537E12A5F047A20156A49C43E1B2",
+   "size": 4301
+  },
+  {
+   "path": "AOE1\\data\\Immortal Sumeria.ai",
+   "sha": "67AE23C1FD2AD6A628FB6FB6E771B74DAA7C52BE16C5207FF37317F55E0DEC0F",
+   "size": 3396
+  },
+  {
+   "path": "AOE1\\data\\Immortal Yamato.ai",
+   "sha": "59B699E1BCD0ACB14AC77B1726F72327B816F95FEFA6869F8FDDB2944B41C1D5",
+   "size": 3093
+  },
+  {
+   "path": "AOE1\\data\\Infantry Bronze.ai",
+   "sha": "1B4DB670CF726A86247A599E8749441A6BD59EA2D6FA41D26909A313E3A735D4",
+   "size": 3581
+  },
+  {
+   "path": "AOE1\\data\\Infantry Stone.ai",
+   "sha": "B32428D782335D7383C7DDB87E655B5F2D62B294FBA1AFB005A9395C5E88441B",
+   "size": 3294
+  },
+  {
+   "path": "AOE1\\data\\Infantry Tool.ai",
+   "sha": "6CD8A41FB920862AA7B47783A43D2C42A22646332CA886A44E27425B37D89058",
+   "size": 3671
+  },
+  {
+   "path": "AOE1\\data\\Interfac.drs",
+   "sha": "8A7F1B1F9009D4BC0262C7890935D69D62668C80751EC3B861345064A0E63D33",
+   "size": 26925693
+  },
+  {
+   "path": "AOE1\\data\\list.cr",
+   "sha": "E2C1042DA9A68D5234427D17F219E312DC74425B14BAC0B40E378A8DB0DCC47D",
+   "size": 4172
+  },
+  {
+   "path": "AOE1\\data\\Minoa Composite bowmen.ai",
+   "sha": "F490942E65556C38E32C0A3612791C63067A3E4EECCA481BC9A3AEE18B7C58EB",
+   "size": 3959
+  },
+  {
+   "path": "AOE1\\data\\Passive Aggressive.per",
+   "sha": "DEA9FEE79DBFA6B78FC0F202A2F06424279F3041EAD0735E6742504833439A08",
+   "size": 513
+  },
+  {
+   "path": "AOE1\\data\\Passive.per",
+   "sha": "796F159AE318E0BAB3754DA9D8DE4A695E4358A40493B9C2A9B71CDC307952E9",
+   "size": 5260
+  },
+  {
+   "path": "AOE1\\data\\Persia Elephant Archers.ai",
+   "sha": "B05976208B40B1383EEEBE767DA9446EE2F613DE7D667F7D7064C0F106D8A299",
+   "size": 3429
+  },
+  {
+   "path": "AOE1\\data\\Phalanx Bronze.ai",
+   "sha": "5D06DDD4D2AFE5123244109E712C84B9C0B010685A8CCB5AAB4BC5CAD7ABF751",
+   "size": 3239
+  },
+  {
+   "path": "AOE1\\data\\Phalanx Iron.ai",
+   "sha": "EC373F080713E421F45035794F47CF3755A826AA00BE7E677BB99D3E83D98450",
+   "size": 3266
+  },
+  {
+   "path": "AOE1\\data\\Phoenicia Elephants.ai",
+   "sha": "F93641E8DB9E288D73DE8C70CCCBCD8F91CF9BAC0F6C9EF21ED2D95A03DAD2A6",
+   "size": 3633
+  },
+  {
+   "path": "AOE1\\data\\Priest Bronze.ai",
+   "sha": "774ABD4B9939AC64BE7EA75B86A8CDEF4DB1FDF09A6AF7EC629E8C8B54FCAFE8",
+   "size": 3223
+  },
+  {
+   "path": "AOE1\\data\\Priest Iron.ai",
+   "sha": "EDD143C9B4EB0FD70EA25401D459C6C230011375E8C0C353714F749B55167F89",
+   "size": 3359
+  },
+  {
+   "path": "AOE1\\data\\rules.rps",
+   "sha": "65F3A0F46B9F4AF16CA5C0F51B54460BF98E9F745A9566B88764EFC3C6484FC2",
+   "size": 3400
+  },
+  {
+   "path": "AOE1\\data\\shadow.col",
+   "sha": "FF5A5E1F5C7036765CA3DE5E08782EF2733B5D60DCD3FF0CB0DC90C191B95C80",
+   "size": 1192
+  },
+  {
+   "path": "AOE1\\data\\Shang Cavalry.ai",
+   "sha": "66328D12E5BE02C6D4075F9977D8F238B34520729F189E7210BFE25C081419D6",
+   "size": 3295
+  },
+  {
+   "path": "AOE1\\data\\Shang Clubmen.ai",
+   "sha": "C839D780BDD94A0BB2D60F738EF1B0294C507304140DB8567E9CA36E62AE8F7E",
+   "size": 3397
+  },
+  {
+   "path": "AOE1\\data\\Shang Heavy Cavalry.ai",
+   "sha": "5880F1343503A8E83A9B6AC10FB67E7DAA4699BDADA73F5229AE10859B2885C2",
+   "size": 3401
+  },
+  {
+   "path": "AOE1\\data\\sounds.drs",
+   "sha": "DA8C66CE1D6ECE61A1EDF43AF096C2D4461CF808EFF069246B5CE1E579F46428",
+   "size": 4539177
+  },
+  {
+   "path": "AOE1\\data\\Sumeria Catapults.ai",
+   "sha": "CC150875EF78A95AED2B38000E2ED8A580A8B2836E3EBBCB0D047F196DFEBF4F",
+   "size": 3484
+  },
+  {
+   "path": "AOE1\\data\\Sumeria Scouts.ai",
+   "sha": "2E5CA1ED658C169123FEDE50774DCFE3A3A7DB34CC9BCF0D0A817F81D03AF951",
+   "size": 3548
+  },
+  {
+   "path": "AOE1\\data\\super aggressive.per",
+   "sha": "6A8C84ACB30E7AEF6D1D7BD1101C845CB78C90A17AF3C3ED1EED4EBD158C451F",
+   "size": 3754
+  },
+  {
+   "path": "AOE1\\data\\Terrain.drs",
+   "sha": "D3CF28BCAAA561093DBA1AC4884AB48EACB34320453C49DD891CB6847D9B3CC6",
+   "size": 104982
+  },
+  {
+   "path": "AOE1\\data\\Tileedge.dat",
+   "sha": "CA7EA32B32A1546C2F2BECA79F526794F69C0718C84B4B9E862E08223BA07ABA",
+   "size": 147304
+  },
+  {
+   "path": "AOE1\\data\\Trireme Bronze.ai",
+   "sha": "C4735ABB2B26E7BF9D3F19DB1B6B6F6409F33A15D17520D25EF5BB035978DF20",
+   "size": 3227
+  },
+  {
+   "path": "AOE1\\data\\Trireme Iron.ai",
+   "sha": "DA771119867C20AC5174FB0C6C7099D4F6EF2F3A698984E38CD3BB6E13285C9A",
+   "size": 3220
+  },
+  {
+   "path": "AOE1\\data\\War Elephant Iron.ai",
+   "sha": "E10FE0D38DFD727AD2DC861A2D5DF3C8DDE75670632B161F94E997C71020F9A5",
+   "size": 2398
+  },
+  {
+   "path": "AOE1\\data\\Yamato Heavy Cavalry.ai",
+   "sha": "99AD0E194C435944035537DDF2DCB9C7C0FD02652ED0D492D5E0C6B3B45BFD95",
+   "size": 3410
+  },
+  {
+   "path": "AOE1\\data2\\Aggressive 3 attackers.per",
+   "sha": "C84C58F986CB9C8B57456C0C15DA3028707409B40FE4AFCC74BD8F6188CE3358",
+   "size": 2635
+  },
+  {
+   "path": "AOE1\\data2\\Aggressive no defend.per",
+   "sha": "E471908B3AA8836C9AD3133CC60ADB78F431F93EFBFF0422582990C7F732DD14",
+   "size": 3754
+  },
+  {
+   "path": "AOE1\\data2\\Aggressive.per",
+   "sha": "CD89D9840A96F40D71937F817223F7F7C41B1EAEFD928F82B9935C938690A361",
+   "size": 3754
+  },
+  {
+   "path": "AOE1\\data2\\aoe.ply",
+   "sha": "8E6EA60F84477C29FDF6D440630B7C0B216B4FE40B94E4EDF0B304109CD234EC",
+   "size": 4189
+  },
+  {
+   "path": "AOE1\\data2\\Archers bronze.ai",
+   "sha": "B9F9E50FFF1212EB3B12F84192AC6809361B4B625D203B0CB91F94BC2B0AF034",
+   "size": 3442
+  },
+  {
+   "path": "AOE1\\data2\\Archers iron.ai",
+   "sha": "680D08C2959762FF81DEAFF5F9A1DA566DACB59258EC32A573A0EF20DB18C59C",
+   "size": 3311
+  },
+  {
+   "path": "AOE1\\data2\\Assyria archer bronze.ai",
+   "sha": "6E0B23055FAB05EC72D4F17109B113A19887213DF412E79D248D75DB195D730D",
+   "size": 2764
+  },
+  {
+   "path": "AOE1\\data2\\Assyria archer iron.ai",
+   "sha": "9125A224D2064103E0981BD4799A6AD76C6C52640A854B2BE5BE8CB2587F18CA",
+   "size": 3326
+  },
+  {
+   "path": "AOE1\\data2\\Assyria ballista.ai",
+   "sha": "C96B2392A2BD575D7F3B378D62BD64F67A30FB0C8D22DCCF1BBABD0B34907B6C",
+   "size": 3322
+  },
+  {
+   "path": "AOE1\\data2\\Assyria bowmen.ai",
+   "sha": "C30FF1471B0A5882B275FFC99D9E47FB886F3075CD6ECDC99EEF53507C94BEF2",
+   "size": 4076
+  },
+  {
+   "path": "AOE1\\data2\\Assyria bronze water.ai",
+   "sha": "12B77371A45072FA94F67368FFDCB1D46638D6CA321A318DB331E18249F3FAE7",
+   "size": 3501
+  },
+  {
+   "path": "AOE1\\data2\\Assyria infantry bronze.ai",
+   "sha": "53B6E35547A47BCEB89F90135B767CB9D49374FA93650EA82DC6F6FDC73C38E5",
+   "size": 4049
+  },
+  {
+   "path": "AOE1\\data2\\Assyria iron water.ai",
+   "sha": "F1FD97651A3D47E7FD7D7AA7DA53F6AD44DD0691E66D1879B6A9670D83D343E1",
+   "size": 3169
+  },
+  {
+   "path": "AOE1\\data2\\Babylon scouts.ai",
+   "sha": "AE1047BF900CFDFB406BE2DFACC68F34E61EA35DA6B0EF3C79A84767CCBDDA30",
+   "size": 4184
+  },
+  {
+   "path": "AOE1\\data2\\Babylon swordsmen.ai",
+   "sha": "A6AD379E7B54C1899216E0845570F0CB8284199406C7EB7580B27C302584922B",
+   "size": 3959
+  },
+  {
+   "path": "AOE1\\data2\\Babylon water.ai",
+   "sha": "5061FCCF3DC78BCDB5290B713634BCCE3921688ADD2E04955D15ACBB4E24EA0F",
+   "size": 4445
+  },
+  {
+   "path": "AOE1\\data2\\BlkEdge.Dat",
+   "sha": "CDE00D8394DB8038B2BEA584CDEE0A9BAA3BC8C6237157C0B2609E559AAAFAAE",
+   "size": 56631
+  },
+  {
+   "path": "AOE1\\data2\\Carthage bronze water.ai",
+   "sha": "EFCF280F2422E0A1559020FDBEB1A36AD41DD44B5F1C139BF550C99161389CC3",
+   "size": 3360
+  },
+  {
+   "path": "AOE1\\data2\\Carthage iron water.ai",
+   "sha": "398B53D3F01B2F7D779BA0B7887EDB3F2B206FFEE58034D813782EF344565956",
+   "size": 3510
+  },
+  {
+   "path": "AOE1\\data2\\Carthage phalanx.ai",
+   "sha": "F4103D74569ED27214F7FC1B9AEEEF109EDF75DA64C3F6E41615CEB8065551CC",
+   "size": 3113
+  },
+  {
+   "path": "AOE1\\data2\\Carthage war elephant.ai",
+   "sha": "08D5BFC5AE2686A089A8758467C56FD1BA877B5DF1B61FA7366FB45B3A5FA4B1",
+   "size": 3138
+  },
+  {
+   "path": "AOE1\\data2\\Cav archer iron.ai",
+   "sha": "1FF4A75E44D47942A68EEB0E39BCC8324F089C430A53E22A20152841EFB52429",
+   "size": 3010
+  },
+  {
+   "path": "AOE1\\data2\\Cavalry bronze.ai",
+   "sha": "F9910223247BDCED854F9BDF3AC0C58A3F34270E12C8B5D33DD3A697100A63BF",
+   "size": 2963
+  },
+  {
+   "path": "AOE1\\data2\\Cavalry iron.ai",
+   "sha": "E8ABD067B18BEC27BE825F08AEBB05BC0F79FECADEB9997F12675BF5CEB81A9B",
+   "size": 3017
+  },
+  {
+   "path": "AOE1\\data2\\Choson axemen.ai",
+   "sha": "7AFE6F3128BAA6CD0229A8E79BE1043CF5ADF7F0B2AA5BB773CB6754CA5B14C3",
+   "size": 4447
+  },
+  {
+   "path": "AOE1\\data2\\Choson bronze water.ai",
+   "sha": "895FD38675475865B5905A4DF86AC6689E480058B652F0D740454A364C089D32",
+   "size": 4122
+  },
+  {
+   "path": "AOE1\\data2\\Choson iron water.ai",
+   "sha": "698886572A50F6A1B90E31BF92434C86DA25CD8FCC780A901F9E02CEFB57E8DD",
+   "size": 4510
+  },
+  {
+   "path": "AOE1\\data2\\Choson priests.ai",
+   "sha": "0ED2D0A358B7B7F4EC1AAB35AE0EE340D44BF62853F9EFA0857AC799A0D79A92",
+   "size": 4069
+  },
+  {
+   "path": "AOE1\\data2\\Choson swordsmen.ai",
+   "sha": "A32EF0F9B5C31324B7F7C50C477EE3A4935BD3B43C75E23C516F0F8F1D782420",
+   "size": 4485
+  },
+  {
+   "path": "AOE1\\data2\\Choson.ai",
+   "sha": "0AE34F212AC760139D82D2A58445EA82E7F3698986EF72EFB734E836BDFCF67D",
+   "size": 238833
+  },
+  {
+   "path": "AOE1\\data2\\Death match assyria water.ai",
+   "sha": "3A031332069CAA5E3A131C0A0AB87955993D9082DDE05D6F9FF2F1A2E11BE98D",
+   "size": 3483
+  },
+  {
+   "path": "AOE1\\data2\\Death match assyria.ai",
+   "sha": "58DC0F8C0ECCFFCAA6868292E740C1C842F0B9D1E16BCF000A5055FE7F9D0D9F",
+   "size": 3248
+  },
+  {
+   "path": "AOE1\\data2\\Death match babylon water.ai",
+   "sha": "A17DDAB434063CB98EFD49FFB00090A0D952780051E31A4A1A5E481D1CAD141F",
+   "size": 3923
+  },
+  {
+   "path": "AOE1\\data2\\Death match babylon.ai",
+   "sha": "DB49F9F0CC01E60D8341D74C7D152145F98D0A21BFDCF41C14DE82F7C2D28C3D",
+   "size": 3884
+  },
+  {
+   "path": "AOE1\\data2\\Death match carthage water.ai",
+   "sha": "0871241267D8394A586B225E91990E8D350D2CF99AA9DB444CBAD55906A6B70C",
+   "size": 2857
+  },
+  {
+   "path": "AOE1\\data2\\Death match carthage.ai",
+   "sha": "7700176B9302BAC690CD87BF7B7277B9CF9A65EDCCB1C9A9CB5DF62438462638",
+   "size": 2704
+  },
+  {
+   "path": "AOE1\\data2\\Death match choson water.ai",
+   "sha": "76374A925F7A25F60024D06D3D3144581961B6D6256BB29E302430054868AFB3",
+   "size": 3996
+  },
+  {
+   "path": "AOE1\\data2\\Death match choson.ai",
+   "sha": "2EA3CBF59720935BC5055FC3B1AC102001562613D895B621F612975898C9C4A3",
+   "size": 4239
+  },
+  {
+   "path": "AOE1\\data2\\Death match egypt water.ai",
+   "sha": "E92E8CF08DF4290273616A85EE92B4E7CBA70752A75C1C45EB57995889643FE8",
+   "size": 4401
+  },
+  {
+   "path": "AOE1\\data2\\Death match egypt.ai",
+   "sha": "0017E5917DDE23507568A54583DC07955E445DC5D9C03707EE6BB0819FD3F7A5",
+   "size": 4052
+  },
+  {
+   "path": "AOE1\\data2\\Death match greek water.ai",
+   "sha": "7FA69300F43E0B50C4ABEBC6B4B26F0F634EF44055E87F8154E7BEDD9EDEA2B6",
+   "size": 3923
+  },
+  {
+   "path": "AOE1\\data2\\Death match greek.ai",
+   "sha": "C75642F25645538671A4BF1E292045B25E4F3CE54C8495008D39296E40A13633",
+   "size": 3418
+  },
+  {
+   "path": "AOE1\\data2\\Death match hittite water.ai",
+   "sha": "4D229F8F9E958699CD17400F0B1AB1C955BAB94834539D1807B0D9E8BE0F3520",
+   "size": 2916
+  },
+  {
+   "path": "AOE1\\data2\\Death match hittite.ai",
+   "sha": "284D3E9B54AE3C93D73E1C46F0D5E7B4D5001E735E901982A3603481039A1EF9",
+   "size": 2966
+  },
+  {
+   "path": "AOE1\\data2\\Death match macedon water.ai",
+   "sha": "284247E50064B98BEE1605A570B28772013A698E6FE43E0FFAB7B25B938DED54",
+   "size": 3680
+  },
+  {
+   "path": "AOE1\\data2\\Death match macedon.ai",
+   "sha": "39A53F1B87A50B8C05DB886FBD60AAFD8E2D4994754FD7CEE1314BDAB891AD4E",
+   "size": 2922
+  },
+  {
+   "path": "AOE1\\data2\\Death match minoa water.ai",
+   "sha": "48411D8DA4493B9B137B92514017AF2D381A97E4D320FE576C349711B5F35EF1",
+   "size": 2778
+  },
+  {
+   "path": "AOE1\\data2\\Death match minoa.ai",
+   "sha": "C7F1F1DD31BB6E51A29015822F549C8A2CCADAF649EAA024CAF108AE7A057C6E",
+   "size": 2812
+  },
+  {
+   "path": "AOE1\\data2\\Death match palmyra water.ai",
+   "sha": "B9275E751A2DFB69B47E3D76EA2EB02F231E1D183E11D0357C6E9C08B9DE41EF",
+   "size": 3455
+  },
+  {
+   "path": "AOE1\\data2\\Death match palmyra.ai",
+   "sha": "FE7221BA57ED925DDF8839E0362E281CCEDD534C51ACD0F6A89682C4D866AFEB",
+   "size": 2991
+  },
+  {
+   "path": "AOE1\\data2\\Death match persia water.ai",
+   "sha": "7B880504607D1399487C23C6B5635BCBD094F22C7DDBCF8E8747816F4BF72E88",
+   "size": 3728
+  },
+  {
+   "path": "AOE1\\data2\\Death match persia.ai",
+   "sha": "2403025C67747DBF07D017116C5E7E8FBC4634102E82682178B9580E7A24CCAE",
+   "size": 3663
+  },
+  {
+   "path": "AOE1\\data2\\Death match phoenicia water.ai",
+   "sha": "1411F7E1EDEAD94F1F3B1EAB03C7CF268EF4AADED01CC78DC6AC9638DE12A7C3",
+   "size": 3593
+  },
+  {
+   "path": "AOE1\\data2\\Death match phoenicia.ai",
+   "sha": "398A3360A6FC32FA3A727E028BD7C612D9EACBB15693E8C5D9678D12B571D48B",
+   "size": 3680
+  },
+  {
+   "path": "AOE1\\data2\\Death match rome water.ai",
+   "sha": "8D7D96FCC8B24B2567D8FCD4BA9ECF5F46A9EE9DA7FBC2E9BE270566E538496A",
+   "size": 4095
+  },
+  {
+   "path": "AOE1\\data2\\Death match rome.ai",
+   "sha": "2A142B47A6F534A5FF82A6052694681C6E8247E48977E516A5D3334034EF26E7",
+   "size": 3788
+  },
+  {
+   "path": "AOE1\\data2\\Death match shang water.ai",
+   "sha": "AB17F6A4F8CE37B81CEBF7AB474ECAF86F827F2B86D3A1354E4573E18109EDBA",
+   "size": 3629
+  },
+  {
+   "path": "AOE1\\data2\\Death match shang.ai",
+   "sha": "9F5C656A46CEE35F498AE074630A744AFC24E47E25E7DB5ED824808486FD7C49",
+   "size": 3679
+  },
+  {
+   "path": "AOE1\\data2\\Death match sumeria water.ai",
+   "sha": "5236F8835B8D03FF0C647FBCC9CAF9BD1F33B959810CD5C186007510E9ABD71A",
+   "size": 3190
+  },
+  {
+   "path": "AOE1\\data2\\Death match sumeria.ai",
+   "sha": "377B30B25EECD405C2C789A78D549E72A9E6DF30F06BC8533F956B226A259159",
+   "size": 2699
+  },
+  {
+   "path": "AOE1\\data2\\Death match yamato water.ai",
+   "sha": "F5C6FB2F7E69D9B2D0F81FE42741CF6A54B95D18E624153F52ECE28EFA6789A2",
+   "size": 3889
+  },
+  {
+   "path": "AOE1\\data2\\Death match yamato.ai",
+   "sha": "AE5E356A28B9D4862A5187C3369BFAE45D75E9B5C6A1B3D67565F27688AB2974",
+   "size": 3153
+  },
+  {
+   "path": "AOE1\\data2\\Default.ai",
+   "sha": "F3E0DFE295FDC2E01FCD12C9228446182EEF5C6674AD3FA5CFEF0ED3A948C1F7",
+   "size": 7170
+  },
+  {
+   "path": "AOE1\\data2\\Default.cty",
+   "sha": "B0443C9E31CEDD5CACB24DF7A31644AEB52B02928A2B59EAF9085F788B4EEDDF",
+   "size": 11000
+  },
+  {
+   "path": "AOE1\\data2\\Default.per",
+   "sha": "B7B284E6F0D609D31361EE499D7D8265680A4FF27A6DC7CF6286B9683E154D5C",
+   "size": 58
+  },
+  {
+   "path": "AOE1\\data2\\Defensive.per",
+   "sha": "851C7C036CE7A53F308613527D280A1A7761106DFD006FBB95AC8590D5C23500",
+   "size": 4257
+  },
+  {
+   "path": "AOE1\\data2\\Egypt archers bronze.ai",
+   "sha": "ACD7E902A9DA8C9537E4036B94BABF3E1D5517510F5D91190E9D15D2698A4BA3",
+   "size": 2823
+  },
+  {
+   "path": "AOE1\\data2\\Egypt archers iron.ai",
+   "sha": "1EA461AE4C4000DB371AF37066B6E8351E41119DFEA626C992815360DC9B6005",
+   "size": 3790
+  },
+  {
+   "path": "AOE1\\data2\\Egypt chariot archer.ai",
+   "sha": "353FB5342A9DD3C75FB359AD7FE8D906757C5B91E86F93BC8F58C46B6623FCD4",
+   "size": 3647
+  },
+  {
+   "path": "AOE1\\data2\\Egypt chariots.ai",
+   "sha": "4E2CD7A11D111C2846C4F15494D244BA96B22E767E2B56F71FC56843FB600514",
+   "size": 3898
+  },
+  {
+   "path": "AOE1\\data2\\Egypt war elephants.ai",
+   "sha": "429A9A5C57758848F0E0B6B29A044514205991F53F262973D56E6A400328D45C",
+   "size": 3455
+  },
+  {
+   "path": "AOE1\\data2\\Egypt water.ai",
+   "sha": "1A922EA827FEC7D492ECB30A14276833D158E550632E45E65D99EDA09BBF8B0C",
+   "size": 3533
+  },
+  {
+   "path": "AOE1\\data2\\Elephant archer iron.ai",
+   "sha": "B6A745DF5E185A223E7714B69533CD465FC671ABE0F9286657B1DBA7289E5317",
+   "size": 3424
+  },
+  {
+   "path": "AOE1\\data2\\empires.dat",
+   "sha": "D47C59D9ECAF5B83B467C647A69D28ECED6A0DC5B2FA873E930C86136DF5EB9D",
+   "size": 265983
+  },
+  {
+   "path": "AOE1\\data2\\Fire galley bronze.ai",
+   "sha": "BF10AEE869A2A2C0AE0EDA394C4B54D2DD7C4F1976490267DDBF7BDB07095C92",
+   "size": 3003
+  },
+  {
+   "path": "AOE1\\data2\\Fire galley iron.ai",
+   "sha": "5DD6A721776C15372C143B9D2CF58A12AA5832C67F254314C2B055A0D015271C",
+   "size": 3006
+  },
+  {
+   "path": "AOE1\\data2\\graphics.drs",
+   "sha": "2FC4E0C3B39FC6F0193847D9A5B353C45BDBC49272E064A3D40C900788FD0F5F",
+   "size": 5606663
+  },
+  {
+   "path": "AOE1\\data2\\Greek bronze water.ai",
+   "sha": "B126E1801DC2254B5EB9E04752877C0C19C4DF96AD2DF1B00867F4339D4ADB3F",
+   "size": 3337
+  },
+  {
+   "path": "AOE1\\data2\\Greek iron water.ai",
+   "sha": "A3AC15195D08FACF3247E9879E5525E6967F1127544DBB25C3C1427D6F6D6A23",
+   "size": 3462
+  },
+  {
+   "path": "AOE1\\data2\\Greek phalanx.ai",
+   "sha": "9AEDB4EC96F2DDD8401EC50D6A18BFCA29317BFF01CBD912B38B501A487BAB7A",
+   "size": 3418
+  },
+  {
+   "path": "AOE1\\data2\\Greek priests.ai",
+   "sha": "548A0E1237C825438C63A41E6899826203D2A64D3ECBF4CF78232337B1883262",
+   "size": 3447
+  },
+  {
+   "path": "AOE1\\data2\\Greek siege.ai",
+   "sha": "D3E091D5D6638C69D0E748CB29C5A7E5EF73B3A4CD5655B3BF0598D66768AA70",
+   "size": 4073
+  },
+  {
+   "path": "AOE1\\data2\\Hittite bowmen.ai",
+   "sha": "0008917537F3E953CE9076298BE2389624527114ABDF4AA063528C827A88E617",
+   "size": 3496
+  },
+  {
+   "path": "AOE1\\data2\\Hittite elephant.ai",
+   "sha": "3EE24409B47E7AD2AE77D65BB331537CDBEB2EE457EDD1248360BC409830DD0E",
+   "size": 2965
+  },
+  {
+   "path": "AOE1\\data2\\Hittite horse archers.ai",
+   "sha": "0DF261BF0643C743C479A78C3414D7F320BD6CEE02A017353C4A7F17DDF01CA7",
+   "size": 3321
+  },
+  {
+   "path": "AOE1\\data2\\Hittite water.ai",
+   "sha": "F2199D61AD4D80E80D55F0D51156DF3AE443203E16BBD5AA769FF7C3D81A897F",
+   "size": 3148
+  },
+  {
+   "path": "AOE1\\data2\\Immortal assyria.ai",
+   "sha": "B7F51080A67649CD807849C88D56138C15B9A16E467F888A0446BF5B0037DB33",
+   "size": 2862
+  },
+  {
+   "path": "AOE1\\data2\\Immortal egypt.ai",
+   "sha": "B75AF3234A1B777A2631A0F5105AB4F4D8ECD12E01D3C3175C8A286B6E96D90B",
+   "size": 3999
+  },
+  {
+   "path": "AOE1\\data2\\Immortal greek.ai",
+   "sha": "DD7CA5E83ADABD1FD4BE01345C71290CDD9F3FD3C232752CCBF341767D512552",
+   "size": 3846
+  },
+  {
+   "path": "AOE1\\data2\\Immortal minoa.ai",
+   "sha": "D1065B2123078B8D66A99A683EB4D555661146E3ED2333775FFD57D9568594F0",
+   "size": 3169
+  },
+  {
+   "path": "AOE1\\data2\\Immortal sumeria.ai",
+   "sha": "AE42827D1B56E18641589F965ADFDAFBC66D7A0A32FF0E018EC4847DCD899EC3",
+   "size": 3505
+  },
+  {
+   "path": "AOE1\\data2\\Immortal yamato.ai",
+   "sha": "988585D7492E37E29779DF6C37DA43708DAA1FABABAF37908267308BEB6D5646",
+   "size": 3245
+  },
+  {
+   "path": "AOE1\\data2\\Infantry bronze.ai",
+   "sha": "F437D0815E9D0105808A73660223A33F0B0D00B1F965A32BB77CFC796A0036BD",
+   "size": 3181
+  },
+  {
+   "path": "AOE1\\data2\\Infantry stone.ai",
+   "sha": "AF3F95851B400646DE405B8E3E3ADDD8C5C13A767F5DB03CC90D5489D8661589",
+   "size": 3539
+  },
+  {
+   "path": "AOE1\\data2\\Infantry tool.ai",
+   "sha": "19DB1935BF0236E472FE38E0FD448CFA11B4BA31693B945683C57AAE79F191EE",
+   "size": 3459
+  },
+  {
+   "path": "AOE1\\data2\\Interfac.drs",
+   "sha": "359AE0C4BA2B3501F2DE3C54150AEEE8E54024AD42881E44A949D7855F3B1216",
+   "size": 6613131
+  },
+  {
+   "path": "AOE1\\data2\\list.cr",
+   "sha": "0576E4B1130E3822D0B33F73EDDFCD03769010E4CB9C2C5A7C31D81E3CAA8EBD",
+   "size": 7836
+  },
+  {
+   "path": "AOE1\\data2\\Macedon bronze water.ai",
+   "sha": "ADF888A24F37D19D89D136BAB5277F90F600896D8077802FA9E59598FD0692B4",
+   "size": 3505
+  },
+  {
+   "path": "AOE1\\data2\\Macedon cavalry.ai",
+   "sha": "D1853DF7B303DEF16260C73487BAAC265454E5DF5FD66C226D69F1574E43B81B",
+   "size": 2973
+  },
+  {
+   "path": "AOE1\\data2\\Macedon elephant.ai",
+   "sha": "2F23CEDEB7EAAB82C6874A81CAE5141511EB9C3B35502D86D5A2B70621630EAE",
+   "size": 2989
+  },
+  {
+   "path": "AOE1\\data2\\Macedon iron water.ai",
+   "sha": "FCC60002A013F87C01C9AEDB01015E0F73A0CABD3F82F735F98C37F708A85ACC",
+   "size": 3259
+  },
+  {
+   "path": "AOE1\\data2\\Macedon phalanx.ai",
+   "sha": "82856FE9D472093C0C42485F055BB55F13AB902DC9C27D9C4173129BD244B2B2",
+   "size": 3663
+  },
+  {
+   "path": "AOE1\\data2\\Minoa bronze water.ai",
+   "sha": "BEC2BEAFC62358B2D20C38CEDF35F50403741342EF603BCFF0DFBF174B647A25",
+   "size": 3254
+  },
+  {
+   "path": "AOE1\\data2\\Minoa composite bowmen.ai",
+   "sha": "EF99939B26C129AFB4D6BD829EE0C16F24FD654BFDFE634647C160A531C0C7B9",
+   "size": 3841
+  },
+  {
+   "path": "AOE1\\data2\\Minoa iron water.ai",
+   "sha": "E9F72F6A82ED653CBC27BDB7B14A636D615E50651CC104F95047AB9C05990FC9",
+   "size": 3267
+  },
+  {
+   "path": "AOE1\\data2\\Palmyra bronze water.ai",
+   "sha": "6664B40E0A41D1F1B18EBA0D00884BC4E28DF8FD6C1C8AD7409A636600E0CFFC",
+   "size": 3151
+  },
+  {
+   "path": "AOE1\\data2\\Palmyra composite bow.ai",
+   "sha": "F802C455B80374BC763B54CCF416BFB06A3F5B3E55C7BDF1F639EE9CB60C464C",
+   "size": 3175
+  },
+  {
+   "path": "AOE1\\data2\\Palmyra elephant.ai",
+   "sha": "B9A7C6EDFDA2B0D4B8056E003698A26E878ED4C0452F4D1153C928E3208B3BD9",
+   "size": 3120
+  },
+  {
+   "path": "AOE1\\data2\\Palmyra horse archer.ai",
+   "sha": "B9888FD8F138528401C26773DD3AA2BD3B6F6F771288A298FEAE2F7D67E808D6",
+   "size": 3109
+  },
+  {
+   "path": "AOE1\\data2\\Palmyra iron water.ai",
+   "sha": "5244C7AEFED239A98BC52B9BBA5B70A58ABA70B708B0FC9C611843E92E24928D",
+   "size": 3508
+  },
+  {
+   "path": "AOE1\\data2\\Passive aggressive.per",
+   "sha": "DEA9FEE79DBFA6B78FC0F202A2F06424279F3041EAD0735E6742504833439A08",
+   "size": 513
+  },
+  {
+   "path": "AOE1\\data2\\Passive.per",
+   "sha": "796F159AE318E0BAB3754DA9D8DE4A695E4358A40493B9C2A9B71CDC307952E9",
+   "size": 5260
+  },
+  {
+   "path": "AOE1\\data2\\Persia bronze water.ai",
+   "sha": "761A5307E5A2B19DB676BEB287D5E6CEBB0080FA8A62F09C501D8C3C6B7E3041",
+   "size": 4349
+  },
+  {
+   "path": "AOE1\\data2\\Persia elephant archers.ai",
+   "sha": "85BF00259532DA4E95A907487E82408A088C8F17F7F4E45CC9C9FA264C64DB65",
+   "size": 4429
+  },
+  {
+   "path": "AOE1\\data2\\Persia iron water.ai",
+   "sha": "A8109DD2D02556204761B6745717A021D4622B51F6FAD3337A7025729D2E6FFE",
+   "size": 3347
+  },
+  {
+   "path": "AOE1\\data2\\Persia priests.ai",
+   "sha": "E6E0B55869E9C7AF3ED1D8F91A8A317C944D907D2C23B2E1C6ED13F4754E4957",
+   "size": 3572
+  },
+  {
+   "path": "AOE1\\data2\\Persia war elephant.ai",
+   "sha": "DD7F306630025922E4864C2D01137D897CD6EAF77C4C097E5FC14167C6303887",
+   "size": 2841
+  },
+  {
+   "path": "AOE1\\data2\\Phalanx bronze.ai",
+   "sha": "CE2789FB3D2038253070A4C265631D64648A74220E3E8675BDAE20B076613C80",
+   "size": 2926
+  },
+  {
+   "path": "AOE1\\data2\\Phalanx iron.ai",
+   "sha": "393FADFB50B76FC73D6894950D0DC1695490A72478B75B37ABEE76213CBF6F94",
+   "size": 3881
+  },
+  {
+   "path": "AOE1\\data2\\Phoenicia elephants.ai",
+   "sha": "45B825641CA31057D514ECDEC1B6B68A713140289AB5725CF4E9722C74F2EA60",
+   "size": 3897
+  },
+  {
+   "path": "AOE1\\data2\\Phoenicia water.ai",
+   "sha": "8A950E321828D1EC8D472F799E1B41B45CA39B514432BBD97C0849909DEE6050",
+   "size": 3952
+  },
+  {
+   "path": "AOE1\\data2\\Priest bronze.ai",
+   "sha": "0446AC3E0F3062F21598452F62FCC812820D7E57D267D47F437DF6DD46CC6840",
+   "size": 3803
+  },
+  {
+   "path": "AOE1\\data2\\Priest iron.ai",
+   "sha": "F40BBF45363549EFE14EF2AB62569B7BF4F20BB4CCECB3BE1B5CEA456828390F",
+   "size": 4282
+  },
+  {
+   "path": "AOE1\\data2\\Rome axemen.ai",
+   "sha": "BF4EF1263C65D2D5665648AE2EFCDCD25482BF2E27773642DFF3BDCA6B634E85",
+   "size": 4347
+  },
+  {
+   "path": "AOE1\\data2\\Rome bronze water.ai",
+   "sha": "8978F673BF4A5B1541C22DB86C2D740D3E31B467E9D6BA64E337E8E16A2005E9",
+   "size": 3747
+  },
+  {
+   "path": "AOE1\\data2\\Rome iron water.ai",
+   "sha": "F99D85DCA6E806D24EAA2CD11E7FE269F9C0295455BCA3E6A0E517C095F455A8",
+   "size": 3166
+  },
+  {
+   "path": "AOE1\\data2\\Rome legion.ai",
+   "sha": "3C7572173DE8C9E0F889F983A4E44AF047D2F1E5A3CAE8D43B5AED73418109F5",
+   "size": 3905
+  },
+  {
+   "path": "AOE1\\data2\\Rome siege.ai",
+   "sha": "5BA9415D9B88BCE6892FA01CACCC8185C6F365BE50FDA12AC7F22ADFD7876295",
+   "size": 3580
+  },
+  {
+   "path": "AOE1\\data2\\rules.rps",
+   "sha": "65F3A0F46B9F4AF16CA5C0F51B54460BF98E9F745A9566B88764EFC3C6484FC2",
+   "size": 3400
+  },
+  {
+   "path": "AOE1\\data2\\shadow.col",
+   "sha": "FF5A5E1F5C7036765CA3DE5E08782EF2733B5D60DCD3FF0CB0DC90C191B95C80",
+   "size": 1192
+  },
+  {
+   "path": "AOE1\\data2\\Shang cavalry.ai",
+   "sha": "195ECE852A31C5B26DCA7213EC06E5EB7481869AAF0DA5B84CE2E3CF83B52EA4",
+   "size": 3122
+  },
+  {
+   "path": "AOE1\\data2\\Shang clubmen.ai",
+   "sha": "8542FA6D27F7E40AA2F8237C067BEB48787C096CFA4CCD1A7281CA8825886EAC",
+   "size": 3705
+  },
+  {
+   "path": "AOE1\\data2\\Shang heavy cavalry.ai",
+   "sha": "461AA1C4D7788CDD4F7309B79A124DDC30123E396DB50F75065BA2AD0CF1585E",
+   "size": 3536
+  },
+  {
+   "path": "AOE1\\data2\\Shang water.ai",
+   "sha": "CA0DBEC36B92E744CCF19DE6F5F6DE5D969313251FEB05F78C59B50EEB51A323",
+   "size": 3138
+  },
+  {
+   "path": "AOE1\\data2\\sounds.drs",
+   "sha": "162BBB3E9BE7747FB8A6D56F22AA55D92FCC6AB0E2D313B149EBC81F37F658D3",
+   "size": 2159122
+  },
+  {
+   "path": "AOE1\\data2\\Sumeria bronze water.ai",
+   "sha": "D56E44353ECF42104845E4C380267B7F6ABA951C2E84281F086520859B03F53D",
+   "size": 3016
+  },
+  {
+   "path": "AOE1\\data2\\Sumeria catapults.ai",
+   "sha": "81B65DF8325FB6BD73EC459CDE6CAF5551D425191AD0060EAE45E9041CEB3CEB",
+   "size": 3656
+  },
+  {
+   "path": "AOE1\\data2\\Sumeria chariots.ai",
+   "sha": "1666BAFB97E5FD2F37696502700E7BD8D2A7B3D8CC75ECF13BF0EF3EEBE67548",
+   "size": 3254
+  },
+  {
+   "path": "AOE1\\data2\\Sumeria iron water.ai",
+   "sha": "4A0E03541F485A27D970468B410F0E76356B67EACFB956A34D150A3058983595",
+   "size": 3396
+  },
+  {
+   "path": "AOE1\\data2\\Sumeria scouts.ai",
+   "sha": "C0F6C6A0812DF0C42899202FC8D5D2AE101E81BBE4E1C5A0076A881402D0B115",
+   "size": 4080
+  },
+  {
+   "path": "AOE1\\data2\\Super aggressive.per",
+   "sha": "6A8C84ACB30E7AEF6D1D7BD1101C845CB78C90A17AF3C3ED1EED4EBD158C451F",
+   "size": 3754
+  },
+  {
+   "path": "AOE1\\data2\\TileEdge.Dat",
+   "sha": "EF5F5C1E7EC6E13E9391734B65F93DA642D686DE6303C9BBE4704522E6E62B92",
+   "size": 142702
+  },
+  {
+   "path": "AOE1\\data2\\Trireme bronze.ai",
+   "sha": "CD7237412E2D91D3E3AFE8258CF7668D7E8E7E23011DAA9E041F16236BD195EF",
+   "size": 3583
+  },
+  {
+   "path": "AOE1\\data2\\Trireme iron.ai",
+   "sha": "D5E9E2BE969BA01001F8856D416C834DE89E3FEB21DCC1ED3EC7413393DAD0D0",
+   "size": 3839
+  },
+  {
+   "path": "AOE1\\data2\\War elephant iron.ai",
+   "sha": "280E1E83A52C30FCD10D55F22E4F343A751B208AD03DE0FE7F8C8BEB27971924",
+   "size": 2768
+  },
+  {
+   "path": "AOE1\\data2\\Yamato bronze water.ai",
+   "sha": "4742CE2E615FCDB607E150BE5D43A9F151DCF0AF065EFD68234230A05805E65B",
+   "size": 3603
+  },
+  {
+   "path": "AOE1\\data2\\Yamato heavy cavalry.ai",
+   "sha": "E40F39BD5C5FB5619C138292D2B45C81B03D05FCA3D35EB1E19E17F31C4C1194",
+   "size": 4078
+  },
+  {
+   "path": "AOE1\\data2\\Yamato iron water.ai",
+   "sha": "F0D60CFA20FCC6CAFE008E38278DD25D29617C4E7B95297133BFB09F1F29B8DD",
+   "size": 3597
+  },
+  {
+   "path": "AOE1\\help\\5028.wav",
+   "sha": "EBF1F724E56A81AADDDB26329F5307F3257A159F2F317739C9D8301FE74A8CFB",
+   "size": 29116
+  },
+  {
+   "path": "AOE1\\help\\5074.wav",
+   "sha": "E83B13BCA5003898325BDE3FDE154E65DF094620DF3D114F88B202CD33C8A9C2",
+   "size": 42740
+  },
+  {
+   "path": "AOE1\\help\\5144.wav",
+   "sha": "16A0FF6687325078A6D1278D1C7045F766FDF8B173E4E6C67181A478A4994242",
+   "size": 47536
+  },
+  {
+   "path": "AOE1\\help\\5169.wav",
+   "sha": "F106228463597C6844A3393A6BF59EEFB4522B89D3DD5126B9A37DF886E1722E",
+   "size": 47614
+  },
+  {
+   "path": "AOE1\\help\\abadacus.wav",
+   "sha": "ACBEADC70BAE3EF26805E73B6B898B3DDECBD13643298759790DF8AC701DB90F",
+   "size": 32294
+  },
+  {
+   "path": "AOE1\\help\\academy.wav",
+   "sha": "37A4303DF8FC80A24328075269A3397FAC119552B98B54BC4F83FB7BD4017F26",
+   "size": 45156
+  },
+  {
+   "path": "AOE1\\help\\archery.wav",
+   "sha": "216DBC7DFF123CEAEE3736978CDEA7260E81080BC02FF1AD7F268B367EC8E554",
+   "size": 40392
+  },
+  {
+   "path": "AOE1\\help\\attack.wav",
+   "sha": "6990643435CA56D8DF135B038A2A75AF00F6F566467AACB9E41BAC41C5169A96",
+   "size": 60574
+  },
+  {
+   "path": "AOE1\\help\\ballista.wav",
+   "sha": "9E72D8F25184B481261552A234C2BC7803FCC41A6AAC30C3B0DD90B989F3FB35",
+   "size": 42488
+  },
+  {
+   "path": "AOE1\\help\\barrack.wav",
+   "sha": "2B0B187D3F4784D5261A4CD117940898CEE1A85652D2E05C8772DBF9CC2BD8E3",
+   "size": 50222
+  },
+  {
+   "path": "AOE1\\help\\barracks.wav",
+   "sha": "2B0B187D3F4784D5261A4CD117940898CEE1A85652D2E05C8772DBF9CC2BD8E3",
+   "size": 50222
+  },
+  {
+   "path": "AOE1\\help\\boat.wav",
+   "sha": "2B7209BEDBD746FBBA6361EAC36CA81925C1E05F7B119C52AA0CE6BC81486744",
+   "size": 63716
+  },
+  {
+   "path": "AOE1\\help\\boatwar.wav",
+   "sha": "686C0D0EC0C44F29E99A71EFB92D879029598E0B9BFA31A970B368B37F9266B5",
+   "size": 49956
+  },
+  {
+   "path": "AOE1\\help\\button1.wav",
+   "sha": "AB27103CED4D7B86776FCD6D293A822CD9D6B31AA50597A5E4C32F523C60D6DC",
+   "size": 31718
+  },
+  {
+   "path": "AOE1\\help\\button2.wav",
+   "sha": "6F5EA2DFFD26855C7B7F589E17A3FDD6524CB36611180CB57BBAF8ED286CD211",
+   "size": 35614
+  },
+  {
+   "path": "AOE1\\help\\button4.wav",
+   "sha": "FBD2CA3ADA99FC00F1F9091CCA5D5A01B9AE87A87047940056AB78FF69761E0F",
+   "size": 43732
+  },
+  {
+   "path": "AOE1\\help\\catapult.wav",
+   "sha": "8D97B764DFCBB6293F317B61F25F01963C8FE9F5CD556BDD3B41D78CDEA1F927",
+   "size": 43536
+  },
+  {
+   "path": "AOE1\\help\\cav1.wav",
+   "sha": "D7E3678AD7F3DC7C23EBB51A74272A21B1D8E03C8A1E056ABF7EE4A84EAA4867",
+   "size": 48496
+  },
+  {
+   "path": "AOE1\\help\\dock.wav",
+   "sha": "2B7209BEDBD746FBBA6361EAC36CA81925C1E05F7B119C52AA0CE6BC81486744",
+   "size": 63716
+  },
+  {
+   "path": "AOE1\\help\\elephant.wav",
+   "sha": "57CA622AFAB80AC77D41EFAFAC3676481420B63B2EF1786599639299D898004C",
+   "size": 30388
+  },
+  {
+   "path": "AOE1\\help\\farm.wav",
+   "sha": "7EF808DF2C7473E6F377056315086DB8655B6030C2803D948724D5A5930CB3E0",
+   "size": 16538
+  },
+  {
+   "path": "AOE1\\help\\govcntr.wav",
+   "sha": "3A0778CE455D7D042C6A80641A3FCFF6AB860833E789BE437D6C27EE0F6971D7",
+   "size": 34224
+  },
+  {
+   "path": "AOE1\\help\\granary.wav",
+   "sha": "0343ED97852002972D24B9B1C27DE69CE5AFA36B4ECE7355B1719DEBC7F321FB",
+   "size": 13938
+  },
+  {
+   "path": "AOE1\\help\\house.wav",
+   "sha": "B5C2C28EC60758C3FCB423511C2FB7AFB647F312A0DE0FDA567BEF7327F141C8",
+   "size": 38260
+  },
+  {
+   "path": "AOE1\\help\\market.wav",
+   "sha": "C819A213F68DBA82CA49A8EB0C7EC35FE9980AD30DCEA42B1B55D42942653380",
+   "size": 45482
+  },
+  {
+   "path": "AOE1\\help\\monument.wav",
+   "sha": "4C23B09DCEA0888855EFF99A3EA4011ECE008863BAB1A8606DFB242D552DDB36",
+   "size": 91702
+  },
+  {
+   "path": "AOE1\\help\\pit.wav",
+   "sha": "AB27103CED4D7B86776FCD6D293A822CD9D6B31AA50597A5E4C32F523C60D6DC",
+   "size": 31718
+  },
+  {
+   "path": "AOE1\\help\\ready.wav",
+   "sha": "0F6AAFEF72AD6ACBBA2C920371EDCDB9BBFB81E95EB87033B3F56E6BCE0F9E77",
+   "size": 50924
+  },
+  {
+   "path": "AOE1\\help\\rudken.wav",
+   "sha": "612E9BA28E8CC051D9B5C7F1A05BA5EF61101C0266E8699F34EC64AA18F14EA5",
+   "size": 18576
+  },
+  {
+   "path": "AOE1\\help\\seigewrk.wav",
+   "sha": "E83B13BCA5003898325BDE3FDE154E65DF094620DF3D114F88B202CD33C8A9C2",
+   "size": 42740
+  },
+  {
+   "path": "AOE1\\help\\stable.wav",
+   "sha": "7EA7348C26AB6E64563A131CEF135C6B19559440157FBC1C0BE26E8793B91A7D",
+   "size": 39878
+  },
+  {
+   "path": "AOE1\\help\\temple.wav",
+   "sha": "20E262DD1FF59936D65DAA756AB5C9F851290E31DD55E1A37BF00B243188D554",
+   "size": 48406
+  },
+  {
+   "path": "AOE1\\help\\tower.wav",
+   "sha": "B3CC044919FD85FE93D06C93ADAAA418B59807B2D5694CFD24D00B9D24BE167A",
+   "size": 49458
+  },
+  {
+   "path": "AOE1\\help\\twncntr.wav",
+   "sha": "3BA4F8776A8BDE1B4D745AB7DC7CDA0BCF204CBE89B6A3989E57B7995881A6D9",
+   "size": 18904
+  },
+  {
+   "path": "AOE1\\help\\T_Acad.bmp",
+   "sha": "3CF18A49394557D677018D93F9D30F50B5B25CA3925D1982DB2FEBB8E248D68C",
+   "size": 141876
+  },
+  {
+   "path": "AOE1\\help\\T_Arch.bmp",
+   "sha": "01D963C92CE8C52D7C36AF3B5E2651D63427D37BA854F57A40ED7C7B10823137",
+   "size": 189412
+  },
+  {
+   "path": "AOE1\\help\\T_Barr.bmp",
+   "sha": "9C890966C9058A6F9A151553DB8F23011B6CE4AFECB902CF48FBE630BD8A8E5C",
+   "size": 255140
+  },
+  {
+   "path": "AOE1\\help\\T_Dock.bmp",
+   "sha": "0F0FA9F41171693EEAF03C4A22AA58115C2B9983A0A7CD955CA605537DF0835B",
+   "size": 243132
+  },
+  {
+   "path": "AOE1\\help\\T_Farm.bmp",
+   "sha": "68B690009D241B9B6A161714A6F4DD8A78364C373E0B8716A5D49E9E39377584",
+   "size": 46436
+  },
+  {
+   "path": "AOE1\\help\\T_Govt.bmp",
+   "sha": "3F5A1DE6FAE21817D465DF3D61BFB2CD32115D84FD0942616D72152C493BAD68",
+   "size": 184356
+  },
+  {
+   "path": "AOE1\\help\\T_Gran.bmp",
+   "sha": "41CD118B7B04A1B423643B35E7AA0784A56EFA3FAB4F52A9598943A557B2E00D",
+   "size": 197628
+  },
+  {
+   "path": "AOE1\\help\\T_House.bmp",
+   "sha": "94BFCBB75A7E9E6B6301FCB3E30732F91E46D03CBA0D331C46036D81163ED024",
+   "size": 232924
+  },
+  {
+   "path": "AOE1\\help\\T_Mark.bmp",
+   "sha": "8CCF9F82DE8ABAAA06A0EC615BAC81D4C4D5EE800BB75BF23641DEDCE5D20B21",
+   "size": 245660
+  },
+  {
+   "path": "AOE1\\help\\T_Pit.bmp",
+   "sha": "16433971A31B8ECC155F931799E829921FF489B582AA003594B2BBAA48739C7A",
+   "size": 255140
+  },
+  {
+   "path": "AOE1\\help\\T_Seige.bmp",
+   "sha": "6532FABF083F67826BBDD86B64B0E5D2F0A233DED5A33DB6761292AE0D348782",
+   "size": 141876
+  },
+  {
+   "path": "AOE1\\help\\T_Stbl.bmp",
+   "sha": "E98DFA1170BABC2BA8DEE7ACD8BB761A5BFA75FC4700D45D85027479F8DB8097",
+   "size": 191308
+  },
+  {
+   "path": "AOE1\\help\\T_Tmple.bmp",
+   "sha": "1581A5510CA3DB0EC3B67906F31E8B768ED333C2BEC046853E3AF5884743AFA2",
+   "size": 201420
+  },
+  {
+   "path": "AOE1\\help\\T_Towers.BMP",
+   "sha": "EF08E1B7FB7A9C7F8450E70DC2879C7FCE0828EB97FEE53A97A02B1B90C9C50D",
+   "size": 248188
+  },
+  {
+   "path": "AOE1\\help\\T_TwnCtr.bmp",
+   "sha": "6BBF860BA590DFE9018690BCE41E97FDF33A1CD5E3518FC44DEFE2F1807B4B8F",
+   "size": 255140
+  },
+  {
+   "path": "AOE1\\help\\T_Wall.bmp",
+   "sha": "C82793AE9530A871919A04BE159872233ED687AADA5FF19D480FC1183F77286A",
+   "size": 250084
+  },
+  {
+   "path": "AOE1\\help\\T_Wond.bmp",
+   "sha": "6121FC7C3C2AA4C7CA83B1BD6C5518F736034BE4395AD66CD9279CB57D4557B4",
+   "size": 243884
+  },
+  {
+   "path": "AOE1\\help\\villager.wav",
+   "sha": "81061BBE1C629B453E16B1D9354DBE9D71876C9716AD9A7A89D138255FC78644",
+   "size": 15694
+  },
+  {
+   "path": "AOE1\\help\\wall.wav",
+   "sha": "78C6813A6AB30DC485808F7B72D9770AA87A4A764C9F34A94CCB02B12917B01D",
+   "size": 18930
+  },
+  {
+   "path": "AOE1\\learn\\Default.uh",
+   "sha": "B8629ED714EBD3F6133D5C16D829A594AD74476CB1947B204BB19840201DF016",
+   "size": 6
+  },
+  {
+   "path": "AOE1\\learn\\Learn.txt",
+   "sha": "F12E8CB9803F68D90F8B59DFAA0112CD671325CB04C0A185BEB5A48D7F98B70C",
+   "size": 11
+  },
+  {
+   "path": "AOE1\\learn\\ww.uh",
+   "sha": "B8629ED714EBD3F6133D5C16D829A594AD74476CB1947B204BB19840201DF016",
+   "size": 6
+  },
+  {
+   "path": "AOE1\\savegame\\SaveGame.txt",
+   "sha": "3D5623C136A9D382A6E86DE501FB3BE91659FEFFC66D5ECB37E1DB10981A655B",
+   "size": 14
+  },
+  {
+   "path": "AOE1\\scenario\\scenario.inf",
+   "sha": "FA79D7FC2D2498A5768C007FFB14F185FF8C549DBCA1CA336AC9F58B1437E452",
+   "size": 13420
+  },
+  {
+   "path": "AOE1\\Shaders\\bright.glsl",
+   "sha": "DF0C74B5EA6E32F5F6FD94B5A40E2FB5F35C1151BFDEFE66844F2E2B813EC11E",
+   "size": 2093
+  },
+  {
+   "path": "AOE1\\Shaders\\crt-lottes-fast-no-warp.glsl",
+   "sha": "E91159E9564746A7DF02E416150533C75CEDA01344CB008CD8671B000B33AAAD",
+   "size": 26908
+  },
+  {
+   "path": "AOE1\\Shaders\\crt-lottes-fast.glsl",
+   "sha": "75901150EA0D67433E1BD0079C418046D91C00C49C243B8BF6785BFF174434E2",
+   "size": 26909
+  },
+  {
+   "path": "AOE1\\Shaders\\cubic.glsl",
+   "sha": "BDDA49B6449E75032EB1BD281ACE6622553E96F0918B4691BBB7065BED6A8447",
+   "size": 3361
+  },
+  {
+   "path": "AOE1\\Shaders\\readme.txt",
+   "sha": "36B37EBE4A6F7F4AF883AF1800FCFFAF5F8153923649E09C3E06C86B3AF4E20B",
+   "size": 164
+  },
+  {
+   "path": "AOE1\\Shaders\\scanline.glsl",
+   "sha": "B7A152C865ABE04F4D14FCCFDC79E922F061B614E8939BCD97E2F08990F5DB20",
+   "size": 2960
+  },
+  {
+   "path": "AOE1\\Shaders\\xbr-lv2.glsl",
+   "sha": "A115EF86E79DBBF9FEF5E329CB99D9C1F6F1B7FF22C0844D5372454137A75BC5",
+   "size": 10880
+  },
+  {
+   "path": "AOE1\\Shaders\\xbrz-freescale.glsl",
+   "sha": "66E0B76A3D727ABC0AF8C77800B180E35C7F523758AD2F32815CAEC563CE3E1C",
+   "size": 14295
+  },
+  {
+   "path": "AOE1\\sound\\Bird.wav",
+   "sha": "6796DB013D7D83B06D777FB09EC215B3441CAA404ACF9D3DB6EA38EA0D8591A9",
+   "size": 62118
+  },
+  {
+   "path": "AOE1\\sound\\Birds1.wav",
+   "sha": "65FA1F1C4CE9C6F257133BA4D7A7127E0ACB8238C553F1E6359B2D7CD61BF01F",
+   "size": 171572
+  },
+  {
+   "path": "AOE1\\sound\\desert1.WAV",
+   "sha": "77538CBFC553CF477391E2220E5A4D76BCFC1B3C5229628DEAF52C07B4385EA5",
+   "size": 28862
+  },
+  {
+   "path": "AOE1\\sound\\desert2.WAV",
+   "sha": "568B220D569DEEE4D2765B8C71A98BC182CDEBFA0C8BEDEF2C808A1F17A70FF0",
+   "size": 127266
+  },
+  {
+   "path": "AOE1\\sound\\desert3.wav",
+   "sha": "9E047F53AC6CEA35C20E0F7C7DE99AE9D427779E847CC0E9F4483250BEA99DA5",
+   "size": 173800
+  },
+  {
+   "path": "AOE1\\sound\\desert4.WAV",
+   "sha": "5502AFB53F75093DE53E2B54EDCF674894F600FD8DD7160663A385411EFB41A9",
+   "size": 162038
+  },
+  {
+   "path": "AOE1\\sound\\forest1.wav",
+   "sha": "DD93C4C0C1F30E1D17AD287FBB218587493147B24DEEF2AE5934C372F0A96CE2",
+   "size": 67890
+  },
+  {
+   "path": "AOE1\\sound\\Forest2.WAV",
+   "sha": "86D7E16DF978DE2D59AAE6C57761FE2BD012AC54D63D1742DB29B045973973B2",
+   "size": 51556
+  },
+  {
+   "path": "AOE1\\sound\\Forest3.WAV",
+   "sha": "89FD1260EACA692B93C9D6FFFB21C378F51437FB72C655A5AAD4FB7F8F7171B0",
+   "size": 168054
+  },
+  {
+   "path": "AOE1\\sound\\forest4.WAV",
+   "sha": "33A007298046C77902FAF60D1CAD30924C79CE93D87E9A9DC8496592619B4088",
+   "size": 114910
+  },
+  {
+   "path": "AOE1\\sound\\Grass2.WAV",
+   "sha": "6E9DE7C619B8CBA70DF6FB45FCE0B948BD1C254659E06AD465332F778DFFB7B9",
+   "size": 66558
+  },
+  {
+   "path": "AOE1\\sound\\grass3.WAV",
+   "sha": "5E033FA61C013E3DB8B63E6477B1C4D2C10438DB8A93656C20AAB4C0D27A5243",
+   "size": 147476
+  },
+  {
+   "path": "AOE1\\sound\\Lake1.wav",
+   "sha": "EBA633263631CCFA84042B3FBCF9E576DBE92B60FD67C97A94F442FCB14D43D4",
+   "size": 214656
+  },
+  {
+   "path": "AOE1\\sound\\Lost.mid",
+   "sha": "E831CF977C93ADC3BAD35C56B9FD93F708C95AF9CA058CDE9BAF116AE2563ADE",
+   "size": 6898
+  },
+  {
+   "path": "AOE1\\sound\\Music1.mid",
+   "sha": "E9C6B35740F3FFFBC19655293AC3829174081F8E512207ACB9B24F4271B6553A",
+   "size": 24663
+  },
+  {
+   "path": "AOE1\\sound\\Music2.mid",
+   "sha": "82FF13981CB544C07233F769505AA80814A5E0CFF44D66FFFA56AD72357B55F7",
+   "size": 23363
+  },
+  {
+   "path": "AOE1\\sound\\Music3.mid",
+   "sha": "8ADB61329EF0F9DBA632570F2B9BBF98CF545421A1EAB50DFA378AE712391002",
+   "size": 19660
+  },
+  {
+   "path": "AOE1\\sound\\Music4.mid",
+   "sha": "F5161830CAA26A1C769F2047DBC1E49CBF9BFFAA0D09829C758749EA2E71AB97",
+   "size": 13233
+  },
+  {
+   "path": "AOE1\\sound\\Music5.mid",
+   "sha": "07939974E166D3CD416B179014A8A1A875361DF43F69138541057A5507F97581",
+   "size": 19320
+  },
+  {
+   "path": "AOE1\\sound\\Music6.mid",
+   "sha": "5D9836F65EF03F0DC9B12E7DC42D154922FED989A438290CEE826CF3EFFC54AE",
+   "size": 22333
+  },
+  {
+   "path": "AOE1\\sound\\Music7.mid",
+   "sha": "6037C31AE435E2D2861DCF964EAB566E226687FF36A9C07EC3B7D542CBC57511",
+   "size": 9897
+  },
+  {
+   "path": "AOE1\\sound\\Music8.mid",
+   "sha": "F2802E8767BC02C1A6EC5DC32C3B5E395CCCBF9C8389034DC7F6BE8F2BA7F373",
+   "size": 11741
+  },
+  {
+   "path": "AOE1\\sound\\Music9.mid",
+   "sha": "8B7E9886B51965A02640D1984864C86D1088BA519C569D3896D2465165EB9CED",
+   "size": 7819
+  },
+  {
+   "path": "AOE1\\sound\\ocean1.wav",
+   "sha": "570E206D3818D09EB0992FD6CBD0959F3CF90C758174B1FA9796C950B9FF0A2C",
+   "size": 129142
+  },
+  {
+   "path": "AOE1\\sound\\ocean2.wav",
+   "sha": "C4BD1FA2DB580B3C93A265FAD127FCC2466C15C876F91FFA3B3F4361026184AA",
+   "size": 63352
+  },
+  {
+   "path": "AOE1\\sound\\ocean3.WAV",
+   "sha": "5234F68D2BA04C283B42CBD7EA804B177B5E5DCDF2B132493B2F164FFA80BD78",
+   "size": 98400
+  },
+  {
+   "path": "AOE1\\sound\\ocean4.WAV",
+   "sha": "9A6F0523889D4C398F2E6444C2A621F01F5EA58C6E5497FEC98B3BBFB8E69FCC",
+   "size": 168048
+  },
+  {
+   "path": "AOE1\\sound\\ocean5.WAV",
+   "sha": "9A6F0523889D4C398F2E6444C2A621F01F5EA58C6E5497FEC98B3BBFB8E69FCC",
+   "size": 168048
+  },
+  {
+   "path": "AOE1\\sound\\Open.mid",
+   "sha": "14EC5E0101B2D82B36EF4E8EFBD1FA2F37E0C588978F127ED59FC836F515A162",
+   "size": 8151
+  },
+  {
+   "path": "AOE1\\sound\\stream2.wav",
+   "sha": "9AD1FF9D215B6C1E461AD7493803C0CCD8F717FE2A8AFC17E1BD860D7039D32E",
+   "size": 67472
+  },
+  {
+   "path": "AOE1\\sound\\Taunt001.wav",
+   "sha": "0DD378D6A7F94CDB782F2FDCAA21611C46EF549ECDEA5206EE57E16BA7CDD396",
+   "size": 19512
+  },
+  {
+   "path": "AOE1\\sound\\Taunt002.wav",
+   "sha": "9986F8F466CED178DC84D8423D494264AA5BE98BC4B0131AF400F54A39F0159D",
+   "size": 18808
+  },
+  {
+   "path": "AOE1\\sound\\Taunt003.wav",
+   "sha": "BA89041076F0F1AE533261AE7A1EC60254FC9BC71C66619E840E6CFFDE753C84",
+   "size": 30496
+  },
+  {
+   "path": "AOE1\\sound\\Taunt004.wav",
+   "sha": "68B08029EFCC962060078A8BDC41B5F0BD7D56E97147123D9CEC19B4A0198FFC",
+   "size": 66552
+  },
+  {
+   "path": "AOE1\\sound\\Taunt005.wav",
+   "sha": "865B6A659B22DFE1FE2B37C08AF66A1CDD5C4EDF3CEC54FD1E24D378ACA82593",
+   "size": 31600
+  },
+  {
+   "path": "AOE1\\sound\\Taunt006.wav",
+   "sha": "006103110268BEB17E1ED3E4E743A9E3EA38C8A43860DCAB549B484DE8DB7148",
+   "size": 39222
+  },
+  {
+   "path": "AOE1\\sound\\Taunt007.wav",
+   "sha": "A0A1B0F7BF136F781F5B0F75CDFC00F3911DDB966081491324ACF081ABB6CD8E",
+   "size": 36344
+  },
+  {
+   "path": "AOE1\\sound\\TAUNT008.wav",
+   "sha": "2201DFE23984552CB48387541A5874F00B85C180F0756F17A06683C7B2A37669",
+   "size": 43198
+  },
+  {
+   "path": "AOE1\\sound\\TAUNT009.wav",
+   "sha": "14004C251606FA9C4CA052EABB42A6DEF763DC7082F57A17A496B17483E3EFA3",
+   "size": 198110
+  },
+  {
+   "path": "AOE1\\sound\\Taunt010.wav",
+   "sha": "2296A6922295DADCBBF92681951118E5AC1FCE98FE89867DF77E9CB68E6E6FCC",
+   "size": 52690
+  },
+  {
+   "path": "AOE1\\sound\\TAUNT011.wav",
+   "sha": "8B0C2E0D2D6F4921ED8EC8D1E04182BE640C0A667DFD2D87B389A23366A35D9E",
+   "size": 194086
+  },
+  {
+   "path": "AOE1\\sound\\taunt012.wav",
+   "sha": "90571F0F8EF2E369C84662DBE55FF2CCEE63EDD5542B6140B52F17E36804100C",
+   "size": 41454
+  },
+  {
+   "path": "AOE1\\sound\\taunt013.wav",
+   "sha": "57E75AF891541715F4DFFD431A6E3594F2F27CDCE6F952BDA2A5D41186BC24C4",
+   "size": 40056
+  },
+  {
+   "path": "AOE1\\sound\\taunt014.wav",
+   "sha": "A016677FAF2573FC7447414854B7B5EB1FCDB7CC7817D1F805AE1F557E85DA2A",
+   "size": 70472
+  },
+  {
+   "path": "AOE1\\sound\\Taunt015.wav",
+   "sha": "9048AD10A9E087CE53A74ACD7DF5C292C534B4F10A2D76E2595731C5103C4EBB",
+   "size": 42026
+  },
+  {
+   "path": "AOE1\\sound\\TAUNT016.wav",
+   "sha": "CF66D2BF088DF5AC171B212F8F9B22917B2F8D259671D5BDD3B36189C29163E9",
+   "size": 57312
+  },
+  {
+   "path": "AOE1\\sound\\TAUNT017.wav",
+   "sha": "63BA5BF5C8E2B4FC4B58B801BF03BFACA40DB28B4AC64F62C7DD34A2384B03C9",
+   "size": 39264
+  },
+  {
+   "path": "AOE1\\sound\\TAUNT018.wav",
+   "sha": "46D246931B8AFC3888C7C30C7102057262D17B3B528E2C999AEAAEB6915DBB27",
+   "size": 59024
+  },
+  {
+   "path": "AOE1\\sound\\Taunt019.wav",
+   "sha": "504A4783FFC5D7AB19FA2B253349A15F9F774EDF0D9E6A3F431B60BC544AD738",
+   "size": 78852
+  },
+  {
+   "path": "AOE1\\sound\\Taunt020.wav",
+   "sha": "E15841586BE20E0D1FACA6C8EEA06CFAF57B101DA61F438B495FF5981B7918A4",
+   "size": 74054
+  },
+  {
+   "path": "AOE1\\sound\\Taunt021.wav",
+   "sha": "5CBCAFFC5CF00A08924C1D4DB90AD56695A1CFBBCAAF3ED7B9B44EFCDF7468D2",
+   "size": 47026
+  },
+  {
+   "path": "AOE1\\sound\\Taunt022.wav",
+   "sha": "019B620914AAC71337E9700E72A908D1949ABBB88ADFF356319591DB242E96EE",
+   "size": 72762
+  },
+  {
+   "path": "AOE1\\sound\\Taunt023.wav",
+   "sha": "DBC09DAF70405942149B8BE3023AF52938C091525B1B2264D9A05B263EA7ECBF",
+   "size": 23992
+  },
+  {
+   "path": "AOE1\\sound\\Taunt024.wav",
+   "sha": "538B61DC26EB4F954ECA2459369B989E3FA5357522F932EF799672C83CD047D9",
+   "size": 45968
+  },
+  {
+   "path": "AOE1\\sound\\Taunt025.wav",
+   "sha": "EEF19623D7ABA076D26BFBAC8DEA4A3CB6B7D19CA90B97363AF05F4BFB54AB7C",
+   "size": 45446
+  },
+  {
+   "path": "AOE1\\sound\\Taunt026.wav",
+   "sha": "3C9C75B6AF91FAD0128F3F3C1F202ADCD94CF2114036B6972F8B3470416ED1E3",
+   "size": 66880
+  },
+  {
+   "path": "AOE1\\sound\\Taunt027.wav",
+   "sha": "B501B57F9C91796AA1564A52CCDB56F6EE2EFC6BF84DE39CB9BD5DFEED418B0F",
+   "size": 24496
+  },
+  {
+   "path": "AOE1\\sound\\Taunt028.wav",
+   "sha": "DEF27B3F761B918EEBE18D8D5A9DB57FAB45DE43093691DEA5E35613746C8103",
+   "size": 58730
+  },
+  {
+   "path": "AOE1\\sound\\Taunt029.wav",
+   "sha": "C77896FA75A774010A88873CB796797731D44305AD1FE46BF3567FCC50AF8764",
+   "size": 49984
+  },
+  {
+   "path": "AOE1\\sound\\Taunt030.wav",
+   "sha": "FE461FB6635E717F7718E97B021CDE01E9E14265FCA117C4DC0E175FC0F77221",
+   "size": 95408
+  },
+  {
+   "path": "AOE1\\sound\\Taunt031.wav",
+   "sha": "2BA96C10D514E31C52412AE9CB4B50530791F02BBD8775E9D4F2578C885BE7C3",
+   "size": 73400
+  },
+  {
+   "path": "AOE1\\sound\\Taunt032.wav",
+   "sha": "7548004F871FA5AD600B31317EB09D6214892B5258AC1CB7E2FA6DD4AFF2675C",
+   "size": 99074
+  },
+  {
+   "path": "AOE1\\sound\\Taunt033.wav",
+   "sha": "17A2606250CA1D2A848C29E837A136209CFC92A1A895786C5E9B7EBA5B7A018F",
+   "size": 67248
+  },
+  {
+   "path": "AOE1\\sound\\Taunt034.wav",
+   "sha": "B1F2F386BDB994ECCDE32325436D5DCABE01E17D81CC600EF1A836B80B051E7C",
+   "size": 498360
+  },
+  {
+   "path": "AOE1\\sound\\Taunt035.wav",
+   "sha": "E2814B360A8821DEDF880F0490904430F06476FB22FF267B4C7DA521F360512F",
+   "size": 49252
+  },
+  {
+   "path": "AOE1\\sound\\Taunt036.wav",
+   "sha": "502BD6B6E99120C1F77A40B8FBCF793FCA29463D94719AD30A2A765BB0C69EB1",
+   "size": 46408
+  },
+  {
+   "path": "AOE1\\sound\\Taunt037.wav",
+   "sha": "AB3A150E34D0AC0C3500EC1A88A070CD4CB8258C44DF0352D09D75839F7543B7",
+   "size": 53402
+  },
+  {
+   "path": "AOE1\\sound\\Taunt038.wav",
+   "sha": "685B28A2C740993BD376FF078BE233AF2C2DB023CD302CE8EC5F9BED85058C32",
+   "size": 48108
+  },
+  {
+   "path": "AOE1\\sound\\Taunt039.wav",
+   "sha": "FC5F47470EB356CAAC5B1152C1E0CCCB3BE1D8ECD76FBD45B6DF7F14F0F4DD72",
+   "size": 188816
+  },
+  {
+   "path": "AOE1\\sound\\Taunt040.wav",
+   "sha": "36141B793579845D1F58589833C4E2BB40D601F184511F02B75E43AE0A9409DC",
+   "size": 46080
+  },
+  {
+   "path": "AOE1\\sound\\Taunt041.wav",
+   "sha": "1CF38DB33C2BE2C1A5BBC9B25C74142163DD36F334BB3770EE953B105F0F2C9C",
+   "size": 51448
+  },
+  {
+   "path": "AOE1\\sound\\Taunt042.wav",
+   "sha": "4684586E1484B3135B5BD3D7B430748CD074ADD1C8B6784428E185FEF7E6FED6",
+   "size": 76778
+  },
+  {
+   "path": "AOE1\\sound\\Taunt043.wav",
+   "sha": "5717CC0C337254BBFC56A82796B3AEEB3409B996D03E1BB4CC7D200C56346D12",
+   "size": 58190
+  },
+  {
+   "path": "AOE1\\sound\\Taunt044.wav",
+   "sha": "57225BA17531627E15780B07180EF801E6FF311B2C4E04812ABBED79F7826C40",
+   "size": 61372
+  },
+  {
+   "path": "AOE1\\sound\\Taunt045.wav",
+   "sha": "3118C88934C9253313A449309A539FB0410CB5A0485FAE5E13DDD3AE799AFD0A",
+   "size": 59362
+  },
+  {
+   "path": "AOE1\\sound\\Taunt046.wav",
+   "sha": "F53B1EEF031A64797C78D414BB370298A8687BC2B98C57834182161D57374B3B",
+   "size": 60936
+  },
+  {
+   "path": "AOE1\\sound\\Taunt047.wav",
+   "sha": "C2772967A9C644795F7768E221DD3199284E308563870B932158E76E2DC77ED8",
+   "size": 37720
+  },
+  {
+   "path": "AOE1\\sound\\Taunt048.wav",
+   "sha": "E17632A316A7BAD4E477DB0126A6AEF95443336FC01E315827141A945936884D",
+   "size": 28746
+  },
+  {
+   "path": "AOE1\\sound\\Taunt049.wav",
+   "sha": "8D4AEE8E62B5756BBACECC23DDE04EEF86FB649140676556DE836357F6D9E8D7",
+   "size": 32518
+  },
+  {
+   "path": "AOE1\\sound\\Taunt050.wav",
+   "sha": "12CAD0D7CA94CE0907EAE428C83F0EAA823253311E35D9BE5043B2EE38DB9BAE",
+   "size": 61034
+  },
+  {
+   "path": "AOE1\\sound\\wind1.WAV",
+   "sha": "769F1059A254607C2A358343BF6740D33F17F190987C02F877ABA03CE518C62C",
+   "size": 55818
+  },
+  {
+   "path": "AOE1\\sound\\wind2.wav",
+   "sha": "AACD9A3408F511DBC549727FF548D7E8FF28AF5BE6EFEE7F2CD91C742A974BFC",
+   "size": 29688
+  },
+  {
+   "path": "AOE1\\sound\\Won.mid",
+   "sha": "7B655DDBD630B16637CADE42818DBBB9B381D13FC37AFA2634D5274077D7292C",
+   "size": 2168
+  },
+  {
+   "path": "AOE1\\sound\\xlost.mid",
+   "sha": "856E1F0075F528CC127EAD4A6E79646D6E61D1EEE49E15D43A1C266529ECA0AC",
+   "size": 6801
+  },
+  {
+   "path": "AOE1\\WEData\\TCF.CFG",
+   "sha": "DEB8B92948ED6438E1844A197FA8B6469501D59318D6FEB8FA3B7E0C1D826574",
+   "size": 47
+  },
+  {
+   "path": "AOE1\\WEData\\9x\\dplayx.dll",
+   "sha": "9738D36A78E88CBD7E57C693638A2A086339194A93425C4E56B9F705D25745FB",
+   "size": 225280
+  },
+  {
+   "path": "AOE1\\WEData\\nt\\dplayx.dll",
+   "sha": "CDD78EBF85F11B7668587BE4B8CF47FFA78F83033E65273A0B6B95B65B69025E",
+   "size": 213504
+  },
+  {
+   "path": "AOE1R\\aelaunch.dll",
+   "sha": "30437F6A80A81FF6BD2314E2B245D024F78903223A077D181A142C15985B6432",
+   "size": 32768
+  },
+  {
+   "path": "AOE1R\\AoEHlp.dll",
+   "sha": "641DF6566603344FA1BA727061205C49DE5880F5B0AA59A3C40D2608F00FB48B",
+   "size": 32768
+  },
+  {
+   "path": "AOE1R\\CD.exe",
+   "sha": "4F13A966B913743E0153558D90AFEF41DE075A7EBCABC227CC744BC097A4FBA8",
+   "size": 32768
+  },
+  {
+   "path": "AOE1R\\D3dHook.dll",
+   "sha": "05E2CEA0249666B722703B01874A58468386D201F31C0D01625BD9E5740E21A6",
+   "size": 787456
+  },
+  {
+   "path": "AOE1R\\ddraw.dll",
+   "sha": "2DC6082DF65EF7034777918986725F6BD649AE1D844DBD63CDA94DF3E080056B",
+   "size": 143360
+  },
+  {
+   "path": "AOE1R\\Dplay60a.exe",
+   "sha": "35C96410D4D985CB09563F4A1319877BFF8FB7EAA71C5D1C9ADAF428B73AEBCC",
+   "size": 255744
+  },
+  {
+   "path": "AOE1R\\dplayx.dll",
+   "sha": "CDD78EBF85F11B7668587BE4B8CF47FFA78F83033E65273A0B6B95B65B69025E",
+   "size": 213504
+  },
+  {
+   "path": "AOE1R\\dpwsockx.dll",
+   "sha": "E9C8CC9C2B4284836FBF611A17461064C8D88B7F8DA4D25D54EDCD182BBB0BB3",
+   "size": 168960
+  },
+  {
+   "path": "AOE1R\\ego.bin",
+   "sha": "19043E8EB023B0B328498639A15A61021FA86EA8342C910A280C0D5C4A9B7FBF",
+   "size": 459172
+  },
+  {
+   "path": "AOE1R\\EGOPlay.ini",
+   "sha": "A1F8FBA552B4F7479FBB6B51A7922A4F3EB3DC4DE44D12D13C51311309D3989A",
+   "size": 1797
+  },
+  {
+   "path": "AOE1R\\egoplay.log",
+   "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "size": 0
+  },
+  {
+   "path": "AOE1R\\egoplay_replay.dll",
+   "sha": "EFC4991B5A3CF6873F64122D81E4E4D16F470EB23D1A198257BE3EFAFB29B780",
+   "size": 1260584
+  },
+  {
+   "path": "AOE1R\\egoplay_replay.exe",
+   "sha": "8E685E1790F5CC4A682AC6677CB81E23A3C83867B885254FBEB508A5FD72717B",
+   "size": 392232
+  },
+  {
+   "path": "AOE1R\\ego_gpu.dll",
+   "sha": "56D9DFA985AE6AC6D369F4AF2DC8DADA9F6F90DDE2C936D7A1840DCB78E33BB3",
+   "size": 444416
+  },
+  {
+   "path": "AOE1R\\Empiresx.exe",
+   "sha": "3CA7EB4B9812C81799FDBE51ED57BC201E69012A71EBC239D7B1D53ACFF8A769",
+   "size": 1592832
+  },
+  {
+   "path": "AOE1R\\EmpiresxM.exe",
+   "sha": "374BAAFED6307C49A30C5E6E1FE8BD5288DA549C0FEE74E9CC39CB742473C0C6",
+   "size": 1592832
+  },
+  {
+   "path": "AOE1R\\ExWE.dll",
+   "sha": "AEC544B1D91D522A561C31965101E3C8C9264195306D07DFA2C9C2624D74F2D4",
+   "size": 172032
+  },
+  {
+   "path": "AOE1R\\game0.nfo",
+   "sha": "31E2AE4B67D2B78015F46BEBB44829F290F27324E0900A3B9798C04C5CD648E3",
+   "size": 12
+  },
+  {
+   "path": "AOE1R\\game1.nfo",
+   "sha": "31E2AE4B67D2B78015F46BEBB44829F290F27324E0900A3B9798C04C5CD648E3",
+   "size": 12
+  },
+  {
+   "path": "AOE1R\\gameport.dat",
+   "sha": "E0279793F7A107E925CAD65DEB6C23846C2FEC4AA5C6A2A83824DE240847C744",
+   "size": 31
+  },
+  {
+   "path": "AOE1R\\language.dll",
+   "sha": "3FCA20F2F48DC029C0793F32A906A82C5E0FD99292A9F9843C4266D3ABA5D0F5",
+   "size": 174080
+  },
+  {
+   "path": "AOE1R\\languagex.dll",
+   "sha": "4D574896A6B94A451FC5C20497E1D34C440F3B7D8A93219D4C82470516155A39",
+   "size": 160256
+  },
+  {
+   "path": "AOE1R\\Service.dll",
+   "sha": "EC911BBC97CB437B9659AF0871E081493D5802C60FCE8FB6FCB1B9717A4D339E",
+   "size": 1739776
+  },
+  {
+   "path": "AOE1R\\Setupreg.exe",
+   "sha": "9E87F06DB2B7A39E1CC230EED771CC090F3A299F8CFB770E3C1508829B0AB710",
+   "size": 31232
+  },
+  {
+   "path": "AOE1R\\TCF.CFG",
+   "sha": "DBB49805A8432880D343FBDDC1622BE8849BDEEFC0F72000E573BDB29277BF7C",
+   "size": 47
+  },
+  {
+   "path": "AOE1R\\campaign\\Ascent of Egypt Learning Campaign.cpn",
+   "sha": "AB4C342BFA2C0E54E5744E372A82393E8C44F12A1AAAE8F7C312FB3090408744",
+   "size": 1315091
+  },
+  {
+   "path": "AOE1R\\campaign\\Expansion 1 rise of rome.cpx",
+   "sha": "A2D0570FE92DC6BDC6BA7801138BBB2C1D19D7FA62AF7CFB0602F2F8B35745C5",
+   "size": 1062706
+  },
+  {
+   "path": "AOE1R\\campaign\\Expansion 2 ave caesar.cpx",
+   "sha": "2C1147AD97449CCA4B97BA8BE15C79559ED3E37B33F27EFEB21B2399FB2E9AB9",
+   "size": 604455
+  },
+  {
+   "path": "AOE1R\\campaign\\Expansion 3 pax romana.cpx",
+   "sha": "22ED9CF6FD1432EE56A6E83F3CB1D08926DBAA64B5F8336E3662D09D2FA1848D",
+   "size": 733906
+  },
+  {
+   "path": "AOE1R\\campaign\\Expansion enemies of rome.cpx",
+   "sha": "635954644672B5D8E37A65F96413E6BE8E7B165176E1C03F9D1F146C5E406821",
+   "size": 700246
+  },
+  {
+   "path": "AOE1R\\campaign\\Glory of Greece.cpn",
+   "sha": "7D0E3BF7399C2E3938157DE19F9CC650D364E91DA1F816ED27E7013904590952",
+   "size": 987900
+  },
+  {
+   "path": "AOE1R\\campaign\\Voices of Babylon.cpn",
+   "sha": "79452E1D6728E720AE3AF054E3E7C039396B056B73932AABF753181072ED7970",
+   "size": 895236
+  },
+  {
+   "path": "AOE1R\\campaign\\Yamato Empire of the Rising Sun.cpn",
+   "sha": "33A68EABB23EDDDC9F55F9F22EC915C5170A9115A2AFCB5C4825569F54ED1999",
+   "size": 962575
+  },
+  {
+   "path": "AOE1R\\data\\aggressive 3 attackers.per",
+   "sha": "C84C58F986CB9C8B57456C0C15DA3028707409B40FE4AFCC74BD8F6188CE3358",
+   "size": 2635
+  },
+  {
+   "path": "AOE1R\\data\\aggressive no defend.per",
+   "sha": "E471908B3AA8836C9AD3133CC60ADB78F431F93EFBFF0422582990C7F732DD14",
+   "size": 3754
+  },
+  {
+   "path": "AOE1R\\data\\aggressive.per",
+   "sha": "CD89D9840A96F40D71937F817223F7F7C41B1EAEFD928F82B9935C938690A361",
+   "size": 3754
+  },
+  {
+   "path": "AOE1R\\data\\aoe.ply",
+   "sha": "8E6EA60F84477C29FDF6D440630B7C0B216B4FE40B94E4EDF0B304109CD234EC",
+   "size": 4189
+  },
+  {
+   "path": "AOE1R\\data\\Archers Bronze.ai",
+   "sha": "96FF418A0925BB2118376B1AFEA40C1B2E5B74823D6E02FE5C2909F8AE23133A",
+   "size": 2885
+  },
+  {
+   "path": "AOE1R\\data\\Archers Iron.ai",
+   "sha": "E9CCDF969B720495B005830FA4A39537D11E33E6301A4781F62DD40DB9A372F7",
+   "size": 3314
+  },
+  {
+   "path": "AOE1R\\data\\Assyria Ballista.ai",
+   "sha": "EAA2DCB404DA60D9557D4F418D1EA2D55D80A87EAB6215A89A43D61CD1049666",
+   "size": 2902
+  },
+  {
+   "path": "AOE1R\\data\\Assyria Bowmen.ai",
+   "sha": "08E5E86C359067AF059D8981E36B84FBAFAB4648B8F664251E6A45E41A172228",
+   "size": 3095
+  },
+  {
+   "path": "AOE1R\\data\\Babylon Scouts.ai",
+   "sha": "BB8B2C1FE9A14EF71C291C1857981BF9D93FEAF1ED7E35CA838A0878C2C75F14",
+   "size": 3784
+  },
+  {
+   "path": "AOE1R\\data\\Babylon Swordsmen.ai",
+   "sha": "CF775F51F858DADE306C1E618D8DB9630C9BC717A37ECC61DD0D3D1F8038C587",
+   "size": 3467
+  },
+  {
+   "path": "AOE1R\\data\\Border.drs",
+   "sha": "79963D1385B9F15C8F84A830B818B3DC5DE94EF2576C625E2C1DD462549766E7",
+   "size": 269138
+  },
+  {
+   "path": "AOE1R\\data\\Cav Archer Iron.ai",
+   "sha": "0D14EF7970607821E2E05E532E1204FFD8F47A4B63D216D85C2255A8BAEE8B4D",
+   "size": 2911
+  },
+  {
+   "path": "AOE1R\\data\\Cavalry Bronze.ai",
+   "sha": "987C2355D729597D4A3A15F8AFFA42E6C21ADA24D8BD1230A9BC078B0032946F",
+   "size": 2960
+  },
+  {
+   "path": "AOE1R\\data\\Cavalry Iron.ai",
+   "sha": "D82BB1F0FB109E05A9070226EA03734B800E96DA4FE6F3544158B9E962F03DA8",
+   "size": 2503
+  },
+  {
+   "path": "AOE1R\\data\\Choson Axemen.ai",
+   "sha": "D4D3ABC2ECA63F0DC253B3AE490BE9452C27A5898CAED305CF0A423C5ACB5943",
+   "size": 3858
+  },
+  {
+   "path": "AOE1R\\data\\Choson Swordsmen.ai",
+   "sha": "F1FDE0B33AFE9BD5BBF14CE56F8D6DAE050B2EF58CE3DA69B021074E1CF9C46D",
+   "size": 3550
+  },
+  {
+   "path": "AOE1R\\data\\closedpw.exe1",
+   "sha": "590E854EDCC519E096C5B98A925F8FC28BD5F09028AC660043017E279EF0B63E",
+   "size": 29184
+  },
+  {
+   "path": "AOE1R\\data\\Death Match Assyria.ai",
+   "sha": "13F21894203DF4551D4B725A6F75D9E1D0DAAA4626B700DC22824104BC0C8D5D",
+   "size": 3382
+  },
+  {
+   "path": "AOE1R\\data\\Death Match Babylon.ai",
+   "sha": "0937246B0A3AA4BD6D08AD713C71A10BAF14592ECA608F106CB20400A79847EF",
+   "size": 3686
+  },
+  {
+   "path": "AOE1R\\data\\Death Match Choson.ai",
+   "sha": "BC183FFA88B53807CDC2C1552E114C770D890A769AAB19E7BA05943B3D69CCB3",
+   "size": 3435
+  },
+  {
+   "path": "AOE1R\\data\\Death Match Egypt.ai",
+   "sha": "267F3595CF46762289A3B02F1F88CE53B3C91901FADE7468090296DDB8C74005",
+   "size": 3758
+  },
+  {
+   "path": "AOE1R\\data\\Death Match Greek.ai",
+   "sha": "3D7C0BD4B3C6D83A21B6214F8796206790C7AF68A92B5165A752831889E6C6D8",
+   "size": 3789
+  },
+  {
+   "path": "AOE1R\\data\\Death Match Hittite.ai",
+   "sha": "9BFB0857A93F37D4BAFB64B5E0EB7F5EFAAB8885F915883E354275C2C25A81C7",
+   "size": 3118
+  },
+  {
+   "path": "AOE1R\\data\\Death Match Minoa.ai",
+   "sha": "C9F185FF9314F7767B239E5DABA35ED7D5B3D63633331AF32ECC65BE95C50CA8",
+   "size": 3104
+  },
+  {
+   "path": "AOE1R\\data\\Death Match Persia.ai",
+   "sha": "4A5456035C6ADECF9F2C7B625340B8098F4C40BEE9330E15288A26872F6B4811",
+   "size": 3984
+  },
+  {
+   "path": "AOE1R\\data\\Death Match Phoenicia.ai",
+   "sha": "80B2DD0278F0F87CB9F7372E0D7DC6D68C4EF0881177F24215CE7BF86A5EC6AC",
+   "size": 4005
+  },
+  {
+   "path": "AOE1R\\data\\Death Match Shang.ai",
+   "sha": "E4B280194725B8FA7200797822760FEF2930E03A195453A18142D285F1A7B63B",
+   "size": 3478
+  },
+  {
+   "path": "AOE1R\\data\\Death Match Sumeria.ai",
+   "sha": "ED5B15971CD53656E5DBBAF6246005D2E0800441CD1696703F6F65D53A508E69",
+   "size": 3125
+  },
+  {
+   "path": "AOE1R\\data\\Death Match Yamato.ai",
+   "sha": "BC84EC73D71AAC49F7E216FA80F4ED5B567F1102A69FA7A6F4409B3B2A682814",
+   "size": 3615
+  },
+  {
+   "path": "AOE1R\\data\\Default.cty",
+   "sha": "B0443C9E31CEDD5CACB24DF7A31644AEB52B02928A2B59EAF9085F788B4EEDDF",
+   "size": 11000
+  },
+  {
+   "path": "AOE1R\\data\\Default.per",
+   "sha": "B7B284E6F0D609D31361EE499D7D8265680A4FF27A6DC7CF6286B9683E154D5C",
+   "size": 58
+  },
+  {
+   "path": "AOE1R\\data\\Defensive.per",
+   "sha": "851C7C036CE7A53F308613527D280A1A7761106DFD006FBB95AC8590D5C23500",
+   "size": 4257
+  },
+  {
+   "path": "AOE1R\\data\\Egypt Chariots.ai",
+   "sha": "A3516B99A16E5022B7D4D05509820FD1D5CA9919FF0978C47BAB1FED7B985D11",
+   "size": 3243
+  },
+  {
+   "path": "AOE1R\\data\\Egypt War Elephants.ai",
+   "sha": "25E73ECF261F7897BE6C4DE1AC331364277E67A1BF103057CBC2E3635D57EB11",
+   "size": 3116
+  },
+  {
+   "path": "AOE1R\\data\\Elephant Archer Iron.ai",
+   "sha": "9600B02495AE9EE453683853C12F031A55BE842C764EA50EA1996ED0BD520900",
+   "size": 3165
+  },
+  {
+   "path": "AOE1R\\data\\Empires.dat",
+   "sha": "8C28F83DF77BB23174F85B0BD5281D2F0A2F3539A0E47342A2ED757D6252502E",
+   "size": 181610
+  },
+  {
+   "path": "AOE1R\\data\\graphics.drs",
+   "sha": "0CADCB04938BA5AB430747181AB65FC355271E8F8277D1FBD37A673A611FB8C8",
+   "size": 16871914
+  },
+  {
+   "path": "AOE1R\\data\\Greek Phalanx.ai",
+   "sha": "20FD3F0F6EDB3D9D91FDDABE5858E56032DB3FDB3C05813DB3292F26EBCBF74D",
+   "size": 3115
+  },
+  {
+   "path": "AOE1R\\data\\Hittite Bowmen.ai",
+   "sha": "4D00432C9E2F15076242CD57E60FEC9C1E8EB11B950FD911DACE9A311125AE5F",
+   "size": 3184
+  },
+  {
+   "path": "AOE1R\\data\\Hittite Horse Archers.ai",
+   "sha": "95A0D357F2DE7C919444988F6B99C87BA24DAAA3D47160EA094E035C88851E43",
+   "size": 2991
+  },
+  {
+   "path": "AOE1R\\data\\Immortal Assyria.ai",
+   "sha": "F0BE2FFB4FEE5B53B87F75049920342FC3A1CCD3140285DC96F2FA95ABF9C06C",
+   "size": 2796
+  },
+  {
+   "path": "AOE1R\\data\\Immortal Egypt.ai",
+   "sha": "51C3EC637AC41A3B4EEB7221369C0DA642A29F451865019434A5F046696B0FE1",
+   "size": 3449
+  },
+  {
+   "path": "AOE1R\\data\\Immortal Greek.ai",
+   "sha": "53C101B4CAB88E06368EFAC2443E2D98A9936DD0D1947DC2CFB1908089B69428",
+   "size": 3366
+  },
+  {
+   "path": "AOE1R\\data\\Immortal Minoa.ai",
+   "sha": "1F8A56F8ED722294E69372864F31EDE49346537E12A5F047A20156A49C43E1B2",
+   "size": 4301
+  },
+  {
+   "path": "AOE1R\\data\\Immortal Sumeria.ai",
+   "sha": "67AE23C1FD2AD6A628FB6FB6E771B74DAA7C52BE16C5207FF37317F55E0DEC0F",
+   "size": 3396
+  },
+  {
+   "path": "AOE1R\\data\\Immortal Yamato.ai",
+   "sha": "59B699E1BCD0ACB14AC77B1726F72327B816F95FEFA6869F8FDDB2944B41C1D5",
+   "size": 3093
+  },
+  {
+   "path": "AOE1R\\data\\Infantry Bronze.ai",
+   "sha": "1B4DB670CF726A86247A599E8749441A6BD59EA2D6FA41D26909A313E3A735D4",
+   "size": 3581
+  },
+  {
+   "path": "AOE1R\\data\\Infantry Stone.ai",
+   "sha": "B32428D782335D7383C7DDB87E655B5F2D62B294FBA1AFB005A9395C5E88441B",
+   "size": 3294
+  },
+  {
+   "path": "AOE1R\\data\\Infantry Tool.ai",
+   "sha": "6CD8A41FB920862AA7B47783A43D2C42A22646332CA886A44E27425B37D89058",
+   "size": 3671
+  },
+  {
+   "path": "AOE1R\\data\\Interfac.drs",
+   "sha": "8A7F1B1F9009D4BC0262C7890935D69D62668C80751EC3B861345064A0E63D33",
+   "size": 26925693
+  },
+  {
+   "path": "AOE1R\\data\\list.cr",
+   "sha": "E2C1042DA9A68D5234427D17F219E312DC74425B14BAC0B40E378A8DB0DCC47D",
+   "size": 4172
+  },
+  {
+   "path": "AOE1R\\data\\Minoa Composite bowmen.ai",
+   "sha": "F490942E65556C38E32C0A3612791C63067A3E4EECCA481BC9A3AEE18B7C58EB",
+   "size": 3959
+  },
+  {
+   "path": "AOE1R\\data\\Passive Aggressive.per",
+   "sha": "DEA9FEE79DBFA6B78FC0F202A2F06424279F3041EAD0735E6742504833439A08",
+   "size": 513
+  },
+  {
+   "path": "AOE1R\\data\\Passive.per",
+   "sha": "796F159AE318E0BAB3754DA9D8DE4A695E4358A40493B9C2A9B71CDC307952E9",
+   "size": 5260
+  },
+  {
+   "path": "AOE1R\\data\\Persia Elephant Archers.ai",
+   "sha": "B05976208B40B1383EEEBE767DA9446EE2F613DE7D667F7D7064C0F106D8A299",
+   "size": 3429
+  },
+  {
+   "path": "AOE1R\\data\\Phalanx Bronze.ai",
+   "sha": "5D06DDD4D2AFE5123244109E712C84B9C0B010685A8CCB5AAB4BC5CAD7ABF751",
+   "size": 3239
+  },
+  {
+   "path": "AOE1R\\data\\Phalanx Iron.ai",
+   "sha": "EC373F080713E421F45035794F47CF3755A826AA00BE7E677BB99D3E83D98450",
+   "size": 3266
+  },
+  {
+   "path": "AOE1R\\data\\Phoenicia Elephants.ai",
+   "sha": "F93641E8DB9E288D73DE8C70CCCBCD8F91CF9BAC0F6C9EF21ED2D95A03DAD2A6",
+   "size": 3633
+  },
+  {
+   "path": "AOE1R\\data\\Priest Bronze.ai",
+   "sha": "774ABD4B9939AC64BE7EA75B86A8CDEF4DB1FDF09A6AF7EC629E8C8B54FCAFE8",
+   "size": 3223
+  },
+  {
+   "path": "AOE1R\\data\\Priest Iron.ai",
+   "sha": "EDD143C9B4EB0FD70EA25401D459C6C230011375E8C0C353714F749B55167F89",
+   "size": 3359
+  },
+  {
+   "path": "AOE1R\\data\\rules.rps",
+   "sha": "65F3A0F46B9F4AF16CA5C0F51B54460BF98E9F745A9566B88764EFC3C6484FC2",
+   "size": 3400
+  },
+  {
+   "path": "AOE1R\\data\\shadow.col",
+   "sha": "FF5A5E1F5C7036765CA3DE5E08782EF2733B5D60DCD3FF0CB0DC90C191B95C80",
+   "size": 1192
+  },
+  {
+   "path": "AOE1R\\data\\Shang Cavalry.ai",
+   "sha": "66328D12E5BE02C6D4075F9977D8F238B34520729F189E7210BFE25C081419D6",
+   "size": 3295
+  },
+  {
+   "path": "AOE1R\\data\\Shang Clubmen.ai",
+   "sha": "C839D780BDD94A0BB2D60F738EF1B0294C507304140DB8567E9CA36E62AE8F7E",
+   "size": 3397
+  },
+  {
+   "path": "AOE1R\\data\\Shang Heavy Cavalry.ai",
+   "sha": "5880F1343503A8E83A9B6AC10FB67E7DAA4699BDADA73F5229AE10859B2885C2",
+   "size": 3401
+  },
+  {
+   "path": "AOE1R\\data\\sounds.drs",
+   "sha": "DA8C66CE1D6ECE61A1EDF43AF096C2D4461CF808EFF069246B5CE1E579F46428",
+   "size": 4539177
+  },
+  {
+   "path": "AOE1R\\data\\Sumeria Catapults.ai",
+   "sha": "CC150875EF78A95AED2B38000E2ED8A580A8B2836E3EBBCB0D047F196DFEBF4F",
+   "size": 3484
+  },
+  {
+   "path": "AOE1R\\data\\Sumeria Scouts.ai",
+   "sha": "2E5CA1ED658C169123FEDE50774DCFE3A3A7DB34CC9BCF0D0A817F81D03AF951",
+   "size": 3548
+  },
+  {
+   "path": "AOE1R\\data\\super aggressive.per",
+   "sha": "6A8C84ACB30E7AEF6D1D7BD1101C845CB78C90A17AF3C3ED1EED4EBD158C451F",
+   "size": 3754
+  },
+  {
+   "path": "AOE1R\\data\\Terrain.drs",
+   "sha": "D3CF28BCAAA561093DBA1AC4884AB48EACB34320453C49DD891CB6847D9B3CC6",
+   "size": 104982
+  },
+  {
+   "path": "AOE1R\\data\\Tileedge.dat",
+   "sha": "CA7EA32B32A1546C2F2BECA79F526794F69C0718C84B4B9E862E08223BA07ABA",
+   "size": 147304
+  },
+  {
+   "path": "AOE1R\\data\\Trireme Bronze.ai",
+   "sha": "C4735ABB2B26E7BF9D3F19DB1B6B6F6409F33A15D17520D25EF5BB035978DF20",
+   "size": 3227
+  },
+  {
+   "path": "AOE1R\\data\\Trireme Iron.ai",
+   "sha": "DA771119867C20AC5174FB0C6C7099D4F6EF2F3A698984E38CD3BB6E13285C9A",
+   "size": 3220
+  },
+  {
+   "path": "AOE1R\\data\\War Elephant Iron.ai",
+   "sha": "E10FE0D38DFD727AD2DC861A2D5DF3C8DDE75670632B161F94E997C71020F9A5",
+   "size": 2398
+  },
+  {
+   "path": "AOE1R\\data\\Yamato Heavy Cavalry.ai",
+   "sha": "99AD0E194C435944035537DDF2DCB9C7C0FD02652ED0D492D5E0C6B3B45BFD95",
+   "size": 3410
+  },
+  {
+   "path": "AOE1R\\data2\\Aggressive 3 attackers.per",
+   "sha": "C84C58F986CB9C8B57456C0C15DA3028707409B40FE4AFCC74BD8F6188CE3358",
+   "size": 2635
+  },
+  {
+   "path": "AOE1R\\data2\\Aggressive no defend.per",
+   "sha": "E471908B3AA8836C9AD3133CC60ADB78F431F93EFBFF0422582990C7F732DD14",
+   "size": 3754
+  },
+  {
+   "path": "AOE1R\\data2\\Aggressive.per",
+   "sha": "CD89D9840A96F40D71937F817223F7F7C41B1EAEFD928F82B9935C938690A361",
+   "size": 3754
+  },
+  {
+   "path": "AOE1R\\data2\\aoe.ply",
+   "sha": "8E6EA60F84477C29FDF6D440630B7C0B216B4FE40B94E4EDF0B304109CD234EC",
+   "size": 4189
+  },
+  {
+   "path": "AOE1R\\data2\\Archers bronze.ai",
+   "sha": "B9F9E50FFF1212EB3B12F84192AC6809361B4B625D203B0CB91F94BC2B0AF034",
+   "size": 3442
+  },
+  {
+   "path": "AOE1R\\data2\\Archers iron.ai",
+   "sha": "680D08C2959762FF81DEAFF5F9A1DA566DACB59258EC32A573A0EF20DB18C59C",
+   "size": 3311
+  },
+  {
+   "path": "AOE1R\\data2\\Assyria archer bronze.ai",
+   "sha": "6E0B23055FAB05EC72D4F17109B113A19887213DF412E79D248D75DB195D730D",
+   "size": 2764
+  },
+  {
+   "path": "AOE1R\\data2\\Assyria archer iron.ai",
+   "sha": "9125A224D2064103E0981BD4799A6AD76C6C52640A854B2BE5BE8CB2587F18CA",
+   "size": 3326
+  },
+  {
+   "path": "AOE1R\\data2\\Assyria ballista.ai",
+   "sha": "C96B2392A2BD575D7F3B378D62BD64F67A30FB0C8D22DCCF1BBABD0B34907B6C",
+   "size": 3322
+  },
+  {
+   "path": "AOE1R\\data2\\Assyria bowmen.ai",
+   "sha": "C30FF1471B0A5882B275FFC99D9E47FB886F3075CD6ECDC99EEF53507C94BEF2",
+   "size": 4076
+  },
+  {
+   "path": "AOE1R\\data2\\Assyria bronze water.ai",
+   "sha": "12B77371A45072FA94F67368FFDCB1D46638D6CA321A318DB331E18249F3FAE7",
+   "size": 3501
+  },
+  {
+   "path": "AOE1R\\data2\\Assyria infantry bronze.ai",
+   "sha": "53B6E35547A47BCEB89F90135B767CB9D49374FA93650EA82DC6F6FDC73C38E5",
+   "size": 4049
+  },
+  {
+   "path": "AOE1R\\data2\\Assyria iron water.ai",
+   "sha": "F1FD97651A3D47E7FD7D7AA7DA53F6AD44DD0691E66D1879B6A9670D83D343E1",
+   "size": 3169
+  },
+  {
+   "path": "AOE1R\\data2\\Babylon scouts.ai",
+   "sha": "AE1047BF900CFDFB406BE2DFACC68F34E61EA35DA6B0EF3C79A84767CCBDDA30",
+   "size": 4184
+  },
+  {
+   "path": "AOE1R\\data2\\Babylon swordsmen.ai",
+   "sha": "A6AD379E7B54C1899216E0845570F0CB8284199406C7EB7580B27C302584922B",
+   "size": 3959
+  },
+  {
+   "path": "AOE1R\\data2\\Babylon water.ai",
+   "sha": "5061FCCF3DC78BCDB5290B713634BCCE3921688ADD2E04955D15ACBB4E24EA0F",
+   "size": 4445
+  },
+  {
+   "path": "AOE1R\\data2\\BlkEdge.Dat",
+   "sha": "CDE00D8394DB8038B2BEA584CDEE0A9BAA3BC8C6237157C0B2609E559AAAFAAE",
+   "size": 56631
+  },
+  {
+   "path": "AOE1R\\data2\\Carthage bronze water.ai",
+   "sha": "EFCF280F2422E0A1559020FDBEB1A36AD41DD44B5F1C139BF550C99161389CC3",
+   "size": 3360
+  },
+  {
+   "path": "AOE1R\\data2\\Carthage iron water.ai",
+   "sha": "398B53D3F01B2F7D779BA0B7887EDB3F2B206FFEE58034D813782EF344565956",
+   "size": 3510
+  },
+  {
+   "path": "AOE1R\\data2\\Carthage phalanx.ai",
+   "sha": "F4103D74569ED27214F7FC1B9AEEEF109EDF75DA64C3F6E41615CEB8065551CC",
+   "size": 3113
+  },
+  {
+   "path": "AOE1R\\data2\\Carthage war elephant.ai",
+   "sha": "08D5BFC5AE2686A089A8758467C56FD1BA877B5DF1B61FA7366FB45B3A5FA4B1",
+   "size": 3138
+  },
+  {
+   "path": "AOE1R\\data2\\Cav archer iron.ai",
+   "sha": "1FF4A75E44D47942A68EEB0E39BCC8324F089C430A53E22A20152841EFB52429",
+   "size": 3010
+  },
+  {
+   "path": "AOE1R\\data2\\Cavalry bronze.ai",
+   "sha": "F9910223247BDCED854F9BDF3AC0C58A3F34270E12C8B5D33DD3A697100A63BF",
+   "size": 2963
+  },
+  {
+   "path": "AOE1R\\data2\\Cavalry iron.ai",
+   "sha": "E8ABD067B18BEC27BE825F08AEBB05BC0F79FECADEB9997F12675BF5CEB81A9B",
+   "size": 3017
+  },
+  {
+   "path": "AOE1R\\data2\\Choson axemen.ai",
+   "sha": "7AFE6F3128BAA6CD0229A8E79BE1043CF5ADF7F0B2AA5BB773CB6754CA5B14C3",
+   "size": 4447
+  },
+  {
+   "path": "AOE1R\\data2\\Choson bronze water.ai",
+   "sha": "895FD38675475865B5905A4DF86AC6689E480058B652F0D740454A364C089D32",
+   "size": 4122
+  },
+  {
+   "path": "AOE1R\\data2\\Choson iron water.ai",
+   "sha": "698886572A50F6A1B90E31BF92434C86DA25CD8FCC780A901F9E02CEFB57E8DD",
+   "size": 4510
+  },
+  {
+   "path": "AOE1R\\data2\\Choson priests.ai",
+   "sha": "0ED2D0A358B7B7F4EC1AAB35AE0EE340D44BF62853F9EFA0857AC799A0D79A92",
+   "size": 4069
+  },
+  {
+   "path": "AOE1R\\data2\\Choson swordsmen.ai",
+   "sha": "A32EF0F9B5C31324B7F7C50C477EE3A4935BD3B43C75E23C516F0F8F1D782420",
+   "size": 4485
+  },
+  {
+   "path": "AOE1R\\data2\\Choson.ai",
+   "sha": "E928A586DE7A8A7DBD7E34119F4D5B052E18BC2D2E9494B394F6726E52D690FD",
+   "size": 239400
+  },
+  {
+   "path": "AOE1R\\data2\\Death match assyria water.ai",
+   "sha": "3A031332069CAA5E3A131C0A0AB87955993D9082DDE05D6F9FF2F1A2E11BE98D",
+   "size": 3483
+  },
+  {
+   "path": "AOE1R\\data2\\Death match assyria.ai",
+   "sha": "58DC0F8C0ECCFFCAA6868292E740C1C842F0B9D1E16BCF000A5055FE7F9D0D9F",
+   "size": 3248
+  },
+  {
+   "path": "AOE1R\\data2\\Death match babylon water.ai",
+   "sha": "A17DDAB434063CB98EFD49FFB00090A0D952780051E31A4A1A5E481D1CAD141F",
+   "size": 3923
+  },
+  {
+   "path": "AOE1R\\data2\\Death match babylon.ai",
+   "sha": "DB49F9F0CC01E60D8341D74C7D152145F98D0A21BFDCF41C14DE82F7C2D28C3D",
+   "size": 3884
+  },
+  {
+   "path": "AOE1R\\data2\\Death match carthage water.ai",
+   "sha": "0871241267D8394A586B225E91990E8D350D2CF99AA9DB444CBAD55906A6B70C",
+   "size": 2857
+  },
+  {
+   "path": "AOE1R\\data2\\Death match carthage.ai",
+   "sha": "7700176B9302BAC690CD87BF7B7277B9CF9A65EDCCB1C9A9CB5DF62438462638",
+   "size": 2704
+  },
+  {
+   "path": "AOE1R\\data2\\Death match choson water.ai",
+   "sha": "76374A925F7A25F60024D06D3D3144581961B6D6256BB29E302430054868AFB3",
+   "size": 3996
+  },
+  {
+   "path": "AOE1R\\data2\\Death match choson.ai",
+   "sha": "2EA3CBF59720935BC5055FC3B1AC102001562613D895B621F612975898C9C4A3",
+   "size": 4239
+  },
+  {
+   "path": "AOE1R\\data2\\Death match egypt water.ai",
+   "sha": "E92E8CF08DF4290273616A85EE92B4E7CBA70752A75C1C45EB57995889643FE8",
+   "size": 4401
+  },
+  {
+   "path": "AOE1R\\data2\\Death match egypt.ai",
+   "sha": "0017E5917DDE23507568A54583DC07955E445DC5D9C03707EE6BB0819FD3F7A5",
+   "size": 4052
+  },
+  {
+   "path": "AOE1R\\data2\\Death match greek water.ai",
+   "sha": "7FA69300F43E0B50C4ABEBC6B4B26F0F634EF44055E87F8154E7BEDD9EDEA2B6",
+   "size": 3923
+  },
+  {
+   "path": "AOE1R\\data2\\Death match greek.ai",
+   "sha": "C75642F25645538671A4BF1E292045B25E4F3CE54C8495008D39296E40A13633",
+   "size": 3418
+  },
+  {
+   "path": "AOE1R\\data2\\Death match hittite water.ai",
+   "sha": "4D229F8F9E958699CD17400F0B1AB1C955BAB94834539D1807B0D9E8BE0F3520",
+   "size": 2916
+  },
+  {
+   "path": "AOE1R\\data2\\Death match hittite.ai",
+   "sha": "284D3E9B54AE3C93D73E1C46F0D5E7B4D5001E735E901982A3603481039A1EF9",
+   "size": 2966
+  },
+  {
+   "path": "AOE1R\\data2\\Death match macedon water.ai",
+   "sha": "284247E50064B98BEE1605A570B28772013A698E6FE43E0FFAB7B25B938DED54",
+   "size": 3680
+  },
+  {
+   "path": "AOE1R\\data2\\Death match macedon.ai",
+   "sha": "39A53F1B87A50B8C05DB886FBD60AAFD8E2D4994754FD7CEE1314BDAB891AD4E",
+   "size": 2922
+  },
+  {
+   "path": "AOE1R\\data2\\Death match minoa water.ai",
+   "sha": "48411D8DA4493B9B137B92514017AF2D381A97E4D320FE576C349711B5F35EF1",
+   "size": 2778
+  },
+  {
+   "path": "AOE1R\\data2\\Death match minoa.ai",
+   "sha": "C7F1F1DD31BB6E51A29015822F549C8A2CCADAF649EAA024CAF108AE7A057C6E",
+   "size": 2812
+  },
+  {
+   "path": "AOE1R\\data2\\Death match palmyra water.ai",
+   "sha": "B9275E751A2DFB69B47E3D76EA2EB02F231E1D183E11D0357C6E9C08B9DE41EF",
+   "size": 3455
+  },
+  {
+   "path": "AOE1R\\data2\\Death match palmyra.ai",
+   "sha": "FE7221BA57ED925DDF8839E0362E281CCEDD534C51ACD0F6A89682C4D866AFEB",
+   "size": 2991
+  },
+  {
+   "path": "AOE1R\\data2\\Death match persia water.ai",
+   "sha": "7B880504607D1399487C23C6B5635BCBD094F22C7DDBCF8E8747816F4BF72E88",
+   "size": 3728
+  },
+  {
+   "path": "AOE1R\\data2\\Death match persia.ai",
+   "sha": "2403025C67747DBF07D017116C5E7E8FBC4634102E82682178B9580E7A24CCAE",
+   "size": 3663
+  },
+  {
+   "path": "AOE1R\\data2\\Death match phoenicia water.ai",
+   "sha": "1411F7E1EDEAD94F1F3B1EAB03C7CF268EF4AADED01CC78DC6AC9638DE12A7C3",
+   "size": 3593
+  },
+  {
+   "path": "AOE1R\\data2\\Death match phoenicia.ai",
+   "sha": "398A3360A6FC32FA3A727E028BD7C612D9EACBB15693E8C5D9678D12B571D48B",
+   "size": 3680
+  },
+  {
+   "path": "AOE1R\\data2\\Death match rome water.ai",
+   "sha": "8D7D96FCC8B24B2567D8FCD4BA9ECF5F46A9EE9DA7FBC2E9BE270566E538496A",
+   "size": 4095
+  },
+  {
+   "path": "AOE1R\\data2\\Death match rome.ai",
+   "sha": "2A142B47A6F534A5FF82A6052694681C6E8247E48977E516A5D3334034EF26E7",
+   "size": 3788
+  },
+  {
+   "path": "AOE1R\\data2\\Death match shang water.ai",
+   "sha": "AB17F6A4F8CE37B81CEBF7AB474ECAF86F827F2B86D3A1354E4573E18109EDBA",
+   "size": 3629
+  },
+  {
+   "path": "AOE1R\\data2\\Death match shang.ai",
+   "sha": "9F5C656A46CEE35F498AE074630A744AFC24E47E25E7DB5ED824808486FD7C49",
+   "size": 3679
+  },
+  {
+   "path": "AOE1R\\data2\\Death match sumeria water.ai",
+   "sha": "5236F8835B8D03FF0C647FBCC9CAF9BD1F33B959810CD5C186007510E9ABD71A",
+   "size": 3190
+  },
+  {
+   "path": "AOE1R\\data2\\Death match sumeria.ai",
+   "sha": "377B30B25EECD405C2C789A78D549E72A9E6DF30F06BC8533F956B226A259159",
+   "size": 2699
+  },
+  {
+   "path": "AOE1R\\data2\\Death match yamato water.ai",
+   "sha": "F5C6FB2F7E69D9B2D0F81FE42741CF6A54B95D18E624153F52ECE28EFA6789A2",
+   "size": 3889
+  },
+  {
+   "path": "AOE1R\\data2\\Death match yamato.ai",
+   "sha": "AE5E356A28B9D4862A5187C3369BFAE45D75E9B5C6A1B3D67565F27688AB2974",
+   "size": 3153
+  },
+  {
+   "path": "AOE1R\\data2\\Default.ai",
+   "sha": "F3E0DFE295FDC2E01FCD12C9228446182EEF5C6674AD3FA5CFEF0ED3A948C1F7",
+   "size": 7170
+  },
+  {
+   "path": "AOE1R\\data2\\Default.cty",
+   "sha": "B0443C9E31CEDD5CACB24DF7A31644AEB52B02928A2B59EAF9085F788B4EEDDF",
+   "size": 11000
+  },
+  {
+   "path": "AOE1R\\data2\\Default.per",
+   "sha": "B7B284E6F0D609D31361EE499D7D8265680A4FF27A6DC7CF6286B9683E154D5C",
+   "size": 58
+  },
+  {
+   "path": "AOE1R\\data2\\Defensive.per",
+   "sha": "851C7C036CE7A53F308613527D280A1A7761106DFD006FBB95AC8590D5C23500",
+   "size": 4257
+  },
+  {
+   "path": "AOE1R\\data2\\Egypt archers bronze.ai",
+   "sha": "ACD7E902A9DA8C9537E4036B94BABF3E1D5517510F5D91190E9D15D2698A4BA3",
+   "size": 2823
+  },
+  {
+   "path": "AOE1R\\data2\\Egypt archers iron.ai",
+   "sha": "1EA461AE4C4000DB371AF37066B6E8351E41119DFEA626C992815360DC9B6005",
+   "size": 3790
+  },
+  {
+   "path": "AOE1R\\data2\\Egypt chariot archer.ai",
+   "sha": "353FB5342A9DD3C75FB359AD7FE8D906757C5B91E86F93BC8F58C46B6623FCD4",
+   "size": 3647
+  },
+  {
+   "path": "AOE1R\\data2\\Egypt chariots.ai",
+   "sha": "4E2CD7A11D111C2846C4F15494D244BA96B22E767E2B56F71FC56843FB600514",
+   "size": 3898
+  },
+  {
+   "path": "AOE1R\\data2\\Egypt war elephants.ai",
+   "sha": "429A9A5C57758848F0E0B6B29A044514205991F53F262973D56E6A400328D45C",
+   "size": 3455
+  },
+  {
+   "path": "AOE1R\\data2\\Egypt water.ai",
+   "sha": "1A922EA827FEC7D492ECB30A14276833D158E550632E45E65D99EDA09BBF8B0C",
+   "size": 3533
+  },
+  {
+   "path": "AOE1R\\data2\\Elephant archer iron.ai",
+   "sha": "B6A745DF5E185A223E7714B69533CD465FC671ABE0F9286657B1DBA7289E5317",
+   "size": 3424
+  },
+  {
+   "path": "AOE1R\\data2\\empires.dat",
+   "sha": "D47C59D9ECAF5B83B467C647A69D28ECED6A0DC5B2FA873E930C86136DF5EB9D",
+   "size": 265983
+  },
+  {
+   "path": "AOE1R\\data2\\Fire galley bronze.ai",
+   "sha": "BF10AEE869A2A2C0AE0EDA394C4B54D2DD7C4F1976490267DDBF7BDB07095C92",
+   "size": 3003
+  },
+  {
+   "path": "AOE1R\\data2\\Fire galley iron.ai",
+   "sha": "5DD6A721776C15372C143B9D2CF58A12AA5832C67F254314C2B055A0D015271C",
+   "size": 3006
+  },
+  {
+   "path": "AOE1R\\data2\\graphics.drs",
+   "sha": "2FC4E0C3B39FC6F0193847D9A5B353C45BDBC49272E064A3D40C900788FD0F5F",
+   "size": 5606663
+  },
+  {
+   "path": "AOE1R\\data2\\Greek bronze water.ai",
+   "sha": "B126E1801DC2254B5EB9E04752877C0C19C4DF96AD2DF1B00867F4339D4ADB3F",
+   "size": 3337
+  },
+  {
+   "path": "AOE1R\\data2\\Greek iron water.ai",
+   "sha": "A3AC15195D08FACF3247E9879E5525E6967F1127544DBB25C3C1427D6F6D6A23",
+   "size": 3462
+  },
+  {
+   "path": "AOE1R\\data2\\Greek phalanx.ai",
+   "sha": "9AEDB4EC96F2DDD8401EC50D6A18BFCA29317BFF01CBD912B38B501A487BAB7A",
+   "size": 3418
+  },
+  {
+   "path": "AOE1R\\data2\\Greek priests.ai",
+   "sha": "548A0E1237C825438C63A41E6899826203D2A64D3ECBF4CF78232337B1883262",
+   "size": 3447
+  },
+  {
+   "path": "AOE1R\\data2\\Greek siege.ai",
+   "sha": "D3E091D5D6638C69D0E748CB29C5A7E5EF73B3A4CD5655B3BF0598D66768AA70",
+   "size": 4073
+  },
+  {
+   "path": "AOE1R\\data2\\Hittite bowmen.ai",
+   "sha": "0008917537F3E953CE9076298BE2389624527114ABDF4AA063528C827A88E617",
+   "size": 3496
+  },
+  {
+   "path": "AOE1R\\data2\\Hittite elephant.ai",
+   "sha": "3EE24409B47E7AD2AE77D65BB331537CDBEB2EE457EDD1248360BC409830DD0E",
+   "size": 2965
+  },
+  {
+   "path": "AOE1R\\data2\\Hittite horse archers.ai",
+   "sha": "0DF261BF0643C743C479A78C3414D7F320BD6CEE02A017353C4A7F17DDF01CA7",
+   "size": 3321
+  },
+  {
+   "path": "AOE1R\\data2\\Hittite water.ai",
+   "sha": "F2199D61AD4D80E80D55F0D51156DF3AE443203E16BBD5AA769FF7C3D81A897F",
+   "size": 3148
+  },
+  {
+   "path": "AOE1R\\data2\\Immortal assyria.ai",
+   "sha": "B7F51080A67649CD807849C88D56138C15B9A16E467F888A0446BF5B0037DB33",
+   "size": 2862
+  },
+  {
+   "path": "AOE1R\\data2\\Immortal egypt.ai",
+   "sha": "B75AF3234A1B777A2631A0F5105AB4F4D8ECD12E01D3C3175C8A286B6E96D90B",
+   "size": 3999
+  },
+  {
+   "path": "AOE1R\\data2\\Immortal greek.ai",
+   "sha": "DD7CA5E83ADABD1FD4BE01345C71290CDD9F3FD3C232752CCBF341767D512552",
+   "size": 3846
+  },
+  {
+   "path": "AOE1R\\data2\\Immortal minoa.ai",
+   "sha": "D1065B2123078B8D66A99A683EB4D555661146E3ED2333775FFD57D9568594F0",
+   "size": 3169
+  },
+  {
+   "path": "AOE1R\\data2\\Immortal sumeria.ai",
+   "sha": "AE42827D1B56E18641589F965ADFDAFBC66D7A0A32FF0E018EC4847DCD899EC3",
+   "size": 3505
+  },
+  {
+   "path": "AOE1R\\data2\\Immortal yamato.ai",
+   "sha": "988585D7492E37E29779DF6C37DA43708DAA1FABABAF37908267308BEB6D5646",
+   "size": 3245
+  },
+  {
+   "path": "AOE1R\\data2\\Infantry bronze.ai",
+   "sha": "F437D0815E9D0105808A73660223A33F0B0D00B1F965A32BB77CFC796A0036BD",
+   "size": 3181
+  },
+  {
+   "path": "AOE1R\\data2\\Infantry stone.ai",
+   "sha": "AF3F95851B400646DE405B8E3E3ADDD8C5C13A767F5DB03CC90D5489D8661589",
+   "size": 3539
+  },
+  {
+   "path": "AOE1R\\data2\\Infantry tool.ai",
+   "sha": "19DB1935BF0236E472FE38E0FD448CFA11B4BA31693B945683C57AAE79F191EE",
+   "size": 3459
+  },
+  {
+   "path": "AOE1R\\data2\\Interfac.drs",
+   "sha": "359AE0C4BA2B3501F2DE3C54150AEEE8E54024AD42881E44A949D7855F3B1216",
+   "size": 6613131
+  },
+  {
+   "path": "AOE1R\\data2\\list.cr",
+   "sha": "0576E4B1130E3822D0B33F73EDDFCD03769010E4CB9C2C5A7C31D81E3CAA8EBD",
+   "size": 7836
+  },
+  {
+   "path": "AOE1R\\data2\\Macedon bronze water.ai",
+   "sha": "ADF888A24F37D19D89D136BAB5277F90F600896D8077802FA9E59598FD0692B4",
+   "size": 3505
+  },
+  {
+   "path": "AOE1R\\data2\\Macedon cavalry.ai",
+   "sha": "D1853DF7B303DEF16260C73487BAAC265454E5DF5FD66C226D69F1574E43B81B",
+   "size": 2973
+  },
+  {
+   "path": "AOE1R\\data2\\Macedon elephant.ai",
+   "sha": "2F23CEDEB7EAAB82C6874A81CAE5141511EB9C3B35502D86D5A2B70621630EAE",
+   "size": 2989
+  },
+  {
+   "path": "AOE1R\\data2\\Macedon iron water.ai",
+   "sha": "FCC60002A013F87C01C9AEDB01015E0F73A0CABD3F82F735F98C37F708A85ACC",
+   "size": 3259
+  },
+  {
+   "path": "AOE1R\\data2\\Macedon phalanx.ai",
+   "sha": "82856FE9D472093C0C42485F055BB55F13AB902DC9C27D9C4173129BD244B2B2",
+   "size": 3663
+  },
+  {
+   "path": "AOE1R\\data2\\Minoa bronze water.ai",
+   "sha": "BEC2BEAFC62358B2D20C38CEDF35F50403741342EF603BCFF0DFBF174B647A25",
+   "size": 3254
+  },
+  {
+   "path": "AOE1R\\data2\\Minoa composite bowmen.ai",
+   "sha": "EF99939B26C129AFB4D6BD829EE0C16F24FD654BFDFE634647C160A531C0C7B9",
+   "size": 3841
+  },
+  {
+   "path": "AOE1R\\data2\\Minoa iron water.ai",
+   "sha": "E9F72F6A82ED653CBC27BDB7B14A636D615E50651CC104F95047AB9C05990FC9",
+   "size": 3267
+  },
+  {
+   "path": "AOE1R\\data2\\Palmyra bronze water.ai",
+   "sha": "6664B40E0A41D1F1B18EBA0D00884BC4E28DF8FD6C1C8AD7409A636600E0CFFC",
+   "size": 3151
+  },
+  {
+   "path": "AOE1R\\data2\\Palmyra composite bow.ai",
+   "sha": "F802C455B80374BC763B54CCF416BFB06A3F5B3E55C7BDF1F639EE9CB60C464C",
+   "size": 3175
+  },
+  {
+   "path": "AOE1R\\data2\\Palmyra elephant.ai",
+   "sha": "B9A7C6EDFDA2B0D4B8056E003698A26E878ED4C0452F4D1153C928E3208B3BD9",
+   "size": 3120
+  },
+  {
+   "path": "AOE1R\\data2\\Palmyra horse archer.ai",
+   "sha": "B9888FD8F138528401C26773DD3AA2BD3B6F6F771288A298FEAE2F7D67E808D6",
+   "size": 3109
+  },
+  {
+   "path": "AOE1R\\data2\\Palmyra iron water.ai",
+   "sha": "5244C7AEFED239A98BC52B9BBA5B70A58ABA70B708B0FC9C611843E92E24928D",
+   "size": 3508
+  },
+  {
+   "path": "AOE1R\\data2\\Passive aggressive.per",
+   "sha": "DEA9FEE79DBFA6B78FC0F202A2F06424279F3041EAD0735E6742504833439A08",
+   "size": 513
+  },
+  {
+   "path": "AOE1R\\data2\\Passive.per",
+   "sha": "796F159AE318E0BAB3754DA9D8DE4A695E4358A40493B9C2A9B71CDC307952E9",
+   "size": 5260
+  },
+  {
+   "path": "AOE1R\\data2\\Persia bronze water.ai",
+   "sha": "761A5307E5A2B19DB676BEB287D5E6CEBB0080FA8A62F09C501D8C3C6B7E3041",
+   "size": 4349
+  },
+  {
+   "path": "AOE1R\\data2\\Persia elephant archers.ai",
+   "sha": "85BF00259532DA4E95A907487E82408A088C8F17F7F4E45CC9C9FA264C64DB65",
+   "size": 4429
+  },
+  {
+   "path": "AOE1R\\data2\\Persia iron water.ai",
+   "sha": "A8109DD2D02556204761B6745717A021D4622B51F6FAD3337A7025729D2E6FFE",
+   "size": 3347
+  },
+  {
+   "path": "AOE1R\\data2\\Persia priests.ai",
+   "sha": "E6E0B55869E9C7AF3ED1D8F91A8A317C944D907D2C23B2E1C6ED13F4754E4957",
+   "size": 3572
+  },
+  {
+   "path": "AOE1R\\data2\\Persia war elephant.ai",
+   "sha": "DD7F306630025922E4864C2D01137D897CD6EAF77C4C097E5FC14167C6303887",
+   "size": 2841
+  },
+  {
+   "path": "AOE1R\\data2\\Phalanx bronze.ai",
+   "sha": "CE2789FB3D2038253070A4C265631D64648A74220E3E8675BDAE20B076613C80",
+   "size": 2926
+  },
+  {
+   "path": "AOE1R\\data2\\Phalanx iron.ai",
+   "sha": "393FADFB50B76FC73D6894950D0DC1695490A72478B75B37ABEE76213CBF6F94",
+   "size": 3881
+  },
+  {
+   "path": "AOE1R\\data2\\Phoenicia elephants.ai",
+   "sha": "45B825641CA31057D514ECDEC1B6B68A713140289AB5725CF4E9722C74F2EA60",
+   "size": 3897
+  },
+  {
+   "path": "AOE1R\\data2\\Phoenicia water.ai",
+   "sha": "8A950E321828D1EC8D472F799E1B41B45CA39B514432BBD97C0849909DEE6050",
+   "size": 3952
+  },
+  {
+   "path": "AOE1R\\data2\\Priest bronze.ai",
+   "sha": "0446AC3E0F3062F21598452F62FCC812820D7E57D267D47F437DF6DD46CC6840",
+   "size": 3803
+  },
+  {
+   "path": "AOE1R\\data2\\Priest iron.ai",
+   "sha": "F40BBF45363549EFE14EF2AB62569B7BF4F20BB4CCECB3BE1B5CEA456828390F",
+   "size": 4282
+  },
+  {
+   "path": "AOE1R\\data2\\Rome axemen.ai",
+   "sha": "BF4EF1263C65D2D5665648AE2EFCDCD25482BF2E27773642DFF3BDCA6B634E85",
+   "size": 4347
+  },
+  {
+   "path": "AOE1R\\data2\\Rome bronze water.ai",
+   "sha": "8978F673BF4A5B1541C22DB86C2D740D3E31B467E9D6BA64E337E8E16A2005E9",
+   "size": 3747
+  },
+  {
+   "path": "AOE1R\\data2\\Rome iron water.ai",
+   "sha": "F99D85DCA6E806D24EAA2CD11E7FE269F9C0295455BCA3E6A0E517C095F455A8",
+   "size": 3166
+  },
+  {
+   "path": "AOE1R\\data2\\Rome legion.ai",
+   "sha": "3C7572173DE8C9E0F889F983A4E44AF047D2F1E5A3CAE8D43B5AED73418109F5",
+   "size": 3905
+  },
+  {
+   "path": "AOE1R\\data2\\Rome siege.ai",
+   "sha": "5BA9415D9B88BCE6892FA01CACCC8185C6F365BE50FDA12AC7F22ADFD7876295",
+   "size": 3580
+  },
+  {
+   "path": "AOE1R\\data2\\rules.rps",
+   "sha": "65F3A0F46B9F4AF16CA5C0F51B54460BF98E9F745A9566B88764EFC3C6484FC2",
+   "size": 3400
+  },
+  {
+   "path": "AOE1R\\data2\\shadow.col",
+   "sha": "FF5A5E1F5C7036765CA3DE5E08782EF2733B5D60DCD3FF0CB0DC90C191B95C80",
+   "size": 1192
+  },
+  {
+   "path": "AOE1R\\data2\\Shang cavalry.ai",
+   "sha": "195ECE852A31C5B26DCA7213EC06E5EB7481869AAF0DA5B84CE2E3CF83B52EA4",
+   "size": 3122
+  },
+  {
+   "path": "AOE1R\\data2\\Shang clubmen.ai",
+   "sha": "8542FA6D27F7E40AA2F8237C067BEB48787C096CFA4CCD1A7281CA8825886EAC",
+   "size": 3705
+  },
+  {
+   "path": "AOE1R\\data2\\Shang heavy cavalry.ai",
+   "sha": "461AA1C4D7788CDD4F7309B79A124DDC30123E396DB50F75065BA2AD0CF1585E",
+   "size": 3536
+  },
+  {
+   "path": "AOE1R\\data2\\Shang water.ai",
+   "sha": "CA0DBEC36B92E744CCF19DE6F5F6DE5D969313251FEB05F78C59B50EEB51A323",
+   "size": 3138
+  },
+  {
+   "path": "AOE1R\\data2\\sounds.drs",
+   "sha": "162BBB3E9BE7747FB8A6D56F22AA55D92FCC6AB0E2D313B149EBC81F37F658D3",
+   "size": 2159122
+  },
+  {
+   "path": "AOE1R\\data2\\Sumeria bronze water.ai",
+   "sha": "D56E44353ECF42104845E4C380267B7F6ABA951C2E84281F086520859B03F53D",
+   "size": 3016
+  },
+  {
+   "path": "AOE1R\\data2\\Sumeria catapults.ai",
+   "sha": "81B65DF8325FB6BD73EC459CDE6CAF5551D425191AD0060EAE45E9041CEB3CEB",
+   "size": 3656
+  },
+  {
+   "path": "AOE1R\\data2\\Sumeria chariots.ai",
+   "sha": "1666BAFB97E5FD2F37696502700E7BD8D2A7B3D8CC75ECF13BF0EF3EEBE67548",
+   "size": 3254
+  },
+  {
+   "path": "AOE1R\\data2\\Sumeria iron water.ai",
+   "sha": "4A0E03541F485A27D970468B410F0E76356B67EACFB956A34D150A3058983595",
+   "size": 3396
+  },
+  {
+   "path": "AOE1R\\data2\\Sumeria scouts.ai",
+   "sha": "C0F6C6A0812DF0C42899202FC8D5D2AE101E81BBE4E1C5A0076A881402D0B115",
+   "size": 4080
+  },
+  {
+   "path": "AOE1R\\data2\\Super aggressive.per",
+   "sha": "6A8C84ACB30E7AEF6D1D7BD1101C845CB78C90A17AF3C3ED1EED4EBD158C451F",
+   "size": 3754
+  },
+  {
+   "path": "AOE1R\\data2\\TileEdge.Dat",
+   "sha": "EF5F5C1E7EC6E13E9391734B65F93DA642D686DE6303C9BBE4704522E6E62B92",
+   "size": 142702
+  },
+  {
+   "path": "AOE1R\\data2\\Trireme bronze.ai",
+   "sha": "CD7237412E2D91D3E3AFE8258CF7668D7E8E7E23011DAA9E041F16236BD195EF",
+   "size": 3583
+  },
+  {
+   "path": "AOE1R\\data2\\Trireme iron.ai",
+   "sha": "D5E9E2BE969BA01001F8856D416C834DE89E3FEB21DCC1ED3EC7413393DAD0D0",
+   "size": 3839
+  },
+  {
+   "path": "AOE1R\\data2\\War elephant iron.ai",
+   "sha": "280E1E83A52C30FCD10D55F22E4F343A751B208AD03DE0FE7F8C8BEB27971924",
+   "size": 2768
+  },
+  {
+   "path": "AOE1R\\data2\\Yamato bronze water.ai",
+   "sha": "4742CE2E615FCDB607E150BE5D43A9F151DCF0AF065EFD68234230A05805E65B",
+   "size": 3603
+  },
+  {
+   "path": "AOE1R\\data2\\Yamato heavy cavalry.ai",
+   "sha": "E40F39BD5C5FB5619C138292D2B45C81B03D05FCA3D35EB1E19E17F31C4C1194",
+   "size": 4078
+  },
+  {
+   "path": "AOE1R\\data2\\Yamato iron water.ai",
+   "sha": "F0D60CFA20FCC6CAFE008E38278DD25D29617C4E7B95297133BFB09F1F29B8DD",
+   "size": 3597
+  },
+  {
+   "path": "AOE1R\\help\\5028.wav",
+   "sha": "EBF1F724E56A81AADDDB26329F5307F3257A159F2F317739C9D8301FE74A8CFB",
+   "size": 29116
+  },
+  {
+   "path": "AOE1R\\help\\5074.wav",
+   "sha": "E83B13BCA5003898325BDE3FDE154E65DF094620DF3D114F88B202CD33C8A9C2",
+   "size": 42740
+  },
+  {
+   "path": "AOE1R\\help\\5144.wav",
+   "sha": "16A0FF6687325078A6D1278D1C7045F766FDF8B173E4E6C67181A478A4994242",
+   "size": 47536
+  },
+  {
+   "path": "AOE1R\\help\\5169.wav",
+   "sha": "F106228463597C6844A3393A6BF59EEFB4522B89D3DD5126B9A37DF886E1722E",
+   "size": 47614
+  },
+  {
+   "path": "AOE1R\\help\\abadacus.wav",
+   "sha": "ACBEADC70BAE3EF26805E73B6B898B3DDECBD13643298759790DF8AC701DB90F",
+   "size": 32294
+  },
+  {
+   "path": "AOE1R\\help\\academy.wav",
+   "sha": "37A4303DF8FC80A24328075269A3397FAC119552B98B54BC4F83FB7BD4017F26",
+   "size": 45156
+  },
+  {
+   "path": "AOE1R\\help\\archery.wav",
+   "sha": "216DBC7DFF123CEAEE3736978CDEA7260E81080BC02FF1AD7F268B367EC8E554",
+   "size": 40392
+  },
+  {
+   "path": "AOE1R\\help\\attack.wav",
+   "sha": "6990643435CA56D8DF135B038A2A75AF00F6F566467AACB9E41BAC41C5169A96",
+   "size": 60574
+  },
+  {
+   "path": "AOE1R\\help\\ballista.wav",
+   "sha": "9E72D8F25184B481261552A234C2BC7803FCC41A6AAC30C3B0DD90B989F3FB35",
+   "size": 42488
+  },
+  {
+   "path": "AOE1R\\help\\barrack.wav",
+   "sha": "2B0B187D3F4784D5261A4CD117940898CEE1A85652D2E05C8772DBF9CC2BD8E3",
+   "size": 50222
+  },
+  {
+   "path": "AOE1R\\help\\barracks.wav",
+   "sha": "2B0B187D3F4784D5261A4CD117940898CEE1A85652D2E05C8772DBF9CC2BD8E3",
+   "size": 50222
+  },
+  {
+   "path": "AOE1R\\help\\boat.wav",
+   "sha": "2B7209BEDBD746FBBA6361EAC36CA81925C1E05F7B119C52AA0CE6BC81486744",
+   "size": 63716
+  },
+  {
+   "path": "AOE1R\\help\\boatwar.wav",
+   "sha": "686C0D0EC0C44F29E99A71EFB92D879029598E0B9BFA31A970B368B37F9266B5",
+   "size": 49956
+  },
+  {
+   "path": "AOE1R\\help\\button1.wav",
+   "sha": "AB27103CED4D7B86776FCD6D293A822CD9D6B31AA50597A5E4C32F523C60D6DC",
+   "size": 31718
+  },
+  {
+   "path": "AOE1R\\help\\button2.wav",
+   "sha": "6F5EA2DFFD26855C7B7F589E17A3FDD6524CB36611180CB57BBAF8ED286CD211",
+   "size": 35614
+  },
+  {
+   "path": "AOE1R\\help\\button4.wav",
+   "sha": "FBD2CA3ADA99FC00F1F9091CCA5D5A01B9AE87A87047940056AB78FF69761E0F",
+   "size": 43732
+  },
+  {
+   "path": "AOE1R\\help\\catapult.wav",
+   "sha": "8D97B764DFCBB6293F317B61F25F01963C8FE9F5CD556BDD3B41D78CDEA1F927",
+   "size": 43536
+  },
+  {
+   "path": "AOE1R\\help\\cav1.wav",
+   "sha": "D7E3678AD7F3DC7C23EBB51A74272A21B1D8E03C8A1E056ABF7EE4A84EAA4867",
+   "size": 48496
+  },
+  {
+   "path": "AOE1R\\help\\dock.wav",
+   "sha": "2B7209BEDBD746FBBA6361EAC36CA81925C1E05F7B119C52AA0CE6BC81486744",
+   "size": 63716
+  },
+  {
+   "path": "AOE1R\\help\\elephant.wav",
+   "sha": "57CA622AFAB80AC77D41EFAFAC3676481420B63B2EF1786599639299D898004C",
+   "size": 30388
+  },
+  {
+   "path": "AOE1R\\help\\farm.wav",
+   "sha": "7EF808DF2C7473E6F377056315086DB8655B6030C2803D948724D5A5930CB3E0",
+   "size": 16538
+  },
+  {
+   "path": "AOE1R\\help\\govcntr.wav",
+   "sha": "3A0778CE455D7D042C6A80641A3FCFF6AB860833E789BE437D6C27EE0F6971D7",
+   "size": 34224
+  },
+  {
+   "path": "AOE1R\\help\\granary.wav",
+   "sha": "0343ED97852002972D24B9B1C27DE69CE5AFA36B4ECE7355B1719DEBC7F321FB",
+   "size": 13938
+  },
+  {
+   "path": "AOE1R\\help\\house.wav",
+   "sha": "B5C2C28EC60758C3FCB423511C2FB7AFB647F312A0DE0FDA567BEF7327F141C8",
+   "size": 38260
+  },
+  {
+   "path": "AOE1R\\help\\market.wav",
+   "sha": "C819A213F68DBA82CA49A8EB0C7EC35FE9980AD30DCEA42B1B55D42942653380",
+   "size": 45482
+  },
+  {
+   "path": "AOE1R\\help\\monument.wav",
+   "sha": "4C23B09DCEA0888855EFF99A3EA4011ECE008863BAB1A8606DFB242D552DDB36",
+   "size": 91702
+  },
+  {
+   "path": "AOE1R\\help\\pit.wav",
+   "sha": "AB27103CED4D7B86776FCD6D293A822CD9D6B31AA50597A5E4C32F523C60D6DC",
+   "size": 31718
+  },
+  {
+   "path": "AOE1R\\help\\ready.wav",
+   "sha": "0F6AAFEF72AD6ACBBA2C920371EDCDB9BBFB81E95EB87033B3F56E6BCE0F9E77",
+   "size": 50924
+  },
+  {
+   "path": "AOE1R\\help\\rudken.wav",
+   "sha": "612E9BA28E8CC051D9B5C7F1A05BA5EF61101C0266E8699F34EC64AA18F14EA5",
+   "size": 18576
+  },
+  {
+   "path": "AOE1R\\help\\seigewrk.wav",
+   "sha": "E83B13BCA5003898325BDE3FDE154E65DF094620DF3D114F88B202CD33C8A9C2",
+   "size": 42740
+  },
+  {
+   "path": "AOE1R\\help\\stable.wav",
+   "sha": "7EA7348C26AB6E64563A131CEF135C6B19559440157FBC1C0BE26E8793B91A7D",
+   "size": 39878
+  },
+  {
+   "path": "AOE1R\\help\\temple.wav",
+   "sha": "20E262DD1FF59936D65DAA756AB5C9F851290E31DD55E1A37BF00B243188D554",
+   "size": 48406
+  },
+  {
+   "path": "AOE1R\\help\\tower.wav",
+   "sha": "B3CC044919FD85FE93D06C93ADAAA418B59807B2D5694CFD24D00B9D24BE167A",
+   "size": 49458
+  },
+  {
+   "path": "AOE1R\\help\\twncntr.wav",
+   "sha": "3BA4F8776A8BDE1B4D745AB7DC7CDA0BCF204CBE89B6A3989E57B7995881A6D9",
+   "size": 18904
+  },
+  {
+   "path": "AOE1R\\help\\T_Acad.bmp",
+   "sha": "3CF18A49394557D677018D93F9D30F50B5B25CA3925D1982DB2FEBB8E248D68C",
+   "size": 141876
+  },
+  {
+   "path": "AOE1R\\help\\T_Arch.bmp",
+   "sha": "01D963C92CE8C52D7C36AF3B5E2651D63427D37BA854F57A40ED7C7B10823137",
+   "size": 189412
+  },
+  {
+   "path": "AOE1R\\help\\T_Barr.bmp",
+   "sha": "9C890966C9058A6F9A151553DB8F23011B6CE4AFECB902CF48FBE630BD8A8E5C",
+   "size": 255140
+  },
+  {
+   "path": "AOE1R\\help\\T_Dock.bmp",
+   "sha": "0F0FA9F41171693EEAF03C4A22AA58115C2B9983A0A7CD955CA605537DF0835B",
+   "size": 243132
+  },
+  {
+   "path": "AOE1R\\help\\T_Farm.bmp",
+   "sha": "68B690009D241B9B6A161714A6F4DD8A78364C373E0B8716A5D49E9E39377584",
+   "size": 46436
+  },
+  {
+   "path": "AOE1R\\help\\T_Govt.bmp",
+   "sha": "3F5A1DE6FAE21817D465DF3D61BFB2CD32115D84FD0942616D72152C493BAD68",
+   "size": 184356
+  },
+  {
+   "path": "AOE1R\\help\\T_Gran.bmp",
+   "sha": "41CD118B7B04A1B423643B35E7AA0784A56EFA3FAB4F52A9598943A557B2E00D",
+   "size": 197628
+  },
+  {
+   "path": "AOE1R\\help\\T_House.bmp",
+   "sha": "94BFCBB75A7E9E6B6301FCB3E30732F91E46D03CBA0D331C46036D81163ED024",
+   "size": 232924
+  },
+  {
+   "path": "AOE1R\\help\\T_Mark.bmp",
+   "sha": "8CCF9F82DE8ABAAA06A0EC615BAC81D4C4D5EE800BB75BF23641DEDCE5D20B21",
+   "size": 245660
+  },
+  {
+   "path": "AOE1R\\help\\T_Pit.bmp",
+   "sha": "16433971A31B8ECC155F931799E829921FF489B582AA003594B2BBAA48739C7A",
+   "size": 255140
+  },
+  {
+   "path": "AOE1R\\help\\T_Seige.bmp",
+   "sha": "6532FABF083F67826BBDD86B64B0E5D2F0A233DED5A33DB6761292AE0D348782",
+   "size": 141876
+  },
+  {
+   "path": "AOE1R\\help\\T_Stbl.bmp",
+   "sha": "E98DFA1170BABC2BA8DEE7ACD8BB761A5BFA75FC4700D45D85027479F8DB8097",
+   "size": 191308
+  },
+  {
+   "path": "AOE1R\\help\\T_Tmple.bmp",
+   "sha": "1581A5510CA3DB0EC3B67906F31E8B768ED333C2BEC046853E3AF5884743AFA2",
+   "size": 201420
+  },
+  {
+   "path": "AOE1R\\help\\T_Towers.BMP",
+   "sha": "EF08E1B7FB7A9C7F8450E70DC2879C7FCE0828EB97FEE53A97A02B1B90C9C50D",
+   "size": 248188
+  },
+  {
+   "path": "AOE1R\\help\\T_TwnCtr.bmp",
+   "sha": "6BBF860BA590DFE9018690BCE41E97FDF33A1CD5E3518FC44DEFE2F1807B4B8F",
+   "size": 255140
+  },
+  {
+   "path": "AOE1R\\help\\T_Wall.bmp",
+   "sha": "C82793AE9530A871919A04BE159872233ED687AADA5FF19D480FC1183F77286A",
+   "size": 250084
+  },
+  {
+   "path": "AOE1R\\help\\T_Wond.bmp",
+   "sha": "6121FC7C3C2AA4C7CA83B1BD6C5518F736034BE4395AD66CD9279CB57D4557B4",
+   "size": 243884
+  },
+  {
+   "path": "AOE1R\\help\\villager.wav",
+   "sha": "81061BBE1C629B453E16B1D9354DBE9D71876C9716AD9A7A89D138255FC78644",
+   "size": 15694
+  },
+  {
+   "path": "AOE1R\\help\\wall.wav",
+   "sha": "78C6813A6AB30DC485808F7B72D9770AA87A4A764C9F34A94CCB02B12917B01D",
+   "size": 18930
+  },
+  {
+   "path": "AOE1R\\learn\\Default.uh",
+   "sha": "B8629ED714EBD3F6133D5C16D829A594AD74476CB1947B204BB19840201DF016",
+   "size": 6
+  },
+  {
+   "path": "AOE1R\\learn\\Learn.txt",
+   "sha": "F12E8CB9803F68D90F8B59DFAA0112CD671325CB04C0A185BEB5A48D7F98B70C",
+   "size": 11
+  },
+  {
+   "path": "AOE1R\\learn\\ww.uh",
+   "sha": "B8629ED714EBD3F6133D5C16D829A594AD74476CB1947B204BB19840201DF016",
+   "size": 6
+  },
+  {
+   "path": "AOE1R\\savegame\\SaveGame.txt",
+   "sha": "3D5623C136A9D382A6E86DE501FB3BE91659FEFFC66D5ECB37E1DB10981A655B",
+   "size": 14
+  },
+  {
+   "path": "AOE1R\\scenario\\scenario.inf",
+   "sha": "FA79D7FC2D2498A5768C007FFB14F185FF8C549DBCA1CA336AC9F58B1437E452",
+   "size": 13420
+  },
+  {
+   "path": "AOE1R\\Shaders\\bright.glsl",
+   "sha": "DF0C74B5EA6E32F5F6FD94B5A40E2FB5F35C1151BFDEFE66844F2E2B813EC11E",
+   "size": 2093
+  },
+  {
+   "path": "AOE1R\\Shaders\\crt-lottes-fast-no-warp.glsl",
+   "sha": "E91159E9564746A7DF02E416150533C75CEDA01344CB008CD8671B000B33AAAD",
+   "size": 26908
+  },
+  {
+   "path": "AOE1R\\Shaders\\crt-lottes-fast.glsl",
+   "sha": "75901150EA0D67433E1BD0079C418046D91C00C49C243B8BF6785BFF174434E2",
+   "size": 26909
+  },
+  {
+   "path": "AOE1R\\Shaders\\cubic.glsl",
+   "sha": "BDDA49B6449E75032EB1BD281ACE6622553E96F0918B4691BBB7065BED6A8447",
+   "size": 3361
+  },
+  {
+   "path": "AOE1R\\Shaders\\readme.txt",
+   "sha": "36B37EBE4A6F7F4AF883AF1800FCFFAF5F8153923649E09C3E06C86B3AF4E20B",
+   "size": 164
+  },
+  {
+   "path": "AOE1R\\Shaders\\scanline.glsl",
+   "sha": "B7A152C865ABE04F4D14FCCFDC79E922F061B614E8939BCD97E2F08990F5DB20",
+   "size": 2960
+  },
+  {
+   "path": "AOE1R\\Shaders\\xbr-lv2.glsl",
+   "sha": "A115EF86E79DBBF9FEF5E329CB99D9C1F6F1B7FF22C0844D5372454137A75BC5",
+   "size": 10880
+  },
+  {
+   "path": "AOE1R\\Shaders\\xbrz-freescale.glsl",
+   "sha": "66E0B76A3D727ABC0AF8C77800B180E35C7F523758AD2F32815CAEC563CE3E1C",
+   "size": 14295
+  },
+  {
+   "path": "AOE1R\\sound\\Bird.wav",
+   "sha": "6796DB013D7D83B06D777FB09EC215B3441CAA404ACF9D3DB6EA38EA0D8591A9",
+   "size": 62118
+  },
+  {
+   "path": "AOE1R\\sound\\Birds1.wav",
+   "sha": "65FA1F1C4CE9C6F257133BA4D7A7127E0ACB8238C553F1E6359B2D7CD61BF01F",
+   "size": 171572
+  },
+  {
+   "path": "AOE1R\\sound\\desert1.WAV",
+   "sha": "77538CBFC553CF477391E2220E5A4D76BCFC1B3C5229628DEAF52C07B4385EA5",
+   "size": 28862
+  },
+  {
+   "path": "AOE1R\\sound\\desert2.WAV",
+   "sha": "568B220D569DEEE4D2765B8C71A98BC182CDEBFA0C8BEDEF2C808A1F17A70FF0",
+   "size": 127266
+  },
+  {
+   "path": "AOE1R\\sound\\desert3.wav",
+   "sha": "9E047F53AC6CEA35C20E0F7C7DE99AE9D427779E847CC0E9F4483250BEA99DA5",
+   "size": 173800
+  },
+  {
+   "path": "AOE1R\\sound\\desert4.WAV",
+   "sha": "5502AFB53F75093DE53E2B54EDCF674894F600FD8DD7160663A385411EFB41A9",
+   "size": 162038
+  },
+  {
+   "path": "AOE1R\\sound\\forest1.wav",
+   "sha": "DD93C4C0C1F30E1D17AD287FBB218587493147B24DEEF2AE5934C372F0A96CE2",
+   "size": 67890
+  },
+  {
+   "path": "AOE1R\\sound\\Forest2.WAV",
+   "sha": "86D7E16DF978DE2D59AAE6C57761FE2BD012AC54D63D1742DB29B045973973B2",
+   "size": 51556
+  },
+  {
+   "path": "AOE1R\\sound\\Forest3.WAV",
+   "sha": "89FD1260EACA692B93C9D6FFFB21C378F51437FB72C655A5AAD4FB7F8F7171B0",
+   "size": 168054
+  },
+  {
+   "path": "AOE1R\\sound\\forest4.WAV",
+   "sha": "33A007298046C77902FAF60D1CAD30924C79CE93D87E9A9DC8496592619B4088",
+   "size": 114910
+  },
+  {
+   "path": "AOE1R\\sound\\Grass2.WAV",
+   "sha": "6E9DE7C619B8CBA70DF6FB45FCE0B948BD1C254659E06AD465332F778DFFB7B9",
+   "size": 66558
+  },
+  {
+   "path": "AOE1R\\sound\\grass3.WAV",
+   "sha": "5E033FA61C013E3DB8B63E6477B1C4D2C10438DB8A93656C20AAB4C0D27A5243",
+   "size": 147476
+  },
+  {
+   "path": "AOE1R\\sound\\Lake1.wav",
+   "sha": "EBA633263631CCFA84042B3FBCF9E576DBE92B60FD67C97A94F442FCB14D43D4",
+   "size": 214656
+  },
+  {
+   "path": "AOE1R\\sound\\Lost.mid",
+   "sha": "E831CF977C93ADC3BAD35C56B9FD93F708C95AF9CA058CDE9BAF116AE2563ADE",
+   "size": 6898
+  },
+  {
+   "path": "AOE1R\\sound\\Music1.mid",
+   "sha": "E9C6B35740F3FFFBC19655293AC3829174081F8E512207ACB9B24F4271B6553A",
+   "size": 24663
+  },
+  {
+   "path": "AOE1R\\sound\\Music2.mid",
+   "sha": "82FF13981CB544C07233F769505AA80814A5E0CFF44D66FFFA56AD72357B55F7",
+   "size": 23363
+  },
+  {
+   "path": "AOE1R\\sound\\Music3.mid",
+   "sha": "8ADB61329EF0F9DBA632570F2B9BBF98CF545421A1EAB50DFA378AE712391002",
+   "size": 19660
+  },
+  {
+   "path": "AOE1R\\sound\\Music4.mid",
+   "sha": "F5161830CAA26A1C769F2047DBC1E49CBF9BFFAA0D09829C758749EA2E71AB97",
+   "size": 13233
+  },
+  {
+   "path": "AOE1R\\sound\\Music5.mid",
+   "sha": "07939974E166D3CD416B179014A8A1A875361DF43F69138541057A5507F97581",
+   "size": 19320
+  },
+  {
+   "path": "AOE1R\\sound\\Music6.mid",
+   "sha": "5D9836F65EF03F0DC9B12E7DC42D154922FED989A438290CEE826CF3EFFC54AE",
+   "size": 22333
+  },
+  {
+   "path": "AOE1R\\sound\\Music7.mid",
+   "sha": "6037C31AE435E2D2861DCF964EAB566E226687FF36A9C07EC3B7D542CBC57511",
+   "size": 9897
+  },
+  {
+   "path": "AOE1R\\sound\\Music8.mid",
+   "sha": "F2802E8767BC02C1A6EC5DC32C3B5E395CCCBF9C8389034DC7F6BE8F2BA7F373",
+   "size": 11741
+  },
+  {
+   "path": "AOE1R\\sound\\Music9.mid",
+   "sha": "8B7E9886B51965A02640D1984864C86D1088BA519C569D3896D2465165EB9CED",
+   "size": 7819
+  },
+  {
+   "path": "AOE1R\\sound\\ocean1.wav",
+   "sha": "570E206D3818D09EB0992FD6CBD0959F3CF90C758174B1FA9796C950B9FF0A2C",
+   "size": 129142
+  },
+  {
+   "path": "AOE1R\\sound\\ocean2.wav",
+   "sha": "C4BD1FA2DB580B3C93A265FAD127FCC2466C15C876F91FFA3B3F4361026184AA",
+   "size": 63352
+  },
+  {
+   "path": "AOE1R\\sound\\ocean3.WAV",
+   "sha": "5234F68D2BA04C283B42CBD7EA804B177B5E5DCDF2B132493B2F164FFA80BD78",
+   "size": 98400
+  },
+  {
+   "path": "AOE1R\\sound\\ocean4.WAV",
+   "sha": "9A6F0523889D4C398F2E6444C2A621F01F5EA58C6E5497FEC98B3BBFB8E69FCC",
+   "size": 168048
+  },
+  {
+   "path": "AOE1R\\sound\\ocean5.WAV",
+   "sha": "9A6F0523889D4C398F2E6444C2A621F01F5EA58C6E5497FEC98B3BBFB8E69FCC",
+   "size": 168048
+  },
+  {
+   "path": "AOE1R\\sound\\Open.mid",
+   "sha": "14EC5E0101B2D82B36EF4E8EFBD1FA2F37E0C588978F127ED59FC836F515A162",
+   "size": 8151
+  },
+  {
+   "path": "AOE1R\\sound\\stream2.wav",
+   "sha": "9AD1FF9D215B6C1E461AD7493803C0CCD8F717FE2A8AFC17E1BD860D7039D32E",
+   "size": 67472
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt001.wav",
+   "sha": "0DD378D6A7F94CDB782F2FDCAA21611C46EF549ECDEA5206EE57E16BA7CDD396",
+   "size": 19512
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt002.wav",
+   "sha": "9986F8F466CED178DC84D8423D494264AA5BE98BC4B0131AF400F54A39F0159D",
+   "size": 18808
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt003.wav",
+   "sha": "BA89041076F0F1AE533261AE7A1EC60254FC9BC71C66619E840E6CFFDE753C84",
+   "size": 30496
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt004.wav",
+   "sha": "68B08029EFCC962060078A8BDC41B5F0BD7D56E97147123D9CEC19B4A0198FFC",
+   "size": 66552
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt005.wav",
+   "sha": "865B6A659B22DFE1FE2B37C08AF66A1CDD5C4EDF3CEC54FD1E24D378ACA82593",
+   "size": 31600
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt006.wav",
+   "sha": "006103110268BEB17E1ED3E4E743A9E3EA38C8A43860DCAB549B484DE8DB7148",
+   "size": 39222
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt007.wav",
+   "sha": "A0A1B0F7BF136F781F5B0F75CDFC00F3911DDB966081491324ACF081ABB6CD8E",
+   "size": 36344
+  },
+  {
+   "path": "AOE1R\\sound\\TAUNT008.wav",
+   "sha": "2201DFE23984552CB48387541A5874F00B85C180F0756F17A06683C7B2A37669",
+   "size": 43198
+  },
+  {
+   "path": "AOE1R\\sound\\TAUNT009.wav",
+   "sha": "14004C251606FA9C4CA052EABB42A6DEF763DC7082F57A17A496B17483E3EFA3",
+   "size": 198110
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt010.wav",
+   "sha": "2296A6922295DADCBBF92681951118E5AC1FCE98FE89867DF77E9CB68E6E6FCC",
+   "size": 52690
+  },
+  {
+   "path": "AOE1R\\sound\\TAUNT011.wav",
+   "sha": "8B0C2E0D2D6F4921ED8EC8D1E04182BE640C0A667DFD2D87B389A23366A35D9E",
+   "size": 194086
+  },
+  {
+   "path": "AOE1R\\sound\\taunt012.wav",
+   "sha": "90571F0F8EF2E369C84662DBE55FF2CCEE63EDD5542B6140B52F17E36804100C",
+   "size": 41454
+  },
+  {
+   "path": "AOE1R\\sound\\taunt013.wav",
+   "sha": "57E75AF891541715F4DFFD431A6E3594F2F27CDCE6F952BDA2A5D41186BC24C4",
+   "size": 40056
+  },
+  {
+   "path": "AOE1R\\sound\\taunt014.wav",
+   "sha": "A016677FAF2573FC7447414854B7B5EB1FCDB7CC7817D1F805AE1F557E85DA2A",
+   "size": 70472
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt015.wav",
+   "sha": "9048AD10A9E087CE53A74ACD7DF5C292C534B4F10A2D76E2595731C5103C4EBB",
+   "size": 42026
+  },
+  {
+   "path": "AOE1R\\sound\\TAUNT016.wav",
+   "sha": "CF66D2BF088DF5AC171B212F8F9B22917B2F8D259671D5BDD3B36189C29163E9",
+   "size": 57312
+  },
+  {
+   "path": "AOE1R\\sound\\TAUNT017.wav",
+   "sha": "63BA5BF5C8E2B4FC4B58B801BF03BFACA40DB28B4AC64F62C7DD34A2384B03C9",
+   "size": 39264
+  },
+  {
+   "path": "AOE1R\\sound\\TAUNT018.wav",
+   "sha": "46D246931B8AFC3888C7C30C7102057262D17B3B528E2C999AEAAEB6915DBB27",
+   "size": 59024
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt019.wav",
+   "sha": "504A4783FFC5D7AB19FA2B253349A15F9F774EDF0D9E6A3F431B60BC544AD738",
+   "size": 78852
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt020.wav",
+   "sha": "E15841586BE20E0D1FACA6C8EEA06CFAF57B101DA61F438B495FF5981B7918A4",
+   "size": 74054
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt021.wav",
+   "sha": "5CBCAFFC5CF00A08924C1D4DB90AD56695A1CFBBCAAF3ED7B9B44EFCDF7468D2",
+   "size": 47026
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt022.wav",
+   "sha": "019B620914AAC71337E9700E72A908D1949ABBB88ADFF356319591DB242E96EE",
+   "size": 72762
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt023.wav",
+   "sha": "DBC09DAF70405942149B8BE3023AF52938C091525B1B2264D9A05B263EA7ECBF",
+   "size": 23992
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt024.wav",
+   "sha": "538B61DC26EB4F954ECA2459369B989E3FA5357522F932EF799672C83CD047D9",
+   "size": 45968
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt025.wav",
+   "sha": "EEF19623D7ABA076D26BFBAC8DEA4A3CB6B7D19CA90B97363AF05F4BFB54AB7C",
+   "size": 45446
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt026.wav",
+   "sha": "3C9C75B6AF91FAD0128F3F3C1F202ADCD94CF2114036B6972F8B3470416ED1E3",
+   "size": 66880
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt027.wav",
+   "sha": "B501B57F9C91796AA1564A52CCDB56F6EE2EFC6BF84DE39CB9BD5DFEED418B0F",
+   "size": 24496
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt028.wav",
+   "sha": "DEF27B3F761B918EEBE18D8D5A9DB57FAB45DE43093691DEA5E35613746C8103",
+   "size": 58730
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt029.wav",
+   "sha": "C77896FA75A774010A88873CB796797731D44305AD1FE46BF3567FCC50AF8764",
+   "size": 49984
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt030.wav",
+   "sha": "FE461FB6635E717F7718E97B021CDE01E9E14265FCA117C4DC0E175FC0F77221",
+   "size": 95408
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt031.wav",
+   "sha": "2BA96C10D514E31C52412AE9CB4B50530791F02BBD8775E9D4F2578C885BE7C3",
+   "size": 73400
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt032.wav",
+   "sha": "7548004F871FA5AD600B31317EB09D6214892B5258AC1CB7E2FA6DD4AFF2675C",
+   "size": 99074
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt033.wav",
+   "sha": "17A2606250CA1D2A848C29E837A136209CFC92A1A895786C5E9B7EBA5B7A018F",
+   "size": 67248
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt034.wav",
+   "sha": "B1F2F386BDB994ECCDE32325436D5DCABE01E17D81CC600EF1A836B80B051E7C",
+   "size": 498360
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt035.wav",
+   "sha": "E2814B360A8821DEDF880F0490904430F06476FB22FF267B4C7DA521F360512F",
+   "size": 49252
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt036.wav",
+   "sha": "502BD6B6E99120C1F77A40B8FBCF793FCA29463D94719AD30A2A765BB0C69EB1",
+   "size": 46408
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt037.wav",
+   "sha": "AB3A150E34D0AC0C3500EC1A88A070CD4CB8258C44DF0352D09D75839F7543B7",
+   "size": 53402
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt038.wav",
+   "sha": "685B28A2C740993BD376FF078BE233AF2C2DB023CD302CE8EC5F9BED85058C32",
+   "size": 48108
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt039.wav",
+   "sha": "FC5F47470EB356CAAC5B1152C1E0CCCB3BE1D8ECD76FBD45B6DF7F14F0F4DD72",
+   "size": 188816
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt040.wav",
+   "sha": "36141B793579845D1F58589833C4E2BB40D601F184511F02B75E43AE0A9409DC",
+   "size": 46080
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt041.wav",
+   "sha": "1CF38DB33C2BE2C1A5BBC9B25C74142163DD36F334BB3770EE953B105F0F2C9C",
+   "size": 51448
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt042.wav",
+   "sha": "4684586E1484B3135B5BD3D7B430748CD074ADD1C8B6784428E185FEF7E6FED6",
+   "size": 76778
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt043.wav",
+   "sha": "5717CC0C337254BBFC56A82796B3AEEB3409B996D03E1BB4CC7D200C56346D12",
+   "size": 58190
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt044.wav",
+   "sha": "57225BA17531627E15780B07180EF801E6FF311B2C4E04812ABBED79F7826C40",
+   "size": 61372
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt045.wav",
+   "sha": "3118C88934C9253313A449309A539FB0410CB5A0485FAE5E13DDD3AE799AFD0A",
+   "size": 59362
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt046.wav",
+   "sha": "F53B1EEF031A64797C78D414BB370298A8687BC2B98C57834182161D57374B3B",
+   "size": 60936
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt047.wav",
+   "sha": "C2772967A9C644795F7768E221DD3199284E308563870B932158E76E2DC77ED8",
+   "size": 37720
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt048.wav",
+   "sha": "E17632A316A7BAD4E477DB0126A6AEF95443336FC01E315827141A945936884D",
+   "size": 28746
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt049.wav",
+   "sha": "8D4AEE8E62B5756BBACECC23DDE04EEF86FB649140676556DE836357F6D9E8D7",
+   "size": 32518
+  },
+  {
+   "path": "AOE1R\\sound\\Taunt050.wav",
+   "sha": "12CAD0D7CA94CE0907EAE428C83F0EAA823253311E35D9BE5043B2EE38DB9BAE",
+   "size": 61034
+  },
+  {
+   "path": "AOE1R\\sound\\wind1.WAV",
+   "sha": "769F1059A254607C2A358343BF6740D33F17F190987C02F877ABA03CE518C62C",
+   "size": 55818
+  },
+  {
+   "path": "AOE1R\\sound\\wind2.wav",
+   "sha": "AACD9A3408F511DBC549727FF548D7E8FF28AF5BE6EFEE7F2CD91C742A974BFC",
+   "size": 29688
+  },
+  {
+   "path": "AOE1R\\sound\\Won.mid",
+   "sha": "7B655DDBD630B16637CADE42818DBBB9B381D13FC37AFA2634D5274077D7292C",
+   "size": 2168
+  },
+  {
+   "path": "AOE1R\\sound\\xlost.mid",
+   "sha": "856E1F0075F528CC127EAD4A6E79646D6E61D1EEE49E15D43A1C266529ECA0AC",
+   "size": 6801
+  },
+  {
+   "path": "AOE1R\\WEData\\TCF.CFG",
+   "sha": "252AD9D32FA7B5B7FE3A67C836DFE881DC0ABF2AE8B105C17DE4CE279077C60A",
+   "size": 47
+  },
+  {
+   "path": "AOE1R\\WEData\\9x\\dplayx.dll",
+   "sha": "9738D36A78E88CBD7E57C693638A2A086339194A93425C4E56B9F705D25745FB",
+   "size": 225280
+  },
+  {
+   "path": "AOE1R\\WEData\\nt\\dplayx.dll",
+   "sha": "CDD78EBF85F11B7668587BE4B8CF47FFA78F83033E65273A0B6B95B65B69025E",
+   "size": 213504
+  },
+  {
+   "path": "AOEFULL\\CD.exe",
+   "sha": "4F13A966B913743E0153558D90AFEF41DE075A7EBCABC227CC744BC097A4FBA8",
+   "size": 32768
+  },
+  {
+   "path": "AOEFULL\\ddraw.dll",
+   "sha": "2DC6082DF65EF7034777918986725F6BD649AE1D844DBD63CDA94DF3E080056B",
+   "size": 143360
+  },
+  {
+   "path": "AOEFULL\\Dplay60a.exe",
+   "sha": "35C96410D4D985CB09563F4A1319877BFF8FB7EAA71C5D1C9ADAF428B73AEBCC",
+   "size": 255744
+  },
+  {
+   "path": "AOEFULL\\dplayx.dll",
+   "sha": "CDD78EBF85F11B7668587BE4B8CF47FFA78F83033E65273A0B6B95B65B69025E",
+   "size": 213504
+  },
+  {
+   "path": "AOEFULL\\dpwsockx.dll",
+   "sha": "E9C8CC9C2B4284836FBF611A17461064C8D88B7F8DA4D25D54EDCD182BBB0BB3",
+   "size": 168960
+  },
+  {
+   "path": "AOEFULL\\ego.bin",
+   "sha": "19043E8EB023B0B328498639A15A61021FA86EA8342C910A280C0D5C4A9B7FBF",
+   "size": 459172
+  },
+  {
+   "path": "AOEFULL\\EGOPlay.dll",
+   "sha": "36835536AD4B099DE697F2158D6BE3CDA38ABA60AC9ED6F39F0FA1625E19B1EA",
+   "size": 204800
+  },
+  {
+   "path": "AOEFULL\\EGOPlay.ini",
+   "sha": "A1F8FBA552B4F7479FBB6B51A7922A4F3EB3DC4DE44D12D13C51311309D3989A",
+   "size": 1797
+  },
+  {
+   "path": "AOEFULL\\egoplay.log",
+   "sha": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+   "size": 0
+  },
+  {
+   "path": "AOEFULL\\egoplay_play.exe",
+   "sha": "893D448D64AA3E6248CA320668CFF6A9BAC200B14BED841FA019E9E6AD8C35BD",
+   "size": 1172008
+  },
+  {
+   "path": "AOEFULL\\egoplay_replay.dll",
+   "sha": "EFC4991B5A3CF6873F64122D81E4E4D16F470EB23D1A198257BE3EFAFB29B780",
+   "size": 1260584
+  },
+  {
+   "path": "AOEFULL\\egoplay_replay.exe",
+   "sha": "8E685E1790F5CC4A682AC6677CB81E23A3C83867B885254FBEB508A5FD72717B",
+   "size": 392232
+  },
+  {
+   "path": "AOEFULL\\ego_gpu.dll",
+   "sha": "56D9DFA985AE6AC6D369F4AF2DC8DADA9F6F90DDE2C936D7A1840DCB78E33BB3",
+   "size": 444416
+  },
+  {
+   "path": "AOEFULL\\Empiresx.exe",
+   "sha": "30737F249C9020CAEE7DDE8C22B8DEA6CC60F6DB75CDD5207F4B43A8106C4FD0",
+   "size": 1592832
+  },
+  {
+   "path": "AOEFULL\\Empiresxhd.exe",
+   "sha": "E6E49A4D343587C7E8FF803746161349583E66E3FCEB950E007B40E40E81A91B",
+   "size": 1592832
+  },
+  {
+   "path": "AOEFULL\\EmpiresxhdM.exe",
+   "sha": "9E2EBCC09A702F0A4FC018A4FEA20EDDFFBE7C16D4F36CC6835A543BF29049EB",
+   "size": 1592832
+  },
+  {
+   "path": "AOEFULL\\Empiresxhdr.exe",
+   "sha": "CBD30031B32E81DA458914171C5226A87522E7B5797937EF3DB61A2D0523D07C",
+   "size": 1592832
+  },
+  {
+   "path": "AOEFULL\\EmpiresxhdrM.exe",
+   "sha": "831D1FC56A57F7D3CF3342181F46FC786638273F40086757CC7FAE159E27EF98",
+   "size": 1592832
+  },
+  {
+   "path": "AOEFULL\\EmpiresxM.exe",
+   "sha": "9199224BD2D20407441C5428BE61AB01162B2E076281F64885C0E210DF8BF50F",
+   "size": 1592832
+  },
+  {
+   "path": "AOEFULL\\Empiresxr.exe",
+   "sha": "65A12C62A33C654E448A6473FA2F174CD9B8FCCA495C61A4E8887996926F3EE6",
+   "size": 1592832
+  },
+  {
+   "path": "AOEFULL\\EmpiresxrM.exe",
+   "sha": "DA243744577AB83CA5FC3300EE648EED5F7E8AE085E4DF7690ABB3329D831293",
+   "size": 1592832
+  },
+  {
+   "path": "AOEFULL\\exwe.dll",
+   "sha": "BA3F2B0E37DCF5BB6B50474BC3D47C27249630D8AD741705BAA35BBC65CFC5D2",
+   "size": 172032
+  },
+  {
+   "path": "AOEFULL\\language.dll",
+   "sha": "6DAA9812A6C8288C925BD62C4401FEE8C7490D4596579FABD9069960BE3999F3",
+   "size": 195584
+  },
+  {
+   "path": "AOEFULL\\languageh.dll",
+   "sha": "72781CE4A40A035671476419CD827DF5A5A08CED0D4208D01BCD154D86A48640",
+   "size": 22528
+  },
+  {
+   "path": "AOEFULL\\languagex.dll",
+   "sha": "DBA7FB12B1AEACA820F8D6071C0C5E760CFEC7D664B4D5AA372EFA46670CA144",
+   "size": 22528
+  },
+  {
+   "path": "AOEFULL\\Service.dll",
+   "sha": "EC911BBC97CB437B9659AF0871E081493D5802C60FCE8FB6FCB1B9717A4D339E",
+   "size": 1739776
+  },
+  {
+   "path": "AOEFULL\\Setupreg.exe",
+   "sha": "9E87F06DB2B7A39E1CC230EED771CC090F3A299F8CFB770E3C1508829B0AB710",
+   "size": 31232
+  },
+  {
+   "path": "AOEFULL\\startdplay.bat",
+   "sha": "D3E1555A21E67B8EE81C2DA7B5FDBD8492C068B5CB27DCF79A0906F9F3701B5B",
+   "size": 64
+  },
+  {
+   "path": "AOEFULL\\campaign\\Armies at War a Combat Showcase.cpn",
+   "sha": "8747465EA51742D01DF3FEEC5ECE918BFEE9F53CEB666A6D16DFBF83A36197B4",
+   "size": 27848
+  },
+  {
+   "path": "AOEFULL\\campaign\\Ascent of Egypt Learning Campaign.cpn",
+   "sha": "EC2074DE0003468E78737033B10AE187C1E0690BFD52E61A167AB2705A421A2B",
+   "size": 1315075
+  },
+  {
+   "path": "AOEFULL\\campaign\\First Punic War.cpx",
+   "sha": "8D65CD16248320988090FBF16BD31CB2DFDE46DD80A1BBF93191CACE82F0FAD2",
+   "size": 448410
+  },
+  {
+   "path": "AOEFULL\\campaign\\Glory of Greece.cpn",
+   "sha": "7D0E3BF7399C2E3938157DE19F9CC650D364E91DA1F816ED27E7013904590952",
+   "size": 987900
+  },
+  {
+   "path": "AOEFULL\\campaign\\Reign of the Hittites.cpn",
+   "sha": "9AC79247CB736F9A0AFC389516AA17340EB94C52A8D2D360F45F8229A48A666F",
+   "size": 583434
+  },
+  {
+   "path": "AOEFULL\\campaign\\Rise of Rome 2 Ave Caesar.cpx",
+   "sha": "6C3C279993218E5327C0404D861584E914E53A8518FC4F715D6700639627684A",
+   "size": 604455
+  },
+  {
+   "path": "AOEFULL\\campaign\\Rise of Rome 3 Pax Romana.cpx",
+   "sha": "CEB8810295D1B4202414567E82E1608068F141400560CC6BB2C90B89DB8543EE",
+   "size": 733906
+  },
+  {
+   "path": "AOEFULL\\campaign\\Rise of Rome Enemies of Rome.cpx",
+   "sha": "89E52691CFF059360FC91B3F312CF5F2FD8218EB82CDE9F7951F35354A66E0EA",
+   "size": 700246
+  },
+  {
+   "path": "AOEFULL\\campaign\\Rise of Rome.cpx",
+   "sha": "664C0F572957A7328F08D9097977689C09905452305D8773BB4C498CD510B60E",
+   "size": 1062706
+  },
+  {
+   "path": "AOEFULL\\campaign\\Voices of Babylon.cpn",
+   "sha": "79452E1D6728E720AE3AF054E3E7C039396B056B73932AABF753181072ED7970",
+   "size": 895236
+  },
+  {
+   "path": "AOEFULL\\campaign\\Yamato Empire of the Rising Sun.cpn",
+   "sha": "D0C5C7750A1837B58DE6ADFCCBC70E78E32DE9873DF091A0F20863AEB5E55510",
+   "size": 941763
+  },
+  {
+   "path": "AOEFULL\\data\\blkedge.dat",
+   "sha": "CDE00D8394DB8038B2BEA584CDEE0A9BAA3BC8C6237157C0B2609E559AAAFAAE",
+   "size": 56631
+  },
+  {
+   "path": "AOEFULL\\data\\closedpw.exe",
+   "sha": "590E854EDCC519E096C5B98A925F8FC28BD5F09028AC660043017E279EF0B63E",
+   "size": 29184
+  },
+  {
+   "path": "AOEFULL\\data\\coprgtl.ttf",
+   "sha": "607520E814EBD77845CFB7824D0AFD47FFFF9EA4F335C8F2DB356D3C6396A99D",
+   "size": 62716
+  },
+  {
+   "path": "AOEFULL\\data\\dplay60a.exe",
+   "sha": "35C96410D4D985CB09563F4A1319877BFF8FB7EAA71C5D1C9ADAF428B73AEBCC",
+   "size": 255744
+  },
+  {
+   "path": "AOEFULL\\data\\dplayx.dll",
+   "sha": "9738D36A78E88CBD7E57C693638A2A086339194A93425C4E56B9F705D25745FB",
+   "size": 225280
+  },
+  {
+   "path": "AOEFULL\\data\\dsound.dll",
+   "sha": "11FDB7FAE1B407A081003308BDAAAC6BBB5F50BA9B0F852DE8322A1B1C7CE8A5",
+   "size": 381952
+  },
+  {
+   "path": "AOEFULL\\data\\ex_tcf.cfg",
+   "sha": "640B76E5334A2425FE654728E7A8B4C43704B8051DE249354510051BA9002096",
+   "size": 47
+  },
+  {
+   "path": "AOEFULL\\data\\graphic.drs",
+   "sha": "0DD00789C883C0E82DF53FF35DEE5DC97A3DC2AD4EA7562C40EF328E0A2EF69D",
+   "size": 22604839
+  },
+  {
+   "path": "AOEFULL\\data\\hexalter.exe",
+   "sha": "AC57AFB81E41A14998E0A50B57302EA15581C8F0CF117248FBFB40C5049EA9E4",
+   "size": 10752
+  },
+  {
+   "path": "AOEFULL\\data\\inter1.drs",
+   "sha": "325275DB6B356A9A932D22D79E316BEBE7D992462C9584E6B0481CD9382C5F31",
+   "size": 22594479
+  },
+  {
+   "path": "AOEFULL\\data\\inter2.drs",
+   "sha": "26F47F124F90CB1D44E983F111D15774E67E1D69CE38A80073C3A8DAFC4781A5",
+   "size": 12478064
+  },
+  {
+   "path": "AOEFULL\\data\\inter2k.drs",
+   "sha": "7102B9DE9A9B9445F6CAC84EFBB7848AE54319C8F0728E1C7CEB0DC1C5A269AE",
+   "size": 30464723
+  },
+  {
+   "path": "AOEFULL\\data\\interfac.drs",
+   "sha": "C1D39DC6A78D6BED4F0137944C6F225741F08193C26BE92AEE50258D98A8E88C",
+   "size": 48213641
+  },
+  {
+   "path": "AOEFULL\\data\\shadow.col",
+   "sha": "FF5A5E1F5C7036765CA3DE5E08782EF2733B5D60DCD3FF0CB0DC90C191B95C80",
+   "size": 1192
+  },
+  {
+   "path": "AOEFULL\\data\\sound.drs",
+   "sha": "F5334A336B12AB2B89BAAABDCB7264306678D2CD33981659AF7B5F321E712B30",
+   "size": 8566017
+  },
+  {
+   "path": "AOEFULL\\data\\tileedge.dat",
+   "sha": "EF5F5C1E7EC6E13E9391734B65F93DA642D686DE6303C9BBE4704522E6E62B92",
+   "size": 142702
+  },
+  {
+   "path": "AOEFULL\\data\\Trireme Bronze.ai",
+   "sha": "538F9EB9329AC8E40420994D497DE232ADF95033C885FC84FBF67D104DCBA90C",
+   "size": 4388
+  },
+  {
+   "path": "AOEFULL\\data\\Trireme Iron.ai",
+   "sha": "BA8BE0409DC948CC51E0BA465BD52E0A9488AE8D7944D12BB646D73BB4349F75",
+   "size": 4591
+  },
+  {
+   "path": "AOEFULL\\data\\vnarial.ttf",
+   "sha": "88A1E9FEEF2361EEAABADCD3028229F24439128FC4D6EC8066D26A9013FC1B39",
+   "size": 47992
+  },
+  {
+   "path": "AOEFULL\\data\\vnarialb.ttf",
+   "sha": "BA844A66C7EF051580A0D66139E295DEF672E630E68664B9BB4977978D3DC411",
+   "size": 46728
+  },
+  {
+   "path": "AOEFULL\\data\\vncoprgt.ttf",
+   "sha": "BFD50F4921E86F8E9A3608BBEB0C2224AD1F2D37C6D54AD8C1C5B7178DE95411",
+   "size": 77256
+  },
+  {
+   "path": "AOEFULL\\data\\wndmode.dll",
+   "sha": "A3A4CA76A515801087D92AD9FC6C988BC0258691BF8F224C6AB82B941ADFA1B0",
+   "size": 778752
+  },
+  {
+   "path": "AOEFULL\\data\\wndmode.ini",
+   "sha": "935DF020E0F5E07BC522AE6EE1308D723CC14E654D7F1494DDC13E29C468EE53",
+   "size": 559
+  },
+  {
+   "path": "AOEFULL\\data\\htm\\colorschememapping.xml",
+   "sha": "65F3CDBC4390C81B94FA960B7362917443FC1E6A51E3F81E4CB4C4DFA09DA4BE",
+   "size": 314
+  },
+  {
+   "path": "AOEFULL\\data\\htm\\filelist.xml",
+   "sha": "80314164932DC61B6899BD15E82FDD2339827F4A0B0786AB108F823D2860A539",
+   "size": 338
+  },
+  {
+   "path": "AOEFULL\\data\\htm\\themedata.thmx",
+   "sha": "65A1E83A2C052E128FA1E4BC2D0365B8BB2533945C14A10AE532AEC371134A3D",
+   "size": 3339
+  },
+  {
+   "path": "AOEFULL\\data2\\Aggressive 3 Attackers.per",
+   "sha": "00008069DBF294DB224CB6D13995E071DA3E818967632B8E7EC8C1B3612F0ECD",
+   "size": 5395
+  },
+  {
+   "path": "AOEFULL\\data2\\Aggressive No Defend.per",
+   "sha": "A0EBF523C4906B0BAB5A2863ADCD973A9EFA7F49DFF0146444012F6981107A7D",
+   "size": 5395
+  },
+  {
+   "path": "AOEFULL\\data2\\Aggressive.per",
+   "sha": "8C8A07462A85039F7C5559A101984D788E3DEBC70E3635FC6CE8C65FFD7ACDD6",
+   "size": 5395
+  },
+  {
+   "path": "AOEFULL\\data2\\aoe.ply",
+   "sha": "8E6EA60F84477C29FDF6D440630B7C0B216B4FE40B94E4EDF0B304109CD234EC",
+   "size": 4189
+  },
+  {
+   "path": "AOEFULL\\data2\\Archers Bronze.ai",
+   "sha": "5E35AE76700833F986360A9683904A1A721D246B1CEA4A88E945127318AE0ACC",
+   "size": 3558
+  },
+  {
+   "path": "AOEFULL\\data2\\Archers Iron.ai",
+   "sha": "BDC2788CF0887510CBB7F5A44CE32274C6038055CAC61EA6F46B2E5ACE72FFD2",
+   "size": 3491
+  },
+  {
+   "path": "AOEFULL\\data2\\Assyria Archer Bronze.ai",
+   "sha": "7706A826FFE874D3501809DD89CCC922F6F71D4D4C6C6D04FF077B60D1C1AE99",
+   "size": 3460
+  },
+  {
+   "path": "AOEFULL\\data2\\Assyria Archer Iron.ai",
+   "sha": "A95C241605D6792FABA75F4592A72A0799D8674DC5DA264974D20EA0B458CEF3",
+   "size": 4131
+  },
+  {
+   "path": "AOEFULL\\data2\\Assyria Ballista.ai",
+   "sha": "14F2A5246309AD0EC3AD3DA642DE2D946A006A8D38BC22B2FF370AB9009441A1",
+   "size": 3950
+  },
+  {
+   "path": "AOEFULL\\data2\\Assyria Bowmen.ai",
+   "sha": "2CB7875A3B211D7D305B9686262158177CFEE2750A581ED2A4D8E79E46014B4C",
+   "size": 3943
+  },
+  {
+   "path": "AOEFULL\\data2\\Assyria Bronze Water.ai",
+   "sha": "CAD3491ACFC288E92F2A8459FF8B273A7B3BDF1782916A7C723A87F27CDBECEF",
+   "size": 4342
+  },
+  {
+   "path": "AOEFULL\\data2\\Assyria Infantry Bronze.ai",
+   "sha": "57A22629F00EB15CF4118A7411CAB1E9556766D337BB17191297A4E5D68D2472",
+   "size": 4591
+  },
+  {
+   "path": "AOEFULL\\data2\\Assyria Iron Water.ai",
+   "sha": "6D7E20F11695EA8BDBAB5927DBEDE1F56FDC64FDB036E423C2A3C6528952FB0F",
+   "size": 3874
+  },
+  {
+   "path": "AOEFULL\\data2\\Babylon Scouts.ai",
+   "sha": "16731D1E09FDA7EA92F1C34F621A3041EBF8BC8F5024EAA46A63D783160C004D",
+   "size": 4490
+  },
+  {
+   "path": "AOEFULL\\data2\\Babylon Swordsmen.ai",
+   "sha": "658EE9BD852BA2392857EF52C9BEC91CEF97B5AF8BDA06C676D2423228EB001F",
+   "size": 4243
+  },
+  {
+   "path": "AOEFULL\\data2\\Babylon Water.ai",
+   "sha": "9D2C37773045D4974F72336777EC2FA479C37A6F01730B3FEDD8C89FA9ED4929",
+   "size": 4937
+  },
+  {
+   "path": "AOEFULL\\data2\\Carthage Bronze Water.ai",
+   "sha": "2DAC5645481BA64EA54BE7DADFB2833AC3ED5346EE15BC902026D0F57632B2CF",
+   "size": 4022
+  },
+  {
+   "path": "AOEFULL\\data2\\Carthage Iron Water.ai",
+   "sha": "5725735E1EAF10D8ADAE1B1FF465873E6E6E7B9E4968389AB3C88C1C83C72A90",
+   "size": 4025
+  },
+  {
+   "path": "AOEFULL\\data2\\Carthage Phalanx.ai",
+   "sha": "DD96C6C57A7B3B7E6D75635222F780FE85B95C01C933DD6826BB9585A83EDA5C",
+   "size": 3579
+  },
+  {
+   "path": "AOEFULL\\data2\\Carthage War Elephant.ai",
+   "sha": "7B8A776F1E8336505DE7E8149C09D84FD8F6BAEE1FD558F24A7AE7A80A22D352",
+   "size": 3550
+  },
+  {
+   "path": "AOEFULL\\data2\\Cav Archer Iron.ai",
+   "sha": "0D5ACF54E864A6816176C844B840252DE93E2DE25B14F9674F67973F9468CFFE",
+   "size": 2808
+  },
+  {
+   "path": "AOEFULL\\data2\\Cavalry Bronze.ai",
+   "sha": "82F28D1B97C7927C73F572B632350D96E8BBFCB1C73FCFE2F67AB117A3C88813",
+   "size": 2923
+  },
+  {
+   "path": "AOEFULL\\data2\\Cavalry Iron.ai",
+   "sha": "94DADB32C0890EC54E384D89748729177DCCD30069BF39C27AFB5D7108382402",
+   "size": 2935
+  },
+  {
+   "path": "AOEFULL\\data2\\Choson Axemen.ai",
+   "sha": "FA89D685694980ED5942EDF49805F28600B434C30775070260B5F8D4E2E896B3",
+   "size": 4579
+  },
+  {
+   "path": "AOEFULL\\data2\\Choson Bronze Water.ai",
+   "sha": "AEF44CE939C023958B78A95CAF21C269107100E3A66AB067DC0F97D4609D25B1",
+   "size": 4630
+  },
+  {
+   "path": "AOEFULL\\data2\\Choson Iron Water.ai",
+   "sha": "AEB5D7A8E49470283409D7F105709ACA28CF5F90C98A452B55DA09BA2347F6AE",
+   "size": 5009
+  },
+  {
+   "path": "AOEFULL\\data2\\Choson Priests.ai",
+   "sha": "704DA8E12D620B8D249650FB56B59F50F217DBE8B9875E75AD1B7FECF459A3B9",
+   "size": 4404
+  },
+  {
+   "path": "AOEFULL\\data2\\Choson Swordsmen.ai",
+   "sha": "ED84D068C8DF05F6FFE93C30B6580F6112403A6945EE2511CC7696ED310278D6",
+   "size": 4310
+  },
+  {
+   "path": "AOEFULL\\data2\\Choson.ai",
+   "sha": "0AE34F212AC760139D82D2A58445EA82E7F3698986EF72EFB734E836BDFCF67D",
+   "size": 238833
+  },
+  {
+   "path": "AOEFULL\\data2\\Choson.aio",
+   "sha": "E928A586DE7A8A7DBD7E34119F4D5B052E18BC2D2E9494B394F6726E52D690FD",
+   "size": 239400
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Assyria Water.ai",
+   "sha": "68C6977CA700C419EFEA18E79776EC9DC014D1D9B45EF3F77E0E31DB7362DCA0",
+   "size": 4079
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Assyria.ai",
+   "sha": "A9DAE6990CC2EFA52F023F0048032F2C3F1C12003532EA0E7FD9CB4ABB5BBA5F",
+   "size": 4140
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Babylon Water.ai",
+   "sha": "806483D423B2164B717357BA8E07159DD0AD8EC636F0A75F8E1EBE6E45C0509D",
+   "size": 4705
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Babylon.ai",
+   "sha": "D4709C0A69BAF9E265B0803CFB3F9D3AC5038C71047032295DA29D80E070D657",
+   "size": 4440
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Carthage Water.ai",
+   "sha": "2AC91CD02F852318C2F8762CABAB518FF911CBCC9EBBCCD4A07CEA42C2A84ED4",
+   "size": 3524
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Carthage.ai",
+   "sha": "EDFBE0EAAAB0CC86EB0703F17A1B92BF03656D494325998CA7E817425433261D",
+   "size": 3275
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Choson Water.ai",
+   "sha": "B78751955B98A7A08636833F0E5357DDEB9C37C784DED5004415FC4C6D57DE70",
+   "size": 4582
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Choson.ai",
+   "sha": "5C7C634C0F971AA114467431C39F0C201B41AF6371A32EDEA3C12F1A123EFC30",
+   "size": 4460
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Egypt Water.ai",
+   "sha": "9FF267341058FD4225AC7A7D7323AC2171A59621A3EE24BEBA420846C1A25401",
+   "size": 5329
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Egypt.ai",
+   "sha": "9D9BC1C5E6AEAB9E07F42DE658486D61F310B60C3CA592F908928B1886F694AB",
+   "size": 4623
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Greek Water.ai",
+   "sha": "004AD76E6561EC3C47027DCF7FC50A273545CAB14A54A93081A86306A6BBA09E",
+   "size": 4820
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Greek.ai",
+   "sha": "0EBD01C8E63806BE20B2C457CD38AE4671926AAF4DD09659224B315A5E5618B0",
+   "size": 3979
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Hittite Water.ai",
+   "sha": "9EFFF1AA8BFB5B88825D0439B767DB82DAE00508C98397BDC09062424EF92EC9",
+   "size": 3621
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Hittite.ai",
+   "sha": "DB88AD1EE895A87A717C987C06FFEEE5DDAC6BF68D0E8F920702D50727B1769C",
+   "size": 3240
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Macedon Water.ai",
+   "sha": "310E725348EC22F84899DE19BEB3084536BF882134B1215DC891E47E0A506517",
+   "size": 4422
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Macedon.ai",
+   "sha": "5475608052EDDBECF2705CC8561A09149E8A7B1A6E50C1911076F9136BAFF071",
+   "size": 3626
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Minoa Water.ai",
+   "sha": "D9E326ECC8954814D072B800ABDB40895CBFD115FD9C330694DDADA3889A6A41",
+   "size": 3551
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Minoa.ai",
+   "sha": "814B43D1399A3757E0181D64C9BDB95D9474E3A9F9DEA1DFECABD397285E1F6D",
+   "size": 3467
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Palmyra Water.ai",
+   "sha": "5274F2B978815B61DF9FC1D6331852FB93962C030213F4BE0558BC5C71A7F13D",
+   "size": 4288
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Palmyra.ai",
+   "sha": "796E03BDA3C8BE7CF83DD0DF5A6ECD9D849907AAAA08A559F30A48783DB65823",
+   "size": 3493
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Persia Water.ai",
+   "sha": "5443F6F64EA2F0CF0991F08D214EF18DB8CAD63688EF49935EB04C86C06D438C",
+   "size": 4758
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Persia.ai",
+   "sha": "3DE31797EE1D149EE02C993D60E5734528012275D5534E1B879C382FD282E4C6",
+   "size": 4271
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Phoenicia Water.ai",
+   "sha": "836FC7CAA94B947CCEBB3E98A54AF2BD963A0D9070BD9AB48E86439CFB5D3E00",
+   "size": 4445
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Phoenicia.ai",
+   "sha": "7E7F9D7B1F80281106A191101A07615C992936B74E2081DE513A39BCDC4E55F0",
+   "size": 4028
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Rome Water.ai",
+   "sha": "73E77267E5C474CEC9296C4495C8F7161BA0E5F37AE29801775C492E4638998F",
+   "size": 4796
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Rome.ai",
+   "sha": "A4632AB90F82414E25ADB0C2CFF2E169811300CF9D5C8F44D089A410D968E8AC",
+   "size": 4266
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Shang Water.ai",
+   "sha": "F1DACF9B052EAEA2D9E6EAE225DCAF71059250595F50089E27D5C75E7CD81430",
+   "size": 4441
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Shang.ai",
+   "sha": "EF188FEAFC7A075A6EA662DA32FD8F33679F88F94CE35473B88085430A81DD79",
+   "size": 4120
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Sumeria Water.ai",
+   "sha": "C3F5B0E143D93E1491F23EC884D4D464474EBB6E7C6EBE10795C278933DE58EF",
+   "size": 4144
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Sumeria.ai",
+   "sha": "3FDD3820EA728BB6498F1D8E6ECAA6AC76A81110A9B65F88A021B81A39D9A9F7",
+   "size": 3409
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Yamato Water.ai",
+   "sha": "47711261E00AAE5B1BABE81A3AEB9A960D45689C9AAE8EBC975B38BA4826260E",
+   "size": 5084
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match Yamato.ai",
+   "sha": "5EB65395BB430030211797A739DEF3A1C59C3B89C49B96FED99D03E5594A345F",
+   "size": 3640
+  },
+  {
+   "path": "AOEFULL\\data2\\Death Match.per",
+   "sha": "B8DEB61FD007C7F59E83774A2DC28F947A8556D01CBE54BC10350A928575F3DE",
+   "size": 6236
+  },
+  {
+   "path": "AOEFULL\\data2\\Default.ai",
+   "sha": "DDEDC6350F8790C5C2D2D32514582FDE58756D0781F2221ADC6676AAC53BEA1E",
+   "size": 15711
+  },
+  {
+   "path": "AOEFULL\\data2\\Default.cty",
+   "sha": "B0443C9E31CEDD5CACB24DF7A31644AEB52B02928A2B59EAF9085F788B4EEDDF",
+   "size": 11000
+  },
+  {
+   "path": "AOEFULL\\data2\\Default.per",
+   "sha": "C222FEC861178166EC09570CC65EB819F9C4354FF23D7177FE07014D03623267",
+   "size": 5396
+  },
+  {
+   "path": "AOEFULL\\data2\\Defensive.per",
+   "sha": "352B241C5A3EE57B48A8D7AC807A5D6515CC3E906FC06D2FFFA46EB1D6805E4B",
+   "size": 5396
+  },
+  {
+   "path": "AOEFULL\\data2\\Egypt Archers Bronze.ai",
+   "sha": "D2DED309B786621EDEE322F0FABA1A8A37F13FEEB680C3B40688C7D7EF15DC4B",
+   "size": 3333
+  },
+  {
+   "path": "AOEFULL\\data2\\Egypt Archers Iron.ai",
+   "sha": "246E82E70AEC3A23A6DBC2325E291F639AC69EAD0189C2C6064DC3D05422727F",
+   "size": 4347
+  },
+  {
+   "path": "AOEFULL\\data2\\Egypt Chariot Archer.ai",
+   "sha": "9887D89BDFAAC3ACD27977259804E7207378DA5A3785D4DAAE84400504DF7D9C",
+   "size": 4434
+  },
+  {
+   "path": "AOEFULL\\data2\\Egypt Chariots.ai",
+   "sha": "C94D4AB77961885B25DF7A4BB65F4578457A900E56563AC9F1383AF71452E78A",
+   "size": 3966
+  },
+  {
+   "path": "AOEFULL\\data2\\Egypt War Elephants.ai",
+   "sha": "AD8A5CC170D07FB31AFBA62C274F6CA34E140069D149A46AF1D3C65E164A283F",
+   "size": 3743
+  },
+  {
+   "path": "AOEFULL\\data2\\Egypt Water.ai",
+   "sha": "DADAAFE2CBEDEDFE46CBDF79016036A1EBA81BC9E4C409025E3B91DE9706C7BD",
+   "size": 4249
+  },
+  {
+   "path": "AOEFULL\\data2\\Elephant Archer Iron.ai",
+   "sha": "4E3CFDF81FE7E51ABD892A407624D7868AD8CE2BD5BAA872CA8FBB400856E291",
+   "size": 3348
+  },
+  {
+   "path": "AOEFULL\\data2\\graphic.drs",
+   "sha": "7AD5228765ADE21F7703EFBB3ED5D97080A06D6D38CBF1950B6D66ADF3F22246",
+   "size": 64
+  },
+  {
+   "path": "AOEFULL\\data2\\Greek Bronze Water.ai",
+   "sha": "43A5506F7D12E5F3D74685A9CDD5C51427B110D63BACCE6EF679DBAA50E9013B",
+   "size": 3927
+  },
+  {
+   "path": "AOEFULL\\data2\\Greek Iron Water.ai",
+   "sha": "A490F5CB61021379226DC674F6BA249CEDCB774D8703FA7912B5BF6ED490CCDD",
+   "size": 4093
+  },
+  {
+   "path": "AOEFULL\\data2\\Greek Phalanx.ai",
+   "sha": "57E7CA024FBD0B1213CE06CB4D37F6163F43AE0B3C2D2C84598A9BC9CEB68968",
+   "size": 3556
+  },
+  {
+   "path": "AOEFULL\\data2\\Greek Priests.ai",
+   "sha": "E26A6FF68598573AF71D42520A7FE7FBA17DA162C7AD3024B8119967DD53C4F6",
+   "size": 3930
+  },
+  {
+   "path": "AOEFULL\\data2\\Greek Siege.ai",
+   "sha": "19A5A98B4957AF3D1A68C8782978AEF5EA598165BEA654669AC000FE95FB7686",
+   "size": 4630
+  },
+  {
+   "path": "AOEFULL\\data2\\Hittite Bowmen.ai",
+   "sha": "A761A98788FEB76795BAD84FBA1C0CF91891878574D0D4AFB174B6F02B453519",
+   "size": 3663
+  },
+  {
+   "path": "AOEFULL\\data2\\Hittite Elephant.ai",
+   "sha": "CD1D3C690B08AAC1A0B959664EDE1115B8B06A8A6AE8A36F0B677CCA826F7C29",
+   "size": 3444
+  },
+  {
+   "path": "AOEFULL\\data2\\Hittite Horse Archers.ai",
+   "sha": "651EF060251CD10EE58F3B49A9999AC024D7FB6D7306CF56381E76D7F5892C10",
+   "size": 3313
+  },
+  {
+   "path": "AOEFULL\\data2\\Hittite Water.ai",
+   "sha": "69B5FD911FB686B1199633B7830B2134CECA80443A742CE3D1191C39AC3BB976",
+   "size": 3706
+  },
+  {
+   "path": "AOEFULL\\data2\\Immortal Assyria.ai",
+   "sha": "30AB0CC86FB4AC4805B1F3D5FFB66536AF1034C107085EBEF341FCCAEC7B36AF",
+   "size": 3237
+  },
+  {
+   "path": "AOEFULL\\data2\\Immortal Egypt.ai",
+   "sha": "B620006BC4408543C4EF83AAA63508F67C4E1665D075B903842441DE3C4B3722",
+   "size": 4212
+  },
+  {
+   "path": "AOEFULL\\data2\\Immortal Greek.ai",
+   "sha": "573DB0B0B46E47D0FE1451BECECA381372EBD1945DD093B088383114D3061C67",
+   "size": 4107
+  },
+  {
+   "path": "AOEFULL\\data2\\Immortal Minoa.ai",
+   "sha": "7C4C39CECC7513119ABC03C330854A040D50127B01921D7B71890C382C2DFA70",
+   "size": 3421
+  },
+  {
+   "path": "AOEFULL\\data2\\Immortal Sumeria.ai",
+   "sha": "EA82FFF8B15ACCB60E6B0F09681CB838E0319259B688635F4FC013B462EC96BD",
+   "size": 3780
+  },
+  {
+   "path": "AOEFULL\\data2\\Immortal Yamato.ai",
+   "sha": "8EB90D6228FECC80867BA9DE7FF02D81F51DC6D9861994B3CE90C1E5EFC86F58",
+   "size": 3627
+  },
+  {
+   "path": "AOEFULL\\data2\\Infantry Bronze.ai",
+   "sha": "E90FE9C87B04E66E11B117A9232855B7C06F09A4C065ACCF7A1A48A0086BC9F0",
+   "size": 3419
+  },
+  {
+   "path": "AOEFULL\\data2\\Infantry Stone.ai",
+   "sha": "C2BA0B429AF23DBD7645AADFB6B9F02882D587689AFF9CB60634E906A9F44EFE",
+   "size": 3813
+  },
+  {
+   "path": "AOEFULL\\data2\\Infantry Tool.ai",
+   "sha": "E241811CD153B3728B4CF6B4BCAC204808B4BCD9DDA048E9D94BE2BD2392D35B",
+   "size": 3544
+  },
+  {
+   "path": "AOEFULL\\data2\\interfac.drs",
+   "sha": "7AD5228765ADE21F7703EFBB3ED5D97080A06D6D38CBF1950B6D66ADF3F22246",
+   "size": 64
+  },
+  {
+   "path": "AOEFULL\\data2\\list.cr",
+   "sha": "0576E4B1130E3822D0B33F73EDDFCD03769010E4CB9C2C5A7C31D81E3CAA8EBD",
+   "size": 7836
+  },
+  {
+   "path": "AOEFULL\\data2\\Macedon Bronze Water.ai",
+   "sha": "87BCF8AD17709576C1F8DE9E0432B47B87DBD36C8E5C10DB285287D5898459C4",
+   "size": 4251
+  },
+  {
+   "path": "AOEFULL\\data2\\Macedon Cavalry.ai",
+   "sha": "60BE91058B765F837B454C2539168FF178F71FA27BF4AFFB368CF1DE95410D3C",
+   "size": 3399
+  },
+  {
+   "path": "AOEFULL\\data2\\Macedon Elephant.ai",
+   "sha": "65BBE834F10BDFE59620FEFC3849DC4C35FE3BB58E99BB1B26A3B453CB00A941",
+   "size": 3560
+  },
+  {
+   "path": "AOEFULL\\data2\\Macedon Iron Water.ai",
+   "sha": "2A3297C5059C5398AB3ECFCD8FC1CDA43C525E72453D2A30E431935B97B71451",
+   "size": 3975
+  },
+  {
+   "path": "AOEFULL\\data2\\Macedon Phalanx.ai",
+   "sha": "7669039AB0B63EE567D67A93E7C6F4FC977C350982978E2BD657F8A40C46D867",
+   "size": 4094
+  },
+  {
+   "path": "AOEFULL\\data2\\Minoa Bronze Water.ai",
+   "sha": "BFA4A1B03915771ADB449532A7801992BA6A3C39C0F8DB592DAC1419297C66E6",
+   "size": 3955
+  },
+  {
+   "path": "AOEFULL\\data2\\Minoa Composite Bowmen.ai",
+   "sha": "12CE47FF03376E48893AFD11EB524F2D66BFB8E8F4BD79818FDBC92D2706E236",
+   "size": 3940
+  },
+  {
+   "path": "AOEFULL\\data2\\Minoa Iron Water.ai",
+   "sha": "3C19F5550FF2D2CAC1EAB26D4E3BBB511372BF0CC4F1AC0BE94C2161F324F40C",
+   "size": 3955
+  },
+  {
+   "path": "AOEFULL\\data2\\Palmyra Bronze Water.ai",
+   "sha": "7BBF36CA6F8137075E98DCC7F09F528B67888E2520B4B931FF526E157BA80B21",
+   "size": 3826
+  },
+  {
+   "path": "AOEFULL\\data2\\Palmyra Composite Bow.ai",
+   "sha": "66A7D8E78BDCCF77F734F58BA86B8268645C013DC277E46742091B2E8B55789B",
+   "size": 3540
+  },
+  {
+   "path": "AOEFULL\\data2\\Palmyra Elephant.ai",
+   "sha": "A4B8F8DF0A60DCF17CAAB549D35B58705941FE8A2B3E65CC6D6837CE1BE1DB45",
+   "size": 3623
+  },
+  {
+   "path": "AOEFULL\\data2\\Palmyra Horse Archer.ai",
+   "sha": "65583D90EA62179B82452DC701142B980D7E663E05ADFFB1E7EC74F8468AF2AD",
+   "size": 3444
+  },
+  {
+   "path": "AOEFULL\\data2\\Palmyra Iron Water.ai",
+   "sha": "6B545DAF19D471B58E9ECFF789FE4C740D921B9F72E0093F835DF25F9E82BFFD",
+   "size": 4172
+  },
+  {
+   "path": "AOEFULL\\data2\\Passive Aggressive.per",
+   "sha": "98FDDD3F0B2AC801FB5B833A68ABFB4362D08A0072E9A07E9B3CD10193889D43",
+   "size": 5395
+  },
+  {
+   "path": "AOEFULL\\data2\\Passive.per",
+   "sha": "985DADCEE84669544E7275B3034ABE7634F1FC7670C63F4487C09AD48A6170B0",
+   "size": 5395
+  },
+  {
+   "path": "AOEFULL\\data2\\Persia Bronze Water.ai",
+   "sha": "9015414B4202D6C5E6B0D7720BF5BA6B225347E7FF6F933C5B51E54D8ACC885C",
+   "size": 5104
+  },
+  {
+   "path": "AOEFULL\\data2\\Persia Elephant Archers.ai",
+   "sha": "EA4133CBA5CAF0620A32C0F7DBC6A30EBD7CB926800768227C2F48FBEBCF7922",
+   "size": 4387
+  },
+  {
+   "path": "AOEFULL\\data2\\Persia Iron Water.ai",
+   "sha": "4C8590B9BC8EA5BD5CEA9FB74693944AB0EC60415F9BCDB448B776B0B835CE40",
+   "size": 4014
+  },
+  {
+   "path": "AOEFULL\\data2\\Persia Priests.ai",
+   "sha": "C39FD4122E0F272CA67020C18AE6DA2C6EB53C2F0EA8B604792EE576DD7D519D",
+   "size": 4165
+  },
+  {
+   "path": "AOEFULL\\data2\\Persia War Elephant.ai",
+   "sha": "BA6F9BE35B3B6271864C94925644E033DE8CA64ACE4C32CD8BDC6702F1034670",
+   "size": 3213
+  },
+  {
+   "path": "AOEFULL\\data2\\Phalanx Bronze.ai",
+   "sha": "12B3E07A94E80EB6CC36A9078C9E7AF4F2904BDB5C568B26E840ED2424B0F588",
+   "size": 2949
+  },
+  {
+   "path": "AOEFULL\\data2\\Phalanx Iron.ai",
+   "sha": "D65EABC70EE668386DB23F143FA7059164B53BAAFCED3FC4809969F2F0F1EC6B",
+   "size": 3638
+  },
+  {
+   "path": "AOEFULL\\data2\\Phoenicia Elephants.ai",
+   "sha": "2533E3408DEE7BA7EF70AB8996EA8943E7EB8D08B634BF47703F3ED3B9828FEE",
+   "size": 3787
+  },
+  {
+   "path": "AOEFULL\\data2\\Phoenicia Water.ai",
+   "sha": "7F76D9C5C1E389C04D9501E59DD29F256C8A057FAB30D294074FBEDB67EDF4A7",
+   "size": 4278
+  },
+  {
+   "path": "AOEFULL\\data2\\Priest Bronze.ai",
+   "sha": "09AED7DC9C8091C2703F5745C6A8C8264FFFB30DADC032BD3D2125D5C8579DEA",
+   "size": 3755
+  },
+  {
+   "path": "AOEFULL\\data2\\Priest Iron.ai",
+   "sha": "403981D471384C0199CC267C542C8951AFE454944D3E215F1D1F78CDDB118804",
+   "size": 4393
+  },
+  {
+   "path": "AOEFULL\\data2\\Random Map.per",
+   "sha": "3245043AC85B9BF5A08C4780F5ADBA89732C0AABA394E51AE83CF31A83C9531A",
+   "size": 6311
+  },
+  {
+   "path": "AOEFULL\\data2\\Rome Axemen.ai",
+   "sha": "15E613D9ABDE49D430B7701F9E1A0E50A4B5EB80ABDA36CD1F861FF13A500300",
+   "size": 4738
+  },
+  {
+   "path": "AOEFULL\\data2\\Rome Bronze Water.ai",
+   "sha": "06474A5E2BD2D9B01690E0EAE2B89FEF8443331D62505A6162390AAA67B21D28",
+   "size": 4166
+  },
+  {
+   "path": "AOEFULL\\data2\\Rome Iron Water.ai",
+   "sha": "E153B2C0A4BC1C3D6F2A9A490BD08A44490BA192E62677C444CF76A15789207F",
+   "size": 3734
+  },
+  {
+   "path": "AOEFULL\\data2\\Rome Legion.ai",
+   "sha": "88CEFCEBCC869A58323B5B7B57AAFCB6188927B890073EBAB9F410C9648C3326",
+   "size": 4329
+  },
+  {
+   "path": "AOEFULL\\data2\\Rome Siege.ai",
+   "sha": "381D6B9D898948710186E2B9576C1C243F299E8EFD2597A866444D88F98C4D88",
+   "size": 3959
+  },
+  {
+   "path": "AOEFULL\\data2\\rules.rps",
+   "sha": "65F3A0F46B9F4AF16CA5C0F51B54460BF98E9F745A9566B88764EFC3C6484FC2",
+   "size": 3400
+  },
+  {
+   "path": "AOEFULL\\data2\\Shang Cavalry.ai",
+   "sha": "FBB5EAED7A7917D6CCE0F8E1133F616E0A0104D06B6A27AE47A6E935AFC002AC",
+   "size": 3532
+  },
+  {
+   "path": "AOEFULL\\data2\\Shang Clubmen.ai",
+   "sha": "3C16F03F2612F6E25B78DB9916335297AC76C64C20BBB17B95810B624762EE26",
+   "size": 4087
+  },
+  {
+   "path": "AOEFULL\\data2\\Shang Heavy Cavalry.ai",
+   "sha": "2F3E51251D3E7F788FF576909D441E540E47C8210B9C36E739FAC1E66721C869",
+   "size": 3869
+  },
+  {
+   "path": "AOEFULL\\data2\\Shang Water.ai",
+   "sha": "17C1197181E2763F45B23CBA538E7FB835F23972B2E4339BD344B290242135BA",
+   "size": 3863
+  },
+  {
+   "path": "AOEFULL\\data2\\Sumeria Bronze Water.ai",
+   "sha": "878B74D7C4D12F0C51283BE2EA04DF4455CF3B1582C6B9B40188B4F9F5CE54B2",
+   "size": 3792
+  },
+  {
+   "path": "AOEFULL\\data2\\Sumeria Catapults.ai",
+   "sha": "4998CEBB340BF958087C866DCD97D14833E581B519BEDC7AC602432111DB234F",
+   "size": 3939
+  },
+  {
+   "path": "AOEFULL\\data2\\Sumeria Chariots.ai",
+   "sha": "5F8842D7DCF715C080990E6CAE6C3FF4EE06FA446943D84ABBC5F513920614F0",
+   "size": 3751
+  },
+  {
+   "path": "AOEFULL\\data2\\Sumeria Iron Water.ai",
+   "sha": "E6B893E909F047BB6424E1B4689D68943330898B13FC2D9953095D012DCDFE2E",
+   "size": 4012
+  },
+  {
+   "path": "AOEFULL\\data2\\Sumeria Scouts.ai",
+   "sha": "A52966E49FDCBDD2ADF4F1D732070F2A5BBEEDB9E1F99B3426E24A1A569D31D7",
+   "size": 4328
+  },
+  {
+   "path": "AOEFULL\\data2\\Super Aggressive.per",
+   "sha": "2A07F8D49095CFC5A5058F4DD2E2D948D50BC6D0A05BAB8E6B103CB3154D35AC",
+   "size": 5395
+  },
+  {
+   "path": "AOEFULL\\data2\\War Elephant Iron.ai",
+   "sha": "8261D220CF1F04437F797CE91E2FF88BA30407AEDEC5A1553D84454A4B3B70CA",
+   "size": 3569
+  },
+  {
+   "path": "AOEFULL\\data2\\Yamato Bronze Water.ai",
+   "sha": "859F1936F5E3A11159B6D07B68215BE24954CDF95212851EB1E9A15363B4704D",
+   "size": 4266
+  },
+  {
+   "path": "AOEFULL\\data2\\Yamato Heavy Cavalry.ai",
+   "sha": "2BB4DFF554AAFDEB675C8BF95567E7F0704D9C0BBD300CCF22F5121C2AC8A2B3",
+   "size": 4028
+  },
+  {
+   "path": "AOEFULL\\data2\\Yamato Iron Water.ai",
+   "sha": "EB472CE36F77730BD2B4A9538408A37DD9B1DA23B56E548312A59F0E19DEC1AB",
+   "size": 4275
+  },
+  {
+   "path": "AOEFULL\\savegame\\game0.nfo",
+   "sha": "31E2AE4B67D2B78015F46BEBB44829F290F27324E0900A3B9798C04C5CD648E3",
+   "size": 12
+  },
+  {
+   "path": "AOEFULL\\savegame\\mapdefault.bmp",
+   "sha": "E393E40853E7F9434353FCE798D9FA57948E66CCB866B3DD0EB6E7E65AEF51D3",
+   "size": 175662
+  },
+  {
+   "path": "AOEFULL\\savegame\\learn\\default.uh",
+   "sha": "B8629ED714EBD3F6133D5C16D829A594AD74476CB1947B204BB19840201DF016",
+   "size": 6
+  },
+  {
+   "path": "AOEFULL\\scenario\\scenario.inf",
+   "sha": "806AF2C6DC2042AD672D336CE39159AE167C5E2D18B94FE2CC65580329F5ECEA",
+   "size": 13413
+  },
+  {
+   "path": "AOEFULL\\sound\\Bird.wav",
+   "sha": "6796DB013D7D83B06D777FB09EC215B3441CAA404ACF9D3DB6EA38EA0D8591A9",
+   "size": 62118
+  },
+  {
+   "path": "AOEFULL\\sound\\Birds1.wav",
+   "sha": "65FA1F1C4CE9C6F257133BA4D7A7127E0ACB8238C553F1E6359B2D7CD61BF01F",
+   "size": 171572
+  },
+  {
+   "path": "AOEFULL\\sound\\desert1.WAV",
+   "sha": "77538CBFC553CF477391E2220E5A4D76BCFC1B3C5229628DEAF52C07B4385EA5",
+   "size": 28862
+  },
+  {
+   "path": "AOEFULL\\sound\\desert2.WAV",
+   "sha": "568B220D569DEEE4D2765B8C71A98BC182CDEBFA0C8BEDEF2C808A1F17A70FF0",
+   "size": 127266
+  },
+  {
+   "path": "AOEFULL\\sound\\desert3.wav",
+   "sha": "9E047F53AC6CEA35C20E0F7C7DE99AE9D427779E847CC0E9F4483250BEA99DA5",
+   "size": 173800
+  },
+  {
+   "path": "AOEFULL\\sound\\desert4.WAV",
+   "sha": "5502AFB53F75093DE53E2B54EDCF674894F600FD8DD7160663A385411EFB41A9",
+   "size": 162038
+  },
+  {
+   "path": "AOEFULL\\sound\\forest1.wav",
+   "sha": "DD93C4C0C1F30E1D17AD287FBB218587493147B24DEEF2AE5934C372F0A96CE2",
+   "size": 67890
+  },
+  {
+   "path": "AOEFULL\\sound\\Forest2.WAV",
+   "sha": "86D7E16DF978DE2D59AAE6C57761FE2BD012AC54D63D1742DB29B045973973B2",
+   "size": 51556
+  },
+  {
+   "path": "AOEFULL\\sound\\Forest3.WAV",
+   "sha": "89FD1260EACA692B93C9D6FFFB21C378F51437FB72C655A5AAD4FB7F8F7171B0",
+   "size": 168054
+  },
+  {
+   "path": "AOEFULL\\sound\\forest4.WAV",
+   "sha": "33A007298046C77902FAF60D1CAD30924C79CE93D87E9A9DC8496592619B4088",
+   "size": 114910
+  },
+  {
+   "path": "AOEFULL\\sound\\Grass2.WAV",
+   "sha": "6E9DE7C619B8CBA70DF6FB45FCE0B948BD1C254659E06AD465332F778DFFB7B9",
+   "size": 66558
+  },
+  {
+   "path": "AOEFULL\\sound\\grass3.WAV",
+   "sha": "5E033FA61C013E3DB8B63E6477B1C4D2C10438DB8A93656C20AAB4C0D27A5243",
+   "size": 147476
+  },
+  {
+   "path": "AOEFULL\\sound\\Lake1.wav",
+   "sha": "EBA633263631CCFA84042B3FBCF9E576DBE92B60FD67C97A94F442FCB14D43D4",
+   "size": 214656
+  },
+  {
+   "path": "AOEFULL\\sound\\Lost.mid",
+   "sha": "E831CF977C93ADC3BAD35C56B9FD93F708C95AF9CA058CDE9BAF116AE2563ADE",
+   "size": 6898
+  },
+  {
+   "path": "AOEFULL\\sound\\ocean1.wav",
+   "sha": "570E206D3818D09EB0992FD6CBD0959F3CF90C758174B1FA9796C950B9FF0A2C",
+   "size": 129142
+  },
+  {
+   "path": "AOEFULL\\sound\\ocean2.wav",
+   "sha": "C4BD1FA2DB580B3C93A265FAD127FCC2466C15C876F91FFA3B3F4361026184AA",
+   "size": 63352
+  },
+  {
+   "path": "AOEFULL\\sound\\ocean3.WAV",
+   "sha": "5234F68D2BA04C283B42CBD7EA804B177B5E5DCDF2B132493B2F164FFA80BD78",
+   "size": 98400
+  },
+  {
+   "path": "AOEFULL\\sound\\ocean4.WAV",
+   "sha": "9A6F0523889D4C398F2E6444C2A621F01F5EA58C6E5497FEC98B3BBFB8E69FCC",
+   "size": 168048
+  },
+  {
+   "path": "AOEFULL\\sound\\ocean5.WAV",
+   "sha": "9A6F0523889D4C398F2E6444C2A621F01F5EA58C6E5497FEC98B3BBFB8E69FCC",
+   "size": 168048
+  },
+  {
+   "path": "AOEFULL\\sound\\Open.mid",
+   "sha": "14EC5E0101B2D82B36EF4E8EFBD1FA2F37E0C588978F127ED59FC836F515A162",
+   "size": 8151
+  },
+  {
+   "path": "AOEFULL\\sound\\stream2.wav",
+   "sha": "9AD1FF9D215B6C1E461AD7493803C0CCD8F717FE2A8AFC17E1BD860D7039D32E",
+   "size": 67472
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt001.wav",
+   "sha": "0DD378D6A7F94CDB782F2FDCAA21611C46EF549ECDEA5206EE57E16BA7CDD396",
+   "size": 19512
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt002.wav",
+   "sha": "9986F8F466CED178DC84D8423D494264AA5BE98BC4B0131AF400F54A39F0159D",
+   "size": 18808
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt003.wav",
+   "sha": "BA89041076F0F1AE533261AE7A1EC60254FC9BC71C66619E840E6CFFDE753C84",
+   "size": 30496
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt004.wav",
+   "sha": "68B08029EFCC962060078A8BDC41B5F0BD7D56E97147123D9CEC19B4A0198FFC",
+   "size": 66552
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt005.wav",
+   "sha": "865B6A659B22DFE1FE2B37C08AF66A1CDD5C4EDF3CEC54FD1E24D378ACA82593",
+   "size": 31600
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt006.wav",
+   "sha": "006103110268BEB17E1ED3E4E743A9E3EA38C8A43860DCAB549B484DE8DB7148",
+   "size": 39222
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt007.wav",
+   "sha": "A0A1B0F7BF136F781F5B0F75CDFC00F3911DDB966081491324ACF081ABB6CD8E",
+   "size": 36344
+  },
+  {
+   "path": "AOEFULL\\sound\\TAUNT008.wav",
+   "sha": "2201DFE23984552CB48387541A5874F00B85C180F0756F17A06683C7B2A37669",
+   "size": 43198
+  },
+  {
+   "path": "AOEFULL\\sound\\TAUNT009.wav",
+   "sha": "14004C251606FA9C4CA052EABB42A6DEF763DC7082F57A17A496B17483E3EFA3",
+   "size": 198110
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt010.wav",
+   "sha": "2296A6922295DADCBBF92681951118E5AC1FCE98FE89867DF77E9CB68E6E6FCC",
+   "size": 52690
+  },
+  {
+   "path": "AOEFULL\\sound\\TAUNT011.wav",
+   "sha": "8B0C2E0D2D6F4921ED8EC8D1E04182BE640C0A667DFD2D87B389A23366A35D9E",
+   "size": 194086
+  },
+  {
+   "path": "AOEFULL\\sound\\taunt012.wav",
+   "sha": "90571F0F8EF2E369C84662DBE55FF2CCEE63EDD5542B6140B52F17E36804100C",
+   "size": 41454
+  },
+  {
+   "path": "AOEFULL\\sound\\taunt013.wav",
+   "sha": "57E75AF891541715F4DFFD431A6E3594F2F27CDCE6F952BDA2A5D41186BC24C4",
+   "size": 40056
+  },
+  {
+   "path": "AOEFULL\\sound\\taunt014.wav",
+   "sha": "A016677FAF2573FC7447414854B7B5EB1FCDB7CC7817D1F805AE1F557E85DA2A",
+   "size": 70472
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt015.wav",
+   "sha": "9048AD10A9E087CE53A74ACD7DF5C292C534B4F10A2D76E2595731C5103C4EBB",
+   "size": 42026
+  },
+  {
+   "path": "AOEFULL\\sound\\TAUNT016.wav",
+   "sha": "CF66D2BF088DF5AC171B212F8F9B22917B2F8D259671D5BDD3B36189C29163E9",
+   "size": 57312
+  },
+  {
+   "path": "AOEFULL\\sound\\TAUNT017.wav",
+   "sha": "63BA5BF5C8E2B4FC4B58B801BF03BFACA40DB28B4AC64F62C7DD34A2384B03C9",
+   "size": 39264
+  },
+  {
+   "path": "AOEFULL\\sound\\TAUNT018.wav",
+   "sha": "46D246931B8AFC3888C7C30C7102057262D17B3B528E2C999AEAAEB6915DBB27",
+   "size": 59024
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt019.wav",
+   "sha": "504A4783FFC5D7AB19FA2B253349A15F9F774EDF0D9E6A3F431B60BC544AD738",
+   "size": 78852
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt020.wav",
+   "sha": "E15841586BE20E0D1FACA6C8EEA06CFAF57B101DA61F438B495FF5981B7918A4",
+   "size": 74054
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt021.wav",
+   "sha": "5CBCAFFC5CF00A08924C1D4DB90AD56695A1CFBBCAAF3ED7B9B44EFCDF7468D2",
+   "size": 47026
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt022.wav",
+   "sha": "019B620914AAC71337E9700E72A908D1949ABBB88ADFF356319591DB242E96EE",
+   "size": 72762
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt023.wav",
+   "sha": "DBC09DAF70405942149B8BE3023AF52938C091525B1B2264D9A05B263EA7ECBF",
+   "size": 23992
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt024.wav",
+   "sha": "538B61DC26EB4F954ECA2459369B989E3FA5357522F932EF799672C83CD047D9",
+   "size": 45968
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt025.wav",
+   "sha": "EEF19623D7ABA076D26BFBAC8DEA4A3CB6B7D19CA90B97363AF05F4BFB54AB7C",
+   "size": 45446
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt026.wav",
+   "sha": "3C9C75B6AF91FAD0128F3F3C1F202ADCD94CF2114036B6972F8B3470416ED1E3",
+   "size": 66880
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt027.wav",
+   "sha": "B501B57F9C91796AA1564A52CCDB56F6EE2EFC6BF84DE39CB9BD5DFEED418B0F",
+   "size": 24496
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt028.wav",
+   "sha": "DEF27B3F761B918EEBE18D8D5A9DB57FAB45DE43093691DEA5E35613746C8103",
+   "size": 58730
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt029.wav",
+   "sha": "C77896FA75A774010A88873CB796797731D44305AD1FE46BF3567FCC50AF8764",
+   "size": 49984
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt030.wav",
+   "sha": "FE461FB6635E717F7718E97B021CDE01E9E14265FCA117C4DC0E175FC0F77221",
+   "size": 95408
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt031.wav",
+   "sha": "2BA96C10D514E31C52412AE9CB4B50530791F02BBD8775E9D4F2578C885BE7C3",
+   "size": 73400
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt032.wav",
+   "sha": "7548004F871FA5AD600B31317EB09D6214892B5258AC1CB7E2FA6DD4AFF2675C",
+   "size": 99074
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt033.wav",
+   "sha": "17A2606250CA1D2A848C29E837A136209CFC92A1A895786C5E9B7EBA5B7A018F",
+   "size": 67248
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt034.wav",
+   "sha": "B1F2F386BDB994ECCDE32325436D5DCABE01E17D81CC600EF1A836B80B051E7C",
+   "size": 498360
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt035.wav",
+   "sha": "E2814B360A8821DEDF880F0490904430F06476FB22FF267B4C7DA521F360512F",
+   "size": 49252
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt036.wav",
+   "sha": "502BD6B6E99120C1F77A40B8FBCF793FCA29463D94719AD30A2A765BB0C69EB1",
+   "size": 46408
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt037.wav",
+   "sha": "AB3A150E34D0AC0C3500EC1A88A070CD4CB8258C44DF0352D09D75839F7543B7",
+   "size": 53402
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt038.wav",
+   "sha": "685B28A2C740993BD376FF078BE233AF2C2DB023CD302CE8EC5F9BED85058C32",
+   "size": 48108
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt039.wav",
+   "sha": "FC5F47470EB356CAAC5B1152C1E0CCCB3BE1D8ECD76FBD45B6DF7F14F0F4DD72",
+   "size": 188816
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt040.wav",
+   "sha": "36141B793579845D1F58589833C4E2BB40D601F184511F02B75E43AE0A9409DC",
+   "size": 46080
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt041.wav",
+   "sha": "1CF38DB33C2BE2C1A5BBC9B25C74142163DD36F334BB3770EE953B105F0F2C9C",
+   "size": 51448
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt042.wav",
+   "sha": "4684586E1484B3135B5BD3D7B430748CD074ADD1C8B6784428E185FEF7E6FED6",
+   "size": 76778
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt043.wav",
+   "sha": "5717CC0C337254BBFC56A82796B3AEEB3409B996D03E1BB4CC7D200C56346D12",
+   "size": 58190
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt044.wav",
+   "sha": "57225BA17531627E15780B07180EF801E6FF311B2C4E04812ABBED79F7826C40",
+   "size": 61372
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt045.wav",
+   "sha": "3118C88934C9253313A449309A539FB0410CB5A0485FAE5E13DDD3AE799AFD0A",
+   "size": 59362
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt046.wav",
+   "sha": "F53B1EEF031A64797C78D414BB370298A8687BC2B98C57834182161D57374B3B",
+   "size": 60936
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt047.wav",
+   "sha": "C2772967A9C644795F7768E221DD3199284E308563870B932158E76E2DC77ED8",
+   "size": 37720
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt048.wav",
+   "sha": "E17632A316A7BAD4E477DB0126A6AEF95443336FC01E315827141A945936884D",
+   "size": 28746
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt049.wav",
+   "sha": "8D4AEE8E62B5756BBACECC23DDE04EEF86FB649140676556DE836357F6D9E8D7",
+   "size": 32518
+  },
+  {
+   "path": "AOEFULL\\sound\\Taunt050.wav",
+   "sha": "12CAD0D7CA94CE0907EAE428C83F0EAA823253311E35D9BE5043B2EE38DB9BAE",
+   "size": 61034
+  },
+  {
+   "path": "AOEFULL\\sound\\wind1.WAV",
+   "sha": "769F1059A254607C2A358343BF6740D33F17F190987C02F877ABA03CE518C62C",
+   "size": 55818
+  },
+  {
+   "path": "AOEFULL\\sound\\wind2.wav",
+   "sha": "AACD9A3408F511DBC549727FF548D7E8FF28AF5BE6EFEE7F2CD91C742A974BFC",
+   "size": 29688
+  },
+  {
+   "path": "AOEFULL\\sound\\Won.mid",
+   "sha": "7B655DDBD630B16637CADE42818DBBB9B381D13FC37AFA2634D5274077D7292C",
+   "size": 2168
+  },
+  {
+   "path": "AOEFULL\\sound\\xlost.mid",
+   "sha": "856E1F0075F528CC127EAD4A6E79646D6E61D1EEE49E15D43A1C266529ECA0AC",
+   "size": 6801
+  }
+ ]
+}
