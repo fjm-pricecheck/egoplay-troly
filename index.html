@@ -2,17 +2,18 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#2d1439">
 <link rel="manifest" href="manifest.json">
 <title>EGOPLAY Trợ lý</title>
 <style>
   :root{--dam:#2d1439;--dam2:#3f2a57;--xanh:#86e935;--kh:#eceff3;--ai:#fae4e4;--aitx:#6c1c1c;--ng:#e0eefb;--ngtx:#144678;--vien:#e3e3ea;--xam:#8a8a97}
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f5f4f7;color:#1b212d;font-size:15px}
+  html,body{overflow-x:hidden;overscroll-behavior:none}
+  body{margin:0;width:100%;max-width:100%;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#f5f4f7;color:#1b212d;font-size:15px}
   header{background:var(--dam);color:#fff;padding:12px 14px;display:flex;align-items:center;gap:10px;position:sticky;top:0;z-index:5;padding-top:calc(12px + env(safe-area-inset-top))}
-  header .logo{color:var(--xanh);font-weight:700;font-size:17px;flex:1}
-  header button{background:var(--dam2);color:#fff;border:0;border-radius:8px;padding:8px 12px;font-size:14px}
+  header .logo{color:var(--xanh);font-weight:700;font-size:17px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  header button{background:var(--dam2);color:#fff;border:0;border-radius:8px;padding:7px 10px;font-size:13.5px;white-space:nowrap;flex:0 0 auto}
   .tabs{display:flex;gap:8px;padding:10px 12px;background:#fff;border-bottom:1px solid var(--vien);position:sticky;top:52px;z-index:4}
   .tabs button{flex:1;border:1px solid var(--vien);background:#fff;border-radius:8px;padding:9px;font-size:14px}
   .tabs button.on{background:var(--dam);color:#fff;border-color:var(--dam)}
