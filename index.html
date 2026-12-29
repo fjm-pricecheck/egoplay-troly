@@ -249,6 +249,8 @@ const cfg=()=>({base:localStorage.base||'',tok:localStorage.tok||'',che:localSto
 let loc='cho', convoId=null, lastInbox={cho:[],xong:[]}, huongList=[], lastHuong='', curTen='';
 let groups={}, gNames=[], activeG='';
 let dsNhan=[], nhanKhach={}, nhanTarget=null;
+try{nhanKhach=JSON.parse(localStorage.getItem('nhanKhach')||'{}')||{};}catch(e){nhanKhach={};}
+function luuNhan(){try{localStorage.setItem('nhanKhach',JSON.stringify(nhanKhach));}catch(e){}}
 
 function bao(t){const b=$('#bao');b.textContent=t;b.classList.add('on');clearTimeout(b._t);b._t=setTimeout(()=>b.classList.remove('on'),3500);}
 function setCham(ok){$('#cham').className='cham'+(ok?' ok':'');}
@@ -283,14 +285,14 @@ function sub(){const c=cfg();if(!c.base)return;
 }
 function xuLy(m){
   if(m.t==='inbox'){lastInbox.cho=m.cho||[];lastInbox.xong=m.xong||[];
-    [].concat(lastInbox.cho,lastInbox.xong).forEach(k=>{if(k&&k.nhan)nhanKhach[k.id]=k.nhan;});veList();}
-  else if(m.t==='convo'){if(m.nhan)nhanKhach[m.id]=m.nhan;if(convoId===m.id){veConvo(m);veNhanBar();}}
+    [].concat(lastInbox.cho,lastInbox.xong).forEach(k=>{if(k&&k.nhan)nhanKhach[k.id]=k.nhan;});luuNhan();veList();}
+  else if(m.t==='convo'){if(m.nhan){nhanKhach[m.id]=m.nhan;luuNhan();}if(convoId===m.id){veConvo(m);veNhanBar();}}
   else if(m.t==='new'){bao('🔔 Tin mới từ '+(m.ten||'khách'));notify('Tin mới: '+(m.ten||'khách'),m.tom||'');pub({t:'refresh'});}
   else if(m.t==='ack'){bao(m.ok?'✓ '+(m.msg||'Đã gửi'):'✗ '+(m.msg||'Lỗi'));if(m.ok&&m.dong!==0){lastHuong='';pub({t:'refresh'});$('#hoithoai').classList.remove('open');convoId=null;}}
   else if(m.t==='huongs'){huongList=m.ds||[];buildGroups();}
   else if(m.t==='nhands'){dsNhan=m.ds||[];veList();if(convoId)veNhanBar();if($('#sheetNhan').classList.contains('open'))renderNhanSheet();}
-  else if(m.t==='nhan'){if(m.id){nhanKhach[m.id]=m.nhan||[];veList();if(convoId===m.id)veNhanBar();if(nhanTarget===m.id&&$('#sheetNhan').classList.contains('open'))renderNhanSheet();}}
-  else if(m.t==='nhan-map'){const mp=m.map||{};for(const k in mp)nhanKhach[k]=mp[k];veList();if(convoId)veNhanBar();if($('#sheetNhan').classList.contains('open'))renderNhanSheet();}
+  else if(m.t==='nhan'){if(m.id){nhanKhach[m.id]=m.nhan||[];luuNhan();veList();if(convoId===m.id)veNhanBar();if(nhanTarget===m.id&&$('#sheetNhan').classList.contains('open'))renderNhanSheet();}}
+  else if(m.t==='nhan-map'){const mp=m.map||{};for(const k in mp)nhanKhach[k]=mp[k];luuNhan();veList();if(convoId)veNhanBar();if($('#sheetNhan').classList.contains('open'))renderNhanSheet();}
   else if(m.t==='draft'){if(convoId===m.id){$('#htText').value=m.text||'';autoGrow();$('#goiyNhan').textContent='AI soạn nháp — xem/sửa rồi bấm Gửi:';$('#goiyNhan').style.display='block';bao(m.ok?'✎ AI soạn xong. Xem lại rồi bấm Gửi.':'✗ '+(m.msg||'Lỗi soạn'));}}
 }
 
@@ -330,7 +332,7 @@ function veNhanBar(){const bar=$('#nhanBar');if(!bar)return;const ids=nhanCua(co
   $('#btThemNhan').onclick=()=>openNhan(convoId,curTen);}
 function openNhan(id,ten){nhanTarget=id||convoId;$('#nhanTitle').textContent='Nhãn: '+(ten||curTen||'khách');if(!dsNhan.length)pub({t:'nhands'});renderNhanSheet();$('#sheetNhan').classList.add('open');}
 function closeNhan(){$('#sheetNhan').classList.remove('open');}
-function toggleNhan(id){const t=nhanTarget||convoId;if(!t)return;const ids=nhanKhach[t]=nhanKhach[t]||[];const i=ids.indexOf(id);const bat=i<0;if(i>=0)ids.splice(i,1);else ids.push(id);renderNhanSheet();veList();if(t===convoId)veNhanBar();pub({t:'nhan',id:t,idnhan:id,bat:bat?1:0});bao('Đang đồng bộ nhãn lên Page…');}
+function toggleNhan(id){const t=nhanTarget||convoId;if(!t)return;const ids=nhanKhach[t]=nhanKhach[t]||[];const i=ids.indexOf(id);const bat=i<0;if(i>=0)ids.splice(i,1);else ids.push(id);luuNhan();renderNhanSheet();veList();if(t===convoId)veNhanBar();pub({t:'nhan',id:t,idnhan:id,bat:bat?1:0});bao('Đang đồng bộ nhãn lên Page…');}
 function renderNhanSheet(){const ids=nhanCua(nhanTarget);const el=$('#nhanList');
   if(!dsNhan.length){el.innerHTML='<div class="trong">Đang tải danh sách nhãn từ Page…<br>Nếu để lâu chưa có, bấm "Làm mới".</div>';return;}
   el.innerHTML=dsNhan.map(l=>{const on=ids.includes(l.id);return `<div class="nrow${on?' on':''}" data-id="${l.id}"><span class="dot" style="background:${l.mau}"></span><span class="nm">${esc(l.ten)}</span><span class="ck">${on?'✓':''}</span></div>`;}).join('');
