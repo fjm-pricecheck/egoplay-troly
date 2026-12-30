@@ -54,7 +54,7 @@
   .htbar .ten{flex:1;font-weight:600;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   .htbar .ten small{display:block;font-size:11px;color:var(--luc);font-weight:500}
   .khung{flex:1;overflow-y:auto;padding:14px 12px;display:flex;flex-direction:column}
-  .b{max-width:82%;padding:9px 13px;border-radius:16px;margin-bottom:9px;font-size:14.5px;line-height:1.45;white-space:pre-wrap;word-wrap:break-word}
+  .b{max-width:82%;padding:9px 13px;border-radius:16px;margin-bottom:9px;font-size:14.5px;line-height:1.45;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word}
   .b .dau{font-size:10.5px;color:var(--xam);margin:-1px 0 3px;font-weight:500}
   .b.kh{background:var(--kh);color:var(--khchu);align-self:flex-start;border-bottom-left-radius:5px}
   .b.ai{background:var(--ai);color:var(--aichu);align-self:flex-end;border-bottom-right-radius:5px}
@@ -125,13 +125,11 @@
   .htText:focus{outline:none;border-color:var(--luc);background:#fff}
   .send{flex:0 0 auto;width:44px;height:44px;border-radius:50%;border:0;background:var(--luc);color:#fff;display:flex;align-items:center;justify-content:center}
   .send:active{background:#128a3e}
-  .btXong{margin-top:8px;width:100%;border:1px solid var(--vien);background:var(--trang);color:#555;border-radius:12px;padding:10px;font-size:13.5px;font-weight:500}
-  .btXong:active{background:#f3f4f6}
   /* vùng Ultra */
   .ultra{margin-top:10px;border-top:1px dashed var(--vien);padding-top:10px}
   .ultra .nhan{font-size:11px;color:var(--xam);text-transform:uppercase;letter-spacing:.6px;margin-bottom:7px;font-weight:600}
   .uhang{display:flex;gap:8px}
-  .uhang button{flex:1;border:1px solid;border-radius:12px;padding:10px 6px;font-size:13px;font-weight:600;display:flex;flex-direction:column;align-items:center;gap:3px}
+  .uhang button{flex:1;border:1px solid;border-radius:10px;padding:7px 6px;font-size:12.5px;font-weight:600;display:flex;flex-direction:row;align-items:center;justify-content:center;gap:6px}
   .bkham{background:var(--xanh);color:var(--xanhchu);border-color:var(--xanhvien)}
   .bkham:active{background:#d8e9fa}
   .bsua{background:var(--cam);color:var(--camchu);border-color:var(--camvien)}
@@ -199,13 +197,12 @@
       <textarea class="htText" id="htText" rows="1" placeholder="Nhắn cho khách… (gõ vài chữ sẽ gợi ý mẫu)"></textarea>
       <button class="send" id="btGui" aria-label="Gửi"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></button>
     </div>
-    <button class="btXong" id="btXong">Chuyển "Đã xử lý" ✓</button>
 
     <div class="ultra">
       <div class="nhan">Ultra máy khách</div>
       <div class="uhang">
-        <button class="bkham" id="btUltra"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>Check lỗi</button>
-        <button class="bsua" id="btSua"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 005.4-5.4l-2.6 2.6-2-2 2.6-2.6z"/></svg>Sửa lỗi</button>
+        <button class="bkham" id="btUltra"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>Check lỗi</button>
+        <button class="bsua" id="btSua"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 005.4-5.4l-2.6 2.6-2-2 2.6-2.6z"/></svg>Sửa lỗi</button>
       </div>
     </div>
 
@@ -385,7 +382,6 @@ $('#btDieuHuong').onclick=()=>{const tx=$('#htText').value.trim();if(!tx){bao('G
 $('#btChiDinh').onclick=()=>{if(!convoId)return;if(!confirm('Cho phép khách NÀY chạy thật (trả lời + vào Ultra)?\nChỉ nên bật cho khách bạn đang trực tiếp xử lý.'))return;pub({t:'chidinh',id:convoId});bao('Đang cho phép khách này…');};
 $('#btUltra').onclick=()=>{if(!convoId)return;if(!confirm('CHECK LỖI máy khách (chỉ đọc, KHÔNG sửa gì)?\nCần: đã "Cho phép khách này" + khách đã gửi ID/Pass Ultra.'))return;const tx=$('#htText').value.trim();pub({t:'ultra',id:convoId,noidung:tx});bao('Đang vào Ultra để check lỗi…');};
 $('#btSua').onclick=()=>{if(!convoId)return;if(!confirm('SỬA LỖI THẬT trên máy khách theo kết quả check?\nChỉ bấm sau khi đã xem kết quả check lỗi.'))return;const tx=$('#htText').value.trim();pub({t:'sua',id:convoId,noidung:tx});bao('Đang vào Ultra để sửa lỗi…');};
-$('#btXong').onclick=()=>{if(convoId){pub({t:'done',id:convoId});$('#hoithoai').classList.remove('open');convoId=null;}};
 let cheTam='test';
 function setChe(v){cheTam=v;$('#cheTest').classList.toggle('on',v==='test');$('#cheThat').classList.toggle('on',v==='that');}
 $('#cheTest').onclick=()=>setChe('test');
