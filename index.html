@@ -35,9 +35,14 @@
   .kh:active{background:#fafbfc}
   .kh .av{width:40px;height:40px;border-radius:50%;background:var(--luc-nhat);color:var(--luc-chu);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:16px;flex:0 0 auto}
   .kh .noi{flex:1;min-width:0}
-  .kh .ten{font-weight:600;display:flex;justify-content:space-between;gap:8px}
+  .kh .ten{font-weight:500;display:flex;justify-content:space-between;gap:8px;align-items:center}
+  .kh .ten .nmwrap{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   .kh .ten small{color:var(--xam);font-weight:400;font-size:12px;flex:0 0 auto}
-  .kh .tom{color:#5a606b;font-size:13.5px;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .kh .tom{color:#8a909a;font-size:13.5px;margin-top:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .cdot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#2f6bff;margin-right:7px;vertical-align:1px;flex:0 0 auto}
+  .kh.cd .ten{font-weight:700;color:#0f1420}
+  .kh.cd .tom{color:#2b3240;font-weight:600}
+  .kh.cd{border-color:#cfe0ff;background:#f7faff}
   .kh .tt{font-size:12px;margin-top:5px;display:inline-block;padding:2px 9px;border-radius:12px;background:#f2f3f5}
   .kh .ttag{font-size:12px;margin-left:7px;color:#1d7a4d;font-weight:600}
   .khnhan{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}
@@ -236,6 +241,12 @@
       <button data-ultra="auto">Tự sửa</button><button data-ultra="tay">Bấm tay</button><button data-ultra="tat">Tắt</button>
     </div>
     <div class="ghi" id="modeSync" style="margin-top:-2px">Đổi ở đây → tool tự đổi theo (điều khiển từ xa).</div>
+    <label>Lịch chạy <span style="font-weight:400;color:var(--xam)">(chỉ khi Tự động)</span></label>
+    <div class="che" id="cheCa"><button data-ca="1">Cả ngày</button><button data-ca="0">Theo khung giờ</button></div>
+    <div id="lichKhung" style="margin-top:9px;display:flex;flex-direction:column;gap:7px"></div>
+    <div style="font-size:12px;color:var(--xam);margin:10px 0 5px">Ngày chạy</div>
+    <div id="lichNgay" style="display:flex;gap:5px;flex-wrap:wrap"></div>
+    <button class="luu" id="btLuuLich" style="margin-top:10px;background:#16a34a;border-color:#16a34a;color:#fff">Lưu lịch → tool</button>
     <button class="luu" id="btLuu">Lưu & kết nối</button>
     <div class="ghi">Dán đúng Mã kênh và Mã bí mật đã đặt trong tool (Cài đặt → Điều khiển xa). Giữ kín 2 mã này.<br><br><b>Chế độ chạy</b> chỉ đổi hiển thị trên app: "LIVE" hiện dòng xanh (mọi hoạt động public thật); "OFFLINE" hiện dòng cam + nút "Cho phép khách này". Việc gửi thật vẫn do tool quyết định.</div>
   </div>
@@ -308,6 +319,7 @@ function xuLy(m){
   else if(m.t==='nhan-map'){const mp=m.map||{};for(const k in mp)nhanKhach[k]=mp[k];luuNhan();veList();if(convoId)veNhanBar();if($('#sheetNhan').classList.contains('open'))renderNhanSheet();}
   else if(m.t==='ultramode'){const z=$('#ultraZone');if(z)z.style.display=(m.mode==='tat')?'none':'block';}
   else if(m.t==='mode'){if(m.tl)appCheTL=m.tl;if(m.ultra)appCheUL=m.ultra;veCheDo();const z=$('#ultraZone');if(z)z.style.display=(appCheUL==='tat')?'none':'block';}
+  else if(m.t==='lich'){lCa=(m.caNgay==='1');const ks=String(m.khung||'').split(';');if(ks.length===3){lKhung=ks.map(s=>{const a=s.split('|');return {on:a[0]==='1',tu:a[1]||'00:00',den:a[2]||'00:00'};});}if(String(m.ngay||'').length===7){lNgay=m.ngay.split('').map(c=>c==='1');}veLich();}
   else if(m.t==='draft'){if(convoId===m.id){$('#htText').value=m.text||'';autoGrow();$('#goiyNhan').textContent='AI soạn nháp — xem/sửa rồi bấm Gửi:';$('#goiyNhan').style.display='block';bao(m.ok?'✎ AI soạn xong. Xem lại rồi bấm Gửi.':'✗ '+(m.msg||'Lỗi soạn'));}}
 }
 
@@ -359,9 +371,9 @@ function veList(){
   const ds=lastInbox[loc]||[];const el=$('#list');
   if(!ds.length){el.innerHTML='<div class="trong">Không có khách nào.</div>';return;}
   el.innerHTML=ds.map(k=>{const ids=nhanCua(k.id);const nh=ids.map(id=>{const l=dsNhan.find(x=>x.id===id);return l?`<span class="nchip" style="background:${l.mau}1f;color:${l.mau};padding:2px 7px;font-size:11px"><span class="dot" style="background:${l.mau}"></span>${esc(l.ten)}</span>`:'';}).join('');
-    return `<div class="kh" data-id="${esc(k.id)}">
+    return `<div class="kh${k.cd?' cd':''}" data-id="${esc(k.id)}">
     <div class="av">${esc(chu1(k.ten))}</div>
-    <div class="noi"><div class="ten">${esc(k.ten)}<small>${esc(k.gio||'')}</small></div>
+    <div class="noi"><div class="ten"><span class="nmwrap">${k.cd?'<span class="cdot"></span>':''}${esc(k.ten)}</span><small>${esc(k.gio||'')}</small></div>
     <div class="tom">${esc(k.tom||'')}</div><div class="tthang"><span class="tt ${k.cls||''}">${esc(k.tt||'')}</span>${ids.length?`<span class="ttag">· Đã gắn tag (${ids.length})</span>`:''}</div>${ids.length?`<div class="khnhan">${nh}</div>`:''}</div>
     <button class="khtag" data-tag="${esc(k.id)}" aria-label="Gắn nhãn"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H5a2 2 0 00-2 2v4l9 9a2 2 0 002.8 0l4-4a2 2 0 000-2.8L12 5z"/><circle cx="7.5" cy="9.5" r="1.1" fill="currentColor"/></svg></button></div>`;}).join('');
   el.querySelectorAll('.kh').forEach(e=>e.onclick=()=>moConvo(e.dataset.id,e.querySelector('.ten').textContent));
@@ -403,6 +415,20 @@ function veCheDo(){document.querySelectorAll('#cheTL button').forEach(b=>b.class
 document.querySelectorAll('#cheTL button').forEach(b=>b.onclick=()=>{appCheTL=b.dataset.tl;veCheDo();pub({t:'setmode',tl:appCheTL,ultra:appCheUL});bao('Đang đổi chế độ trả lời…');});
 document.querySelectorAll('#cheUL button').forEach(b=>b.onclick=()=>{appCheUL=b.dataset.ultra;veCheDo();pub({t:'setmode',tl:appCheTL,ultra:appCheUL});bao('Đang đổi chế độ Ultra…');});
 veCheDo();
+let lCa=false, lKhung=[{on:true,tu:'22:00',den:'08:00'},{on:false,tu:'12:00',den:'13:30'},{on:false,tu:'17:30',den:'19:00'}], lNgay=[true,true,true,true,true,true,true];
+const TEN_NGAY=['T2','T3','T4','T5','T6','T7','CN'];
+function veLich(){
+  document.querySelectorAll('#cheCa button').forEach(b=>b.classList.toggle('on',(b.dataset.ca==='1')===lCa));
+  $('#lichKhung').innerHTML=lKhung.map((k,i)=>`<div style="display:flex;align-items:center;gap:7px${k.on?'':';opacity:.45'}"><input type="checkbox" data-k="${i}" ${k.on?'checked':''} style="width:18px;height:18px"><span style="font-size:13px;width:56px">Khung ${i+1}</span><input type="time" data-kt="${i}" value="${k.tu}" style="flex:1;border:0.5px solid var(--vien);border-radius:7px;padding:6px;font-size:13px"><span style="font-size:12px;color:var(--xam)">đến</span><input type="time" data-kd="${i}" value="${k.den}" style="flex:1;border:0.5px solid var(--vien);border-radius:7px;padding:6px;font-size:13px"></div>`).join('');
+  $('#lichKhung').querySelectorAll('[data-k]').forEach(c=>c.onchange=()=>{lKhung[+c.dataset.k].on=c.checked;veLich();});
+  $('#lichKhung').querySelectorAll('[data-kt]').forEach(c=>c.onchange=()=>{lKhung[+c.dataset.kt].tu=c.value;});
+  $('#lichKhung').querySelectorAll('[data-kd]').forEach(c=>c.onchange=()=>{lKhung[+c.dataset.kd].den=c.value;});
+  $('#lichNgay').innerHTML=TEN_NGAY.map((t,i)=>`<span data-ng="${i}" style="padding:7px 0;width:44px;text-align:center;border-radius:8px;font-size:12.5px;font-weight:500;${lNgay[i]?'background:#2d7dd2;color:#fff':'background:var(--nen);border:0.5px solid var(--vien);color:var(--xam)'}">${t}</span>`).join('');
+  $('#lichNgay').querySelectorAll('[data-ng]').forEach(s=>s.onclick=()=>{lNgay[+s.dataset.ng]=!lNgay[+s.dataset.ng];veLich();});
+}
+document.querySelectorAll('#cheCa button').forEach(b=>b.onclick=()=>{lCa=(b.dataset.ca==='1');veLich();});
+$('#btLuuLich').onclick=()=>{const kh=lKhung.map(k=>(k.on?'1':'0')+'|'+k.tu+'|'+k.den).join(';');const ng=lNgay.map(x=>x?'1':'0').join('');pub({t:'setlich',caNgay:lCa?'1':'0',khung:kh,ngay:ng});bao('Đang lưu lịch sang tool…');};
+veLich();
 function moCai(){$('#cfBase').value=cfg().base;$('#cfTok').value=cfg().tok;setChe(cfg().che);$('#caidat').classList.add('open');}
 $('#btCai').onclick=moCai;
 $('#btLuu').onclick=()=>{localStorage.base=$('#cfBase').value.trim();localStorage.tok=$('#cfTok').value.trim();localStorage.che=cheTam;capNhatChe();
