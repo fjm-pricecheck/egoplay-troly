@@ -155,6 +155,7 @@
   .che{display:flex;gap:8px;margin-top:6px}
   .che button{flex:1;border:1px solid var(--vien);background:var(--nen);border-radius:10px;padding:11px;font-size:14px;font-weight:500;color:#555}
   .che button.on{background:var(--luc);color:#fff;border-color:var(--luc)}
+  #cheTL button,#cheUL button{font-size:12.5px;padding:9px 3px}
   .luu{width:100%;background:var(--luc);color:#fff;border:0;border-radius:12px;padding:14px;font-size:16px;margin-top:22px;font-weight:600}
   .ghi{font-size:12.5px;color:var(--xam);margin-top:10px;line-height:1.55}
   #bao{position:fixed;left:12px;right:12px;bottom:16px;background:#2b2f38;color:#fff;padding:12px 15px;border-radius:12px;z-index:30;display:none;box-shadow:0 6px 20px rgba(0,0,0,.2);font-size:14px}
@@ -226,6 +227,15 @@
       <button id="cheThat" class="on">🚀 LIVE</button>
       <button id="cheTest">🌙 OFFLINE</button>
     </div>
+    <label>Điều khiển tool · Chế độ trả lời</label>
+    <div class="che" id="cheTL">
+      <button data-tl="auto">Tự động</button><button data-tl="ban">Bán tự động</button><button data-tl="tay">Thủ công</button>
+    </div>
+    <label>Điều khiển tool · Chế độ Ultra</label>
+    <div class="che" id="cheUL">
+      <button data-ultra="auto">Tự sửa</button><button data-ultra="tay">Bấm tay</button><button data-ultra="tat">Tắt</button>
+    </div>
+    <div class="ghi" id="modeSync" style="margin-top:-2px">Đổi ở đây → tool tự đổi theo (điều khiển từ xa).</div>
     <button class="luu" id="btLuu">Lưu & kết nối</button>
     <div class="ghi">Dán đúng Mã kênh và Mã bí mật đã đặt trong tool (Cài đặt → Điều khiển xa). Giữ kín 2 mã này.<br><br><b>Chế độ chạy</b> chỉ đổi hiển thị trên app: "LIVE" hiện dòng xanh (mọi hoạt động public thật); "OFFLINE" hiện dòng cam + nút "Cho phép khách này". Việc gửi thật vẫn do tool quyết định.</div>
   </div>
@@ -297,6 +307,7 @@ function xuLy(m){
   else if(m.t==='nhan'){if(m.id){nhanKhach[m.id]=m.nhan||[];luuNhan();veList();if(convoId===m.id)veNhanBar();if(nhanTarget===m.id&&$('#sheetNhan').classList.contains('open'))renderNhanSheet();}}
   else if(m.t==='nhan-map'){const mp=m.map||{};for(const k in mp)nhanKhach[k]=mp[k];luuNhan();veList();if(convoId)veNhanBar();if($('#sheetNhan').classList.contains('open'))renderNhanSheet();}
   else if(m.t==='ultramode'){const z=$('#ultraZone');if(z)z.style.display=(m.mode==='tat')?'none':'block';}
+  else if(m.t==='mode'){if(m.tl)appCheTL=m.tl;if(m.ultra)appCheUL=m.ultra;veCheDo();const z=$('#ultraZone');if(z)z.style.display=(appCheUL==='tat')?'none':'block';}
   else if(m.t==='draft'){if(convoId===m.id){$('#htText').value=m.text||'';autoGrow();$('#goiyNhan').textContent='AI soạn nháp — xem/sửa rồi bấm Gửi:';$('#goiyNhan').style.display='block';bao(m.ok?'✎ AI soạn xong. Xem lại rồi bấm Gửi.':'✗ '+(m.msg||'Lỗi soạn'));}}
 }
 
@@ -387,6 +398,11 @@ let cheTam='test';
 function setChe(v){cheTam=v;$('#cheTest').classList.toggle('on',v==='test');$('#cheThat').classList.toggle('on',v==='that');}
 $('#cheTest').onclick=()=>setChe('test');
 $('#cheThat').onclick=()=>setChe('that');
+let appCheTL='ban', appCheUL='tay';
+function veCheDo(){document.querySelectorAll('#cheTL button').forEach(b=>b.classList.toggle('on',b.dataset.tl===appCheTL));document.querySelectorAll('#cheUL button').forEach(b=>b.classList.toggle('on',b.dataset.ultra===appCheUL));}
+document.querySelectorAll('#cheTL button').forEach(b=>b.onclick=()=>{appCheTL=b.dataset.tl;veCheDo();pub({t:'setmode',tl:appCheTL,ultra:appCheUL});bao('Đang đổi chế độ trả lời…');});
+document.querySelectorAll('#cheUL button').forEach(b=>b.onclick=()=>{appCheUL=b.dataset.ultra;veCheDo();pub({t:'setmode',tl:appCheTL,ultra:appCheUL});bao('Đang đổi chế độ Ultra…');});
+veCheDo();
 function moCai(){$('#cfBase').value=cfg().base;$('#cfTok').value=cfg().tok;setChe(cfg().che);$('#caidat').classList.add('open');}
 $('#btCai').onclick=moCai;
 $('#btLuu').onclick=()=>{localStorage.base=$('#cfBase').value.trim();localStorage.tok=$('#cfTok').value.trim();localStorage.che=cheTam;capNhatChe();
