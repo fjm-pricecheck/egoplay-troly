@@ -285,12 +285,13 @@ function notify(t,b){if(!('Notification'in window))return;if(Notification.permis
 function autoGrow(){const t=$('#htText');t.style.height='auto';t.style.height=Math.min(t.scrollHeight,120)+'px';}
 
 const FB={pid:'egoplay-3fc2b',key:'AIzaSyBWZXn_XHag7vFZ1Ci7-SV7gN6H73gmaZo'};
-function pub(obj){const c=cfg();if(!c.base){moCai();return Promise.reject();}obj.tok=c.tok;obj.ts=String(Date.now());
+function pub(obj){const c=cfg();if(!c.base){moCai();return Promise.reject();}obj.tok=c.tok;obj.ts=String(Date.now());if(obj.t!=='ping')burst();
   const url='https://firestore.googleapis.com/v1/projects/'+FB.pid+'/databases/(default)/documents/cmd-'+c.base+'?key='+FB.key;
   const fields={};for(const k in obj){fields[k]={stringValue:String(obj[k]==null?'':obj[k])};}
   return fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({fields})}).then(r=>{if(!r.ok)throw new Error('http');}).catch(()=>bao('Lỗi gửi lệnh (Firebase)'));}
 
-let seenR={}, pollT=null;
+let seenR={}, pollT=null, convoCache={};
+function burst(){let n=0;if(window._bz)return;window._bz=setInterval(()=>{pollRsp();if(++n>=8){clearInterval(window._bz);window._bz=null;}},600);}
 function fsBase(p){return 'https://firestore.googleapis.com/v1/projects/'+FB.pid+'/databases/(default)/documents/'+p+'?key='+FB.key;}
 function pollRsp(){const c=cfg();if(!c.base)return;
   fetch(fsBase('rsp-'+c.base)).then(r=>r.ok?r.json():null).then(j=>{setCham(true);
@@ -310,7 +311,7 @@ function sub(){const c=cfg();if(!c.base)return;
 function xuLy(m){
   if(m.t==='inbox'){lastInbox.cho=m.cho||[];lastInbox.xong=m.xong||[];
     [].concat(lastInbox.cho,lastInbox.xong).forEach(k=>{if(k&&k.nhan)nhanKhach[k.id]=k.nhan;});luuNhan();veList();}
-  else if(m.t==='convo'){if(m.nhan){nhanKhach[m.id]=m.nhan;luuNhan();}if(convoId===m.id){veConvo(m);veNhanBar();}}
+  else if(m.t==='convo'){convoCache[m.id]=m;if(m.nhan){nhanKhach[m.id]=m.nhan;luuNhan();}if(convoId===m.id){veConvo(m);veNhanBar();}}
   else if(m.t==='new'){bao('🔔 Tin mới từ '+(m.ten||'khách'));notify('Tin mới: '+(m.ten||'khách'),m.tom||'');pub({t:'refresh'});}
   else if(m.t==='ack'){bao(m.ok?'✓ '+(m.msg||'Đã gửi'):'✗ '+(m.msg||'Lỗi'));if(m.ok&&m.dong!==0){lastHuong='';pub({t:'refresh'});$('#hoithoai').classList.remove('open');convoId=null;}}
   else if(m.t==='huongs'){huongList=m.ds||[];buildGroups();}
@@ -379,7 +380,7 @@ function veList(){
   el.querySelectorAll('.kh').forEach(e=>e.onclick=()=>moConvo(e.dataset.id,e.querySelector('.ten').textContent));
   el.querySelectorAll('.khtag').forEach(b=>b.onclick=(ev)=>{ev.stopPropagation();openNhan(b.dataset.tag,(ds.find(x=>x.id===b.dataset.tag)||{}).ten);});
 }
-function moConvo(id,ten){convoId=id;curTen=ten||'';$('#htTen').textContent=curTen;$('#htAv').textContent=chu1(curTen);veNhanBar();$('#hoithoai').classList.add('open');$('#htKhung').innerHTML='<div class="trong">Đang tải…</div>';$('#htText').value='';autoGrow();$('#goiyNhan').style.display='none';$('#goiYBox').classList.remove('on');pub({t:'open',id});}
+function moConvo(id,ten){convoId=id;curTen=ten||'';$('#htTen').textContent=curTen;$('#htAv').textContent=chu1(curTen);veNhanBar();$('#hoithoai').classList.add('open');$('#htKhung').innerHTML='<div class="trong">Đang tải…</div>';$('#htText').value='';autoGrow();$('#goiyNhan').style.display='none';$('#goiYBox').classList.remove('on');const _c=convoCache[id];if(_c){veConvo(_c);}pub({t:'open',id});}
 function veConvo(m){
   if(m.ten){curTen=m.ten;$('#htTen').textContent=m.ten;$('#htAv').textContent=chu1(m.ten);}
   $('#htKhung').innerHTML=(m.tin||[]).map(t=>{
