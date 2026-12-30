@@ -198,7 +198,7 @@
       <button class="send" id="btGui" aria-label="Gửi"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></button>
     </div>
 
-    <div class="ultra">
+    <div class="ultra" id="ultraZone">
       <div class="nhan">Ultra máy khách</div>
       <div class="uhang">
         <button class="bkham" id="btUltra"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>Check lỗi</button>
@@ -296,6 +296,7 @@ function xuLy(m){
   else if(m.t==='nhands'){dsNhan=m.ds||[];veList();if(convoId)veNhanBar();if($('#sheetNhan').classList.contains('open'))renderNhanSheet();}
   else if(m.t==='nhan'){if(m.id){nhanKhach[m.id]=m.nhan||[];luuNhan();veList();if(convoId===m.id)veNhanBar();if(nhanTarget===m.id&&$('#sheetNhan').classList.contains('open'))renderNhanSheet();}}
   else if(m.t==='nhan-map'){const mp=m.map||{};for(const k in mp)nhanKhach[k]=mp[k];luuNhan();veList();if(convoId)veNhanBar();if($('#sheetNhan').classList.contains('open'))renderNhanSheet();}
+  else if(m.t==='ultramode'){const z=$('#ultraZone');if(z)z.style.display=(m.mode==='tat')?'none':'block';}
   else if(m.t==='draft'){if(convoId===m.id){$('#htText').value=m.text||'';autoGrow();$('#goiyNhan').textContent='AI soạn nháp — xem/sửa rồi bấm Gửi:';$('#goiyNhan').style.display='block';bao(m.ok?'✎ AI soạn xong. Xem lại rồi bấm Gửi.':'✗ '+(m.msg||'Lỗi soạn'));}}
 }
 
