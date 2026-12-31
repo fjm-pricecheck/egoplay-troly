@@ -139,11 +139,13 @@
   .bkham:active{background:#d8e9fa}
   .bsua{background:var(--cam);color:var(--camchu);border-color:var(--camvien)}
   .bsua:active{background:#f5e3c6}
-  /* nhom sua nang cao (do) */
-  .sngrid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-  .snbtn{border:1px solid var(--vien);background:#fff;color:#1d2530;border-radius:10px;padding:8px 6px;font-size:12px;font-weight:600;text-align:center;line-height:1.3}
+  /* nhom sua nang cao (do) - dang list doc */
+  .sngrid{display:flex;flex-direction:column;gap:6px}
+  .snbtn{display:flex;align-items:center;gap:8px;border:1px solid var(--vien);background:#fff;color:#1d2530;border-radius:10px;padding:11px 14px;font-size:13.5px;font-weight:600;text-align:left;width:100%}
+  .snbtn .sndot{width:7px;height:7px;border-radius:50%;background:#2f7bd6;flex:0 0 auto}
   .snbtn:active{background:#eef2f7}
   .snbtn.warn{background:#fdecec;color:#b02a2a;border-color:#f3c0c0}
+  .snbtn.warn .sndot{background:#d64545}
   .snbtn.warn:active{background:#f8d8d8}
   /* dải test + cho phép (ẩn khi chạy thật) */
   .testzone{margin-top:10px}
@@ -221,14 +223,14 @@
     <div class="ultra" id="suaNangZone">
       <div class="nhan">Sửa nâng cao · 🔑 cần Ultra quyền admin</div>
       <div class="sngrid">
-        <button class="snbtn" data-viec="firewall">Mở tường lửa game 🔑</button>
-        <button class="snbtn" data-viec="defender">Ngoại lệ Defender 🔑</button>
-        <button class="snbtn" data-viec="tat360">Tắt 360 🔑</button>
-        <button class="snbtn" data-viec="caigame">Cài lại game 🔑</button>
-        <button class="snbtn" data-viec="golai">Gỡ + cài lại 🔑</button>
-        <button class="snbtn warn" data-viec="xoaaoe">Xoá AOE ⚠️</button>
-        <button class="snbtn warn" data-viec="xoacs">Xoá CS ⚠️</button>
-        <button class="snbtn warn" data-viec="tatfw">Tắt tường lửa ⚠️🔑</button>
+        <button class="snbtn" data-viec="firewall"><span class="sndot"></span>Mở tường lửa cho game 🔑</button>
+        <button class="snbtn" data-viec="defender"><span class="sndot"></span>Cho game vào ngoại lệ Defender 🔑</button>
+        <button class="snbtn" data-viec="tat360"><span class="sndot"></span>Tắt phần mềm 360 🔑</button>
+        <button class="snbtn" data-viec="caigame"><span class="sndot"></span>Cài lại game (tải bản mới) 🔑</button>
+        <button class="snbtn" data-viec="golai"><span class="sndot"></span>Gỡ bản cũ + cài lại 🔑</button>
+        <button class="snbtn warn" data-viec="xoaaoe"><span class="sndot"></span>Xoá thư mục AOE ⚠️</button>
+        <button class="snbtn warn" data-viec="xoacs"><span class="sndot"></span>Xoá thư mục CS ⚠️</button>
+        <button class="snbtn warn" data-viec="tatfw"><span class="sndot"></span>Tắt hẳn tường lửa ⚠️🔑</button>
       </div>
     </div>
 
