@@ -139,6 +139,12 @@
   .bkham:active{background:#d8e9fa}
   .bsua{background:var(--cam);color:var(--camchu);border-color:var(--camvien)}
   .bsua:active{background:#f5e3c6}
+  /* nhap ID/Pass Ultra tay */
+  .idpass{display:flex;gap:6px;margin-bottom:9px}
+  .idpass input{flex:1;min-width:0;border:0.5px solid var(--vien);border-radius:9px;padding:9px 10px;font-size:13px;background:#fff;color:#1d2530}
+  .idpass input::placeholder{color:#9aa1ab}
+  .idpass button{flex:0 0 auto;border:0.5px solid #9cc4ef;background:#e6f1fb;color:#0c447c;border-radius:9px;padding:0 13px;font-size:12.5px;font-weight:600}
+  .idpass button:active{background:#d8e9fa}
   /* nhom sua nang cao (do) - accordion */
   .snhead{width:100%;display:flex;align-items:center;gap:10px;border:0.5px solid var(--vien);background:#fff;border-radius:10px;padding:12px 14px;font-size:14px;font-weight:600;color:#1d2530}
   .snhead:active{background:#eef2f7}
@@ -221,6 +227,11 @@
 
     <div class="ultra" id="ultraZone">
       <div class="nhan">Ultra máy khách</div>
+      <div class="idpass">
+        <input id="inMayId" placeholder="ID Ultra (số)" inputmode="numeric" autocomplete="off">
+        <input id="inMayMk" placeholder="Pass" autocomplete="off">
+        <button id="btLuuMay">Lưu</button>
+      </div>
       <div class="uhang">
         <button class="bkham" id="btUltra"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>Check lỗi</button>
         <button class="bsua" id="btSua"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 005.4-5.4l-2.6 2.6-2-2 2.6-2.6z"/></svg>Sửa lỗi</button>
@@ -455,6 +466,7 @@ document.querySelectorAll('.snbtn').forEach(b=>b.onclick=()=>{
   bao('Đang vào Ultra: '+ten+'…');
 });
 $('#snHead').onclick=()=>{const h=$('#snHead'),l=$('#snList'),op=l.style.display==='none';l.style.display=op?'flex':'none';h.classList.toggle('open',op);h.setAttribute('aria-expanded',op?'true':'false');};
+$('#btLuuMay').onclick=()=>{if(!convoId){bao('Chọn khách trước đã');return;}const idm=$('#inMayId').value.replace(/\D/g,''),mkm=$('#inMayMk').value.trim();if(idm.length<6||idm.length>12){bao('ID phải là 6-12 số');return;}if(mkm.length<3){bao('Pass quá ngắn');return;}pub({t:'nhapmay',id:convoId,mayid:idm,maymk:mkm});bao('Đang lưu ID/Pass sang tool…');$('#inMayId').value='';$('#inMayMk').value='';};
 let cheTam='test';
 function setChe(v){cheTam=v;$('#cheTest').classList.toggle('on',v==='test');$('#cheThat').classList.toggle('on',v==='that');}
 $('#cheTest').onclick=()=>setChe('test');
