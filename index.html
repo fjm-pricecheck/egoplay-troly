@@ -139,6 +139,10 @@
   .bkham:active{background:#d8e9fa}
   .bsua{background:var(--cam);color:var(--camchu);border-color:var(--camvien)}
   .bsua:active{background:#f5e3c6}
+  /* khung bao cao ket qua Ultra */
+  .bcap{font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:var(--xam);font-weight:600;margin:10px 0 6px;display:flex;align-items:center;gap:6px}
+  .bcbody{background:#f5f8fb;border:0.5px solid var(--vien);border-radius:10px;padding:10px 12px;font-size:12.5px;line-height:1.55;color:#2a2f37;white-space:pre-wrap;word-break:break-word;max-height:260px;overflow:auto}
+  .bcbody.loi{border-color:#f3c0c0;background:#fdf2f2}
   /* nhap ID/Pass Ultra tay */
   .idpass{display:flex;gap:6px;margin-bottom:9px}
   .idpass input{flex:1;min-width:0;border:0.5px solid var(--vien);border-radius:9px;padding:9px 10px;font-size:13px;background:#fff;color:#1d2530}
@@ -235,6 +239,10 @@
       <div class="uhang">
         <button class="bkham" id="btUltra"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>Check lỗi</button>
         <button class="bsua" id="btSua"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 005.4-5.4l-2.6 2.6-2-2 2.6-2.6z"/></svg>Sửa lỗi</button>
+      </div>
+      <div id="baocaoBox" style="display:none">
+        <div class="bcap"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.6 1.6 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.6 1.6 0 00-2.7 1.1V21a2 2 0 11-4 0v-.1A1.6 1.6 0 005 19.4l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.6 1.6 0 00-1.1-2.7H1a2 2 0 110-4h.1A1.6 1.6 0 002.6 5l-.1-.1a2 2 0 112.8-2.8l.1.1a1.6 1.6 0 001.8.3H7a1.6 1.6 0 001-1.5V1a2 2 0 114 0v.1a1.6 1.6 0 001 1.5 1.6 1.6 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.6 1.6 0 00-.3 1.8V7a1.6 1.6 0 001.5 1H23a2 2 0 110 4h-.1a1.6 1.6 0 00-1.5 1z"/></svg><span id="bcTitle">Kết quả kiểm tra máy khách</span></div>
+        <div id="baocaoBody" class="bcbody"></div>
       </div>
     </div>
 
@@ -365,6 +373,7 @@ function xuLy(m){
   else if(m.t==='nhan'){if(m.id){nhanKhach[m.id]=m.nhan||[];luuNhan();veList();if(convoId===m.id)veNhanBar();if(nhanTarget===m.id&&$('#sheetNhan').classList.contains('open'))renderNhanSheet();}}
   else if(m.t==='nhan-map'){const mp=m.map||{};for(const k in mp)nhanKhach[k]=mp[k];luuNhan();veList();if(convoId)veNhanBar();if($('#sheetNhan').classList.contains('open'))renderNhanSheet();}
   else if(m.t==='ultramode'){const d=(m.mode==='tat')?'none':'block';const z=$('#ultraZone');if(z)z.style.display=d;const z2=$('#suaNangZone');if(z2)z2.style.display=d;}
+  else if(m.t==='baocao'){if(m.id===convoId){const bx=$('#baocaoBox'),bd=$('#baocaoBody');bd.textContent=(m.log||[]).join('\n');bd.classList.toggle('loi',!!m.loi);$('#bcTitle').textContent=m.loi?'Kết quả (có lỗi) — máy khách':'Kết quả kiểm tra máy khách';bx.style.display='block';try{bx.scrollIntoView({block:'nearest'});}catch(e){}}}
   else if(m.t==='mode'){if(m.tl)appCheTL=m.tl;if(m.ultra)appCheUL=m.ultra;veCheDo();const d=(appCheUL==='tat')?'none':'block';const z=$('#ultraZone');if(z)z.style.display=d;const z2=$('#suaNangZone');if(z2)z2.style.display=d;}
   else if(m.t==='lich'){lCa=(m.caNgay==='1');const ks=String(m.khung||'').split(';');if(ks.length===3){lKhung=ks.map(s=>{const a=s.split('|');return {on:a[0]==='1',tu:a[1]||'00:00',den:a[2]||'00:00'};});}if(String(m.ngay||'').length===7){lNgay=m.ngay.split('').map(c=>c==='1');}veLich();}
   else if(m.t==='draft'){if(convoId===m.id){$('#htText').value=m.text||'';autoGrow();$('#goiyNhan').textContent='AI soạn nháp — xem/sửa rồi bấm Gửi:';$('#goiyNhan').style.display='block';bao(m.ok?'✎ AI soạn xong. Xem lại rồi bấm Gửi.':'✗ '+(m.msg||'Lỗi soạn'));}}
@@ -426,7 +435,7 @@ function veList(){
   el.querySelectorAll('.kh').forEach(e=>e.onclick=()=>moConvo(e.dataset.id,e.querySelector('.ten').textContent));
   el.querySelectorAll('.khtag').forEach(b=>b.onclick=(ev)=>{ev.stopPropagation();openNhan(b.dataset.tag,(ds.find(x=>x.id===b.dataset.tag)||{}).ten);});
 }
-function moConvo(id,ten){convoId=id;curTen=ten||'';$('#htTen').textContent=curTen;$('#htAv').textContent=chu1(curTen);veNhanBar();$('#hoithoai').classList.add('open');$('#htKhung').innerHTML='<div class="trong">Đang tải…</div>';$('#htText').value='';autoGrow();$('#goiyNhan').style.display='none';$('#goiYBox').classList.remove('on');const _c=convoCache[id];if(_c){veConvo(_c);}pub({t:'open',id});}
+function moConvo(id,ten){convoId=id;curTen=ten||'';$('#htTen').textContent=curTen;$('#htAv').textContent=chu1(curTen);veNhanBar();$('#hoithoai').classList.add('open');$('#htKhung').innerHTML='<div class="trong">Đang tải…</div>';$('#htText').value='';autoGrow();$('#goiyNhan').style.display='none';$('#goiYBox').classList.remove('on');$('#baocaoBox').style.display='none';const _c=convoCache[id];if(_c){veConvo(_c);}pub({t:'open',id});}
 function veConvo(m){
   if(m.ten){curTen=m.ten;$('#htTen').textContent=m.ten;$('#htAv').textContent=chu1(m.ten);}
   $('#htKhung').innerHTML=(m.tin||[]).map(t=>{
