@@ -139,8 +139,15 @@
   .bkham:active{background:#d8e9fa}
   .bsua{background:var(--cam);color:var(--camchu);border-color:var(--camvien)}
   .bsua:active{background:#f5e3c6}
-  /* nhom sua nang cao (do) - dang list doc */
-  .sngrid{display:flex;flex-direction:column;gap:6px}
+  /* nhom sua nang cao (do) - accordion */
+  .snhead{width:100%;display:flex;align-items:center;gap:10px;border:0.5px solid var(--vien);background:#fff;border-radius:10px;padding:12px 14px;font-size:14px;font-weight:600;color:#1d2530}
+  .snhead:active{background:#eef2f7}
+  .snhead .snkey{color:#ba7517;display:flex}
+  .snhead .snbadge{font-size:11px;color:var(--xam);background:#f1f4f8;border-radius:20px;padding:2px 9px;font-weight:600}
+  .snhead .snchev{margin-left:auto;color:var(--xam);transition:transform .18s}
+  .snhead.open .snchev{transform:rotate(180deg)}
+  .snnote{font-size:11px;color:var(--xam);text-transform:uppercase;letter-spacing:.5px;font-weight:600;padding:2px 2px 4px}
+  .sngrid{display:flex;flex-direction:column;gap:6px;margin-top:6px}
   .snbtn{display:flex;align-items:center;gap:8px;border:1px solid var(--vien);background:#fff;color:#1d2530;border-radius:10px;padding:11px 14px;font-size:13.5px;font-weight:600;text-align:left;width:100%}
   .snbtn .sndot{width:7px;height:7px;border-radius:50%;background:#2f7bd6;flex:0 0 auto}
   .snbtn:active{background:#eef2f7}
@@ -221,8 +228,14 @@
     </div>
 
     <div class="ultra" id="suaNangZone">
-      <div class="nhan">Sửa nâng cao · 🔑 cần Ultra quyền admin</div>
-      <div class="sngrid">
+      <button class="snhead" id="snHead" aria-expanded="false">
+        <span class="snkey"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="3.5"/><path d="M10 13l9-9 2 2M15 8l2 2"/></svg></span>
+        Sửa nâng cao
+        <span class="snbadge">8 việc</span>
+        <svg class="snchev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+      <div class="sngrid" id="snList" style="display:none">
+        <div class="snnote">🔑 cần Ultra quyền admin</div>
         <button class="snbtn" data-viec="firewall"><span class="sndot"></span>Mở tường lửa cho game 🔑</button>
         <button class="snbtn" data-viec="defender"><span class="sndot"></span>Cho game vào ngoại lệ Defender 🔑</button>
         <button class="snbtn" data-viec="tat360"><span class="sndot"></span>Tắt phần mềm 360 🔑</button>
@@ -441,6 +454,7 @@ document.querySelectorAll('.snbtn').forEach(b=>b.onclick=()=>{
   pub({t:'suanang',id:convoId,viec:v,lam:'1'});
   bao('Đang vào Ultra: '+ten+'…');
 });
+$('#snHead').onclick=()=>{const h=$('#snHead'),l=$('#snList'),op=l.style.display==='none';l.style.display=op?'flex':'none';h.classList.toggle('open',op);h.setAttribute('aria-expanded',op?'true':'false');};
 let cheTam='test';
 function setChe(v){cheTam=v;$('#cheTest').classList.toggle('on',v==='test');$('#cheThat').classList.toggle('on',v==='that');}
 $('#cheTest').onclick=()=>setChe('test');
