@@ -139,6 +139,12 @@
   .bkham:active{background:#d8e9fa}
   .bsua{background:var(--cam);color:var(--camchu);border-color:var(--camvien)}
   .bsua:active{background:#f5e3c6}
+  /* nhom sua nang cao (do) */
+  .sngrid{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  .snbtn{border:1px solid var(--vien);background:#fff;color:#1d2530;border-radius:10px;padding:8px 6px;font-size:12px;font-weight:600;text-align:center;line-height:1.3}
+  .snbtn:active{background:#eef2f7}
+  .snbtn.warn{background:#fdecec;color:#b02a2a;border-color:#f3c0c0}
+  .snbtn.warn:active{background:#f8d8d8}
   /* dải test + cho phép (ẩn khi chạy thật) */
   .testzone{margin-top:10px}
   .lstat{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #bce3c9;border-radius:10px;padding:9px 12px;font-size:13px;color:#1d2530;line-height:1.4}
@@ -209,6 +215,20 @@
       <div class="uhang">
         <button class="bkham" id="btUltra"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4-4"/></svg>Check lỗi</button>
         <button class="bsua" id="btSua"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 00-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 005.4-5.4l-2.6 2.6-2-2 2.6-2.6z"/></svg>Sửa lỗi</button>
+      </div>
+    </div>
+
+    <div class="ultra" id="suaNangZone">
+      <div class="nhan">Sửa nâng cao · 🔑 cần Ultra quyền admin</div>
+      <div class="sngrid">
+        <button class="snbtn" data-viec="firewall">Mở tường lửa game 🔑</button>
+        <button class="snbtn" data-viec="defender">Ngoại lệ Defender 🔑</button>
+        <button class="snbtn" data-viec="tat360">Tắt 360 🔑</button>
+        <button class="snbtn" data-viec="caigame">Cài lại game 🔑</button>
+        <button class="snbtn" data-viec="golai">Gỡ + cài lại 🔑</button>
+        <button class="snbtn warn" data-viec="xoaaoe">Xoá AOE ⚠️</button>
+        <button class="snbtn warn" data-viec="xoacs">Xoá CS ⚠️</button>
+        <button class="snbtn warn" data-viec="tatfw">Tắt tường lửa ⚠️🔑</button>
       </div>
     </div>
 
@@ -318,8 +338,8 @@ function xuLy(m){
   else if(m.t==='nhands'){dsNhan=m.ds||[];veList();if(convoId)veNhanBar();if($('#sheetNhan').classList.contains('open'))renderNhanSheet();}
   else if(m.t==='nhan'){if(m.id){nhanKhach[m.id]=m.nhan||[];luuNhan();veList();if(convoId===m.id)veNhanBar();if(nhanTarget===m.id&&$('#sheetNhan').classList.contains('open'))renderNhanSheet();}}
   else if(m.t==='nhan-map'){const mp=m.map||{};for(const k in mp)nhanKhach[k]=mp[k];luuNhan();veList();if(convoId)veNhanBar();if($('#sheetNhan').classList.contains('open'))renderNhanSheet();}
-  else if(m.t==='ultramode'){const z=$('#ultraZone');if(z)z.style.display=(m.mode==='tat')?'none':'block';}
-  else if(m.t==='mode'){if(m.tl)appCheTL=m.tl;if(m.ultra)appCheUL=m.ultra;veCheDo();const z=$('#ultraZone');if(z)z.style.display=(appCheUL==='tat')?'none':'block';}
+  else if(m.t==='ultramode'){const d=(m.mode==='tat')?'none':'block';const z=$('#ultraZone');if(z)z.style.display=d;const z2=$('#suaNangZone');if(z2)z2.style.display=d;}
+  else if(m.t==='mode'){if(m.tl)appCheTL=m.tl;if(m.ultra)appCheUL=m.ultra;veCheDo();const d=(appCheUL==='tat')?'none':'block';const z=$('#ultraZone');if(z)z.style.display=d;const z2=$('#suaNangZone');if(z2)z2.style.display=d;}
   else if(m.t==='lich'){lCa=(m.caNgay==='1');const ks=String(m.khung||'').split(';');if(ks.length===3){lKhung=ks.map(s=>{const a=s.split('|');return {on:a[0]==='1',tu:a[1]||'00:00',den:a[2]||'00:00'};});}if(String(m.ngay||'').length===7){lNgay=m.ngay.split('').map(c=>c==='1');}veLich();}
   else if(m.t==='draft'){if(convoId===m.id){$('#htText').value=m.text||'';autoGrow();$('#goiyNhan').textContent='AI soạn nháp — xem/sửa rồi bấm Gửi:';$('#goiyNhan').style.display='block';bao(m.ok?'✎ AI soạn xong. Xem lại rồi bấm Gửi.':'✗ '+(m.msg||'Lỗi soạn'));}}
 }
@@ -407,6 +427,18 @@ $('#btDieuHuong').onclick=()=>{const tx=$('#htText').value.trim();if(!tx){bao('G
 $('#btChiDinh').onclick=()=>{if(!convoId)return;if(!confirm('Cho phép khách NÀY chạy thật (trả lời + vào Ultra)?\nChỉ nên bật cho khách bạn đang trực tiếp xử lý.'))return;pub({t:'chidinh',id:convoId});bao('Đang cho phép khách này…');};
 $('#btUltra').onclick=()=>{if(!convoId)return;if(!confirm('CHECK LỖI máy khách (chỉ đọc, KHÔNG sửa gì)?\nCần: đã "Cho phép khách này" + khách đã gửi ID/Pass Ultra.'))return;const tx=$('#htText').value.trim();pub({t:'ultra',id:convoId,noidung:tx});bao('Đang vào Ultra để check lỗi…');};
 $('#btSua').onclick=()=>{if(!convoId)return;if(!confirm('SỬA LỖI THẬT trên máy khách theo kết quả check?\nChỉ bấm sau khi đã xem kết quả check lỗi.'))return;const tx=$('#htText').value.trim();pub({t:'sua',id:convoId,noidung:tx});bao('Đang vào Ultra để sửa lỗi…');};
+const snLabel={firewall:'Mở tường lửa cho game',defender:'Cho game vào ngoại lệ Defender',tat360:'Tắt phần mềm 360',caigame:'Cài lại game (tải bản mới, cài ngầm)',golai:'Gỡ bản cũ + cài lại',xoaaoe:'XOÁ thư mục AOE',xoacs:'XOÁ thư mục CS',tatfw:'TẮT HẲN tường lửa'};
+document.querySelectorAll('.snbtn').forEach(b=>b.onclick=()=>{
+  if(!convoId){bao('Chọn khách trước đã');return;}
+  const v=b.dataset.viec,ten=snLabel[v]||v;
+  let msg='Chạy "'+ten+'" trên máy khách?';
+  if(v==='xoaaoe'||v==='xoacs')msg='⚠️ '+ten+'\nThao tác này XOÁ THẬT, KHÔNG hoàn tác được. Chắc chắn?';
+  else if(v==='tatfw')msg='⚠️ '+ten+'\nSẽ giảm bảo mật máy khách (có thể Hoàn tác để bật lại). Chắc chắn?';
+  msg+='\n\nCần: đã "Cho phép khách này" + khách gửi ID/Pass Ultra + (🔑) khách mở UltraViewer quyền admin.';
+  if(!confirm(msg))return;
+  pub({t:'suanang',id:convoId,viec:v,lam:'1'});
+  bao('Đang vào Ultra: '+ten+'…');
+});
 let cheTam='test';
 function setChe(v){cheTam=v;$('#cheTest').classList.toggle('on',v==='test');$('#cheThat').classList.toggle('on',v==='that');}
 $('#cheTest').onclick=()=>setChe('test');
